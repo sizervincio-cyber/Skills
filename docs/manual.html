@@ -1,0 +1,310 @@
+<title>Kit Claude Curado</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: coluna única de leitura (max 1080px), índice fixo no topo, catálogo filtrável em grade de cartões de mesma altura base. */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --surface-2:#eef0f4; --line:#d9dde5;
+  --fg:#161a22; --muted:#5a6272; --accent:#2b4fd6; --accent-soft:#e3e9ff;
+  --ok:#1d7a4e; --ok-soft:#dcf2e6; --warn:#9a5b00; --warn-soft:#fbecd2;
+  --bad:#b4232c; --bad-soft:#fbe0e2; --info:#4b5563; --info-soft:#e7e9ee;
+  --code-bg:#11151d; --code-fg:#e6e9f0;
+  --f-display:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --f-body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1218; --surface:#161b24; --surface-2:#1c2230; --line:#2a3242;
+  --fg:#e7eaf1; --muted:#9aa3b5; --accent:#8ea6ff; --accent-soft:#1f2a4d;
+  --ok:#5fd39a; --ok-soft:#123224; --warn:#f2b45a; --warn-soft:#3a2a10;
+  --bad:#ff8a90; --bad-soft:#3d1518; --info:#b7bfcd; --info-soft:#232a37;
+  --code-bg:#0a0d12; --code-fg:#e6e9f0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1218; --surface:#161b24; --surface-2:#1c2230; --line:#2a3242;
+  --fg:#e7eaf1; --muted:#9aa3b5; --accent:#8ea6ff; --accent-soft:#1f2a4d;
+  --ok:#5fd39a; --ok-soft:#123224; --warn:#f2b45a; --warn-soft:#3a2a10;
+  --bad:#ff8a90; --bad-soft:#3d1518; --info:#b7bfcd; --info-soft:#232a37;
+  --code-bg:#0a0d12; --code-fg:#e6e9f0; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+.wrap{max-width:1080px;margin:0 auto;padding-block:0 64px}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:clamp(1.9rem,4.5vw,2.6rem);font-weight:700;letter-spacing:-.02em}
+h2{font-size:1.45rem;font-weight:600;letter-spacing:-.01em}
+h3{font-size:1.05rem;font-weight:600}
+p{margin:0;max-width:68ch}
+a{color:var(--accent)}
+code,.mono{font-family:var(--f-mono);font-size:.86em}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+.eyebrow{font:500 .72rem/1 var(--f-mono);text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+
+/* barra de navegação */
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--surface);border-bottom:1px solid var(--line);
+  margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)));padding:10px max(16px,env(safe-area-inset-left,0px))}
+nav.top .in{max-width:1080px;margin:0 auto;display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center}
+nav.top strong{font-family:var(--f-display);margin-right:auto}
+nav.top a{color:var(--muted);text-decoration:none;font-size:.88rem}
+nav.top a:hover{color:var(--fg)}
+
+header.hero{padding-block:40px 28px;display:grid;gap:16px;border-bottom:1px solid var(--line)}
+header.hero p.lead{font-size:1.06rem;color:var(--muted)}
+.tally{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.tally span{display:inline-flex;gap:8px;align-items:baseline;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:.85rem}
+.tally b{font:600 1rem var(--f-mono);font-variant-numeric:tabular-nums}
+
+section{padding-block:40px 8px;display:grid;gap:18px;scroll-margin-top:64px}
+.sec-head{display:grid;gap:6px}
+.sec-head p{color:var(--muted)}
+
+/* passos */
+.steps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.step .eyebrow{color:var(--accent)}
+.cmd{display:flex;align-items:stretch;background:var(--code-bg);color:var(--code-fg);border-radius:8px;overflow:hidden;min-width:0}
+.cmd code{flex:1;padding:10px 12px;overflow-x:auto;white-space:pre;font-size:.82rem;min-width:0}
+.cmd button{border:0;border-left:1px solid #2a3140;background:transparent;color:#aeb7c8;font:500 .75rem var(--f-body);padding:0 12px;cursor:pointer}
+.cmd button:hover{color:#fff}
+.note{font-size:.86rem;color:var(--muted)}
+
+/* filtros */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px}
+.filters input{flex:1 1 220px;min-width:0;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:999px;padding:5px 11px;font:500 .8rem var(--f-body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.count{font:500 .8rem var(--f-mono);color:var(--muted);margin-left:auto}
+
+/* catálogo */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.card .row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.card .num{font:500 .75rem var(--f-mono);color:var(--muted)}
+.card .fn{color:var(--muted);font-size:.9rem}
+.tag{flex:none;font:600 .7rem/1 var(--f-body);letter-spacing:.04em;text-transform:uppercase;padding:5px 8px;border-radius:6px;white-space:nowrap}
+.s-plugin{background:var(--accent-soft);color:var(--accent)}
+.s-skill{background:var(--ok-soft);color:var(--ok)}
+.s-mcp{background:var(--ok-soft);color:var(--ok)}
+.s-existente{background:var(--info-soft);color:var(--info)}
+.s-script{background:var(--warn-soft);color:var(--warn)}
+.s-manual{background:var(--warn-soft);color:var(--warn)}
+.card dl{margin:0;display:grid;gap:8px}
+.card dt{font:500 .7rem var(--f-mono);text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+.card dd{margin:0;font-size:.9rem;min-width:0;overflow-wrap:anywhere}
+.uso{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.uso li{display:flex;gap:8px;align-items:flex-start;background:var(--surface-2);border-radius:6px;padding:6px 8px;font:400 .82rem/1.45 var(--f-mono);min-width:0}
+.uso li span{flex:1;min-width:0;overflow-wrap:anywhere}
+.uso button{flex:none;border:0;background:transparent;color:var(--muted);cursor:pointer;font:500 .72rem var(--f-body);padding:2px 4px}
+.uso button:hover{color:var(--accent)}
+.sec{border-left:3px solid var(--line);padding-left:10px;font-size:.85rem;color:var(--muted)}
+.sec.v-ok{border-color:var(--ok)} .sec.v-warn{border-color:var(--warn)} .sec.v-bad{border-color:var(--bad)}
+.src{display:flex;gap:10px;flex-wrap:wrap;align-items:center;font-size:.8rem}
+.sha{font:500 .75rem var(--f-mono);background:var(--surface-2);padding:2px 6px;border-radius:4px;color:var(--fg)}
+.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}
+
+/* fluxos */
+.flows{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.flow{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:grid;gap:10px;align-content:start;min-width:0}
+.pipe{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font:500 .78rem var(--f-mono)}
+.pipe span{background:var(--accent-soft);color:var(--accent);padding:3px 8px;border-radius:5px}
+.pipe i{font-style:normal;color:var(--muted)}
+.prompt{background:var(--surface-2);border-radius:8px;padding:10px 12px;font-size:.88rem;display:flex;gap:10px;align-items:flex-start}
+.prompt span{flex:1;min-width:0}
+
+/* tabelas */
+.tbl{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.88rem}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:500 .72rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+td code{background:var(--surface-2);padding:1px 5px;border-radius:4px;white-space:nowrap}
+.pill{display:inline-block;font:600 .7rem/1 var(--f-body);padding:4px 7px;border-radius:5px;text-transform:uppercase;letter-spacing:.04em}
+.p-deny{background:var(--bad-soft);color:var(--bad)} .p-ask{background:var(--warn-soft);color:var(--warn)} .p-env{background:var(--info-soft);color:var(--info)}
+
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:grid;gap:6px}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+.toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+@media (max-width:520px){.grid{grid-template-columns:1fr} nav.top a.hide-sm{display:none}}
+</style>
+
+<nav class="top" aria-label="Seções"><div class="in">
+  <strong>Kit Claude Curado</strong>
+  <a href="#inicio">Começar</a>
+  <a href="#catalogo">Catálogo</a>
+  <a href="#fluxos">Fluxos</a>
+  <a href="#travas" class="hide-sm">Travas</a>
+  <a href="#pendencias" class="hide-sm">Pendências</a>
+</div></nav>
+
+<div class="wrap">
+<header class="hero">
+  <span class="eyebrow">Manual de uso · repositório sizervincio-cyber/Skills</span>
+  <h1>Skills, plugins e MCPs do seu Claude Code</h1>
+  <p class="lead">Cada componente passou por auditoria de segurança somente leitura e está fixado no commit revisado. Aqui você encontra o que cada um faz, como acionar e o que ficou travado de propósito.</p>
+  <div class="tally" id="tally" aria-label="Resumo por status"></div>
+</header>
+
+<section id="inicio">
+  <div class="sec-head"><span class="eyebrow">Começar</span><h2>Três jeitos de ativar</h2>
+  <p>Abrir o repositório já ativa o kit naquela sessão. Para ter tudo em qualquer projeto, rode o instalador no seu computador. Ele confere antes e pula o que já existe.</p></div>
+  <div class="steps">
+    <div class="step"><span class="eyebrow">Sessão neste repositório</span><h3>Abrir e aprovar</h3>
+      <p class="note">Plugins e skills carregam pelo <code>.claude/settings.json</code>. Na 1ª abertura, aprove os MCPs do projeto.</p>
+      <div class="cmd"><code>claude</code><button type="button" data-copy="claude">Copiar</button></div></div>
+    <div class="step"><span class="eyebrow">macOS / Linux</span><h3>Instalar no seu usuário</h3>
+      <p class="note">Adicione <code>--com-clis</code>, <code>--com-gstack</code> ou <code>--com-whisper</code> se quiser os opcionais.</p>
+      <div class="cmd"><code>bash install/install.sh</code><button type="button" data-copy="bash install/install.sh">Copiar</button></div></div>
+    <div class="step"><span class="eyebrow">Windows</span><h3>PowerShell</h3>
+      <p class="note">Rode na pasta do repositório clonado. gstack e Whisper ficam para WSL.</p>
+      <div class="cmd"><code>powershell -ExecutionPolicy Bypass -File install\install.ps1</code><button type="button" data-copy="powershell -ExecutionPolicy Bypass -File install\install.ps1">Copiar</button></div></div>
+  </div>
+  <p class="note">Conferir depois: <code>/plugin</code>, <code>/mcp</code> e <code>/skills</code> dentro do Claude Code.</p>
+</section>
+
+<section id="catalogo">
+  <div class="sec-head"><span class="eyebrow">Catálogo</span><h2>Os 42 componentes do guia, mais o treg</h2>
+  <p>Filtre por situação ou grupo. Cada cartão traz como acionar (clique em copiar), o resultado da auditoria e o commit fixado.</p></div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Buscar: vídeo, deploy, prospecção, revisão…" aria-label="Buscar no catálogo">
+    <div class="chips" id="f-status" role="group" aria-label="Filtrar por situação"></div>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+  <div class="chips" id="f-grupo" role="group" aria-label="Filtrar por grupo"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="fluxos">
+  <div class="sec-head"><span class="eyebrow">Orquestração</span><h2>Combinações que rendem mais</h2>
+  <p>Os componentes valem mais encadeados. Cada fluxo mostra a ordem e um pedido pronto para colar.</p></div>
+  <div class="flows" id="flows"></div>
+</section>
+
+<section id="travas">
+  <div class="sec-head"><span class="eyebrow">Segurança</span><h2>O que está travado e por quê</h2>
+  <p>Regras em <code>.claude/settings.json</code>. <b>Bloqueado</b> não roda. <b>Pergunta</b> exige sua confirmação a cada uso.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Regra</th><th>Alvo</th><th>Motivo</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pill p-deny">Bloqueado</span></td><td><code>browser_run_code_unsafe</code> (Playwright)</td><td>Executa código arbitrário no processo do servidor.</td></tr>
+      <tr><td><span class="pill p-deny">Bloqueado</span></td><td><code>curl … treg.to/install.sh</code></td><td>Instalador gerado pelo servidor na hora, com canal beta que executa um 2º script.</td></tr>
+      <tr><td><span class="pill p-deny">Bloqueado</span></td><td><code>npx hyperframes events</code> / <code>feedback</code></td><td>Envio automático de uso e feedback à HeyGen.</td></tr>
+      <tr><td><span class="pill p-deny">Bloqueado</span></td><td><code>npx skills update</code></td><td>Sobrescreveria as versões auditadas.</td></tr>
+      <tr><td><span class="pill p-ask">Pergunta</span></td><td>ElevenLabs: ligação, clonagem de voz, agente, base de conhecimento</td><td>Custo, voz de terceiros e upload de arquivos.</td></tr>
+      <tr><td><span class="pill p-ask">Pergunta</span></td><td><code>vercel deploy</code>, <code>vercel --prod</code></td><td>Publica em produção.</td></tr>
+      <tr><td><span class="pill p-ask">Pergunta</span></td><td><code>npx hyperframes share</code> / <code>publish</code></td><td>Publica conteúdo em link público.</td></tr>
+      <tr><td><span class="pill p-env">Telemetria off</span></td><td><code>DO_NOT_TRACK</code>, <code>VERCEL_PLUGIN_TELEMETRY</code>, <code>HYPERFRAMES_NO_TELEMETRY</code>, <code>IMPECCABLE_NO_TELEMETRY</code>, <code>TREG_TELEMETRY</code></td><td>Vários componentes vinham com coleta ligada por padrão.</td></tr>
+      <tr><td><span class="pill p-env">Motor local</span></td><td><code>LAST30DAYS_ENGINE=python</code></td><td>Evita baixar e executar binário nativo.</td></tr>
+    </tbody></table></div>
+  <p class="note">Também ficaram de fora: hooks do graphify (rodavam código do PyPI antes de cada leitura), hooks do impeccable (motor sem sandbox a cada edição), skills de gateway do caveman e as 6 skills extras do ui-ux-pro-max. Relatório completo em <code>SEGURANCA.md</code>.</p>
+</section>
+
+<section id="pendencias">
+  <div class="sec-head"><span class="eyebrow">Pendências</span><h2>O que depende de você</h2>
+  <p>Itens que exigem conta, chave ou instalação no seu computador. O resto já está pronto.</p></div>
+  <div class="tbl"><table>
+    <thead><tr><th>Item</th><th>Ação</th></tr></thead>
+    <tbody>
+      <tr><td>Perplexity, Firecrawl, ElevenLabs</td><td>Exporte <code>PERPLEXITY_API_KEY</code>, <code>FIRECRAWL_API_KEY</code>, <code>ELEVENLABS_API_KEY</code> e rode o instalador de novo.</td></tr>
+      <tr><td>Apify, Granola, Vercel, treg</td><td>Conclua o OAuth no 1º uso: <code>/mcp</code> dentro do Claude Code.</td></tr>
+      <tr><td>Codex</td><td><code>/codex:setup</code> (login e diagnóstico).</td></tr>
+      <tr><td>Claude HUD</td><td>Rode a skill <code>/hud</code> e aceite instalar a barra de status.</td></tr>
+      <tr><td>Zapier</td><td>Crie o servidor em zapier.com/mcp, exporte <code>ZAPIER_MCP_URL</code> e rode o instalador.</td></tr>
+      <tr><td>Claude in Chrome, Ollama</td><td>Instalação local pelo fornecedor (extensão e instalador oficial).</td></tr>
+      <tr><td>Marketplace em outra máquina</td><td>Faça o merge do branch no <code>main</code> do GitHub: o marketplace é lido do branch padrão.</td></tr>
+    </tbody></table></div>
+</section>
+
+<footer>
+  <span>Fonte dos dados: <code>catalogo/catalogo.json</code> · Auditoria: <code>SEGURANCA.md</code> · Instalação: <code>MANUAL-DE-INSTALACAO.md</code></span>
+  <span>Auditado em 29/11/2026. Para atualizar um componente, refaça a auditoria e troque o sha no marketplace.</span>
+</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const DATA = [{"n": 1, "nome": "Superpowers", "grupo": "Construir e testar", "funcao": "Planejar, TDD, depurar e revisar mudanças com subagentes", "status": "plugin", "como": "Plugin superpowers@sizervincio-skills", "uso": ["Peça: \"planeje esta feature antes de codar\" (writing-plans)", "\"depure este erro sistematicamente\" (systematic-debugging)", "\"revise meu código antes do PR\" (requesting-code-review)"], "seguranca": "Aprovado. Hook SessionStart só injeta o texto da skill using-superpowers; sem rede.", "fonte": "https://github.com/obra/superpowers", "sha": "22f0b463e7a5"}, {"n": 2, "nome": "gstack", "grupo": "Construir e testar", "funcao": "Planejamento, revisão e QA com navegador de teste", "status": "script", "como": "install.sh --com-gstack (commit fixado, hooks globais desligados, sem --team)", "uso": ["/review, /qa, /office-hours após instalar", "Responda 'off' ao convite de telemetria"], "seguranca": "Aprovado com ressalvas. Setup instala 6 hooks globais por padrão e o modo --team faz auto-upgrade não fixado: ambos desligados no script.", "fonte": "https://github.com/garrytan/gstack", "sha": "4cb7e40547c9"}, {"n": 3, "nome": "graphify", "grupo": "Construir e testar", "funcao": "Consultar um grafo de conhecimento do projeto", "status": "skill", "como": "Skill vendorizada em .claude/skills/graphify + CLI graphifyy==0.9.123 (install.sh --com-clis)", "uso": ["\"use o graphify para mapear este repositório\"", "\"quais módulos dependem de X?\""], "seguranca": "Aprovado só como skill. Hooks do plugin REJEITADOS (rodavam código do PyPI antes de cada Read/Bash). Instalação automática da skill foi fixada em 0.9.123.", "fonte": "https://github.com/Graphify-Labs/graphify", "sha": "5d962d2da8a9"}, {"n": 4, "nome": "GitHub CLI", "grupo": "Construir e testar", "funcao": "Issues, PRs e CI pelo terminal", "status": "existente", "como": "Já presente (gh). install.sh só instala se faltar (brew/winget).", "uso": ["gh auth login", "gh pr status", "gh run list"], "seguranca": "Fornecedor oficial (GitHub).", "fonte": "https://github.com/cli/cli", "sha": ""}, {"n": 5, "nome": "Vercel", "grupo": "Construir e testar", "funcao": "Projetos, logs e deploy", "status": "plugin", "como": "Plugin vercel@sizervincio-skills (40 skills, 4 comandos, MCP oficial OAuth) + CLI vercel@68.0.0 opcional", "uso": ["/vercel:status", "/vercel:deploy (pede confirmação)", "\"veja os logs do último deploy\""], "seguranca": "Aprovado com ressalvas. Telemetria padrão ligada: desligada com VERCEL_PLUGIN_TELEMETRY=off. 'vercel deploy' fica em modo perguntar.", "fonte": "https://github.com/vercel/vercel-plugin", "sha": "50af4780eed8"}, {"n": 6, "nome": "Playwright MCP", "grupo": "Construir e testar", "funcao": "Testar interface num navegador real", "status": "mcp", "como": "MCP playwright: @playwright/mcp@0.0.86 --isolated --no-webmcp", "uso": ["\"abra localhost:3000 e teste o fluxo de login\"", "\"tire screenshot da home em 390px\""], "seguranca": "Aprovado com ressalvas. browser_run_code_unsafe BLOQUEADO; perfil isolado (sem cookies persistidos); ferramentas registradas por páginas desligadas.", "fonte": "https://github.com/microsoft/playwright-mcp", "sha": "2337aff0213d"}, {"n": 7, "nome": "Codex no Claude Code", "grupo": "Construir e testar", "funcao": "Segunda revisão de código pela OpenAI", "status": "plugin", "como": "Plugin codex@sizervincio-skills + Codex CLI @openai/codex@0.172.0 (install.sh --com-clis)", "uso": ["/codex:setup (login e diagnóstico)", "/codex:review --base main", "/codex:adversarial-review foco: idempotência", "/codex:status · /codex:result · /codex:cancel"], "seguranca": "Aprovado com ressalvas. Envia código à OpenAI; /codex:transfer envia a transcrição; /codex:rescue grava sem pedir a cada mudança. Portão de revisão desligado por padrão.", "fonte": "https://github.com/openai/codex-plugin-cc", "sha": "db52e28f4d9d"}, {"n": 8, "nome": "Claude HUD", "grupo": "Construir e testar", "funcao": "Barra de status com contexto e progresso", "status": "plugin", "como": "Plugin hud-statusline@sizervincio-skills (renomeado: 'claude-' é prefixo reservado)", "uso": ["Rode a skill /hud e aceite instalar a statusLine", "Ela faz backup do settings.json antes"], "seguranca": "Aprovado. Roda sob o modelo de permissões do Node, sem rede.", "fonte": "https://github.com/jarrodwatts/claude-hud", "sha": "33081ae097bc"}, {"n": 9, "nome": "Figma", "grupo": "Design e animação", "funcao": "Ler componentes e variáveis de arquivos", "status": "existente", "como": "Conector Figma já conectado na sua conta.", "uso": ["Cole um link figma.com/design/... e peça o código do frame"], "seguranca": "Conector gerenciado.", "fonte": "https://developers.figma.com/docs/figma-mcp-server/", "sha": ""}, {"n": 10, "nome": "UI UX Pro Max", "grupo": "Design e animação", "funcao": "Definir o sistema visual (paletas, fontes, guias UX)", "status": "skill", "como": "Skill vendorizada .claude/skills/ui-ux-pro-max (só a skill central)", "uso": ["\"gere um design system para um SaaS de logística\"", "\"revise a acessibilidade desta tela\""], "seguranca": "Aprovado com ressalvas. Instalada só a skill central (Python stdlib, sem rede). As 6 skills extras do plugin ficaram de fora: uma lê ~/.claude/.env e envia prompts a APIs de terceiros.", "fonte": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill", "sha": "968fb3156775"}, {"n": 11, "nome": "Impeccable", "grupo": "Design e animação", "funcao": "Refinar uma interface existente", "status": "skill", "como": "Skill vendorizada .claude/skills/impeccable (sem os hooks)", "uso": ["\"use o impeccable para polir esta página\"", "No 1º uso baixa um binário verificado por SHA-256"], "seguranca": "Aprovado com ressalvas. Hooks (rodavam o motor sem sandbox a cada edição) ficaram de fora. Telemetria desligada (IMPECCABLE_NO_TELEMETRY).", "fonte": "https://github.com/pbakaus/impeccable", "sha": "89dd7ea1627f"}, {"n": 12, "nome": "Taste Skill", "grupo": "Design e animação", "funcao": "Direção de arte de front-end com checagem em navegador", "status": "plugin", "como": "Plugin taste-skill@sizervincio-skills", "uso": ["\"crie a landing page com a taste-skill\"", "Usa Chrome headless e fotos do Wikimedia/Picsum"], "seguranca": "Aprovado com ressalvas. Hook de 'portão de entrega' bloqueia o fim até a página passar (máx. 4 vezes).", "fonte": "https://github.com/Leonxlnx/taste-skill", "sha": "952435f63ace"}, {"n": 13, "nome": "emil-design-eng", "grupo": "Design e animação", "funcao": "Interação e movimento", "status": "skill", "como": "Skills vendorizadas .claude/skills/emil-design-eng e choreograph", "uso": ["\"melhore as animações deste componente\""], "seguranca": "Aprovado. Só texto, sem scripts.", "fonte": "https://github.com/emilkowalski/skills", "sha": "cdc447ac47ad"}, {"n": 14, "nome": "HyperFrames", "grupo": "Design e animação", "funcao": "HTML animado renderizado em vídeo", "status": "plugin", "como": "Conector HyperFrames já existia. Adicionado o plugin hyperframes@sizervincio-skills (9 skills locais + CLI)", "uso": ["\"crie um vídeo de 15s com HyperFrames a partir deste roteiro\"", "Renderização local via npx hyperframes"], "seguranca": "Aprovado com ressalvas. Telemetria PostHog e 'events/feedback' automáticos DESLIGADOS (env + deny). share/publish pedem confirmação.", "fonte": "https://github.com/heygen-com/hyperframes", "sha": "8d220e765c10"}, {"n": 15, "nome": "Remotion", "grupo": "Design e animação", "funcao": "Vídeo programado em React", "status": "plugin", "como": "Plugin remotion@sizervincio-skills (skill remotion-best-practices)", "uso": ["\"crie uma composição Remotion de 1080x1920 com legenda\""], "seguranca": "Aprovado com ressalvas. 'npx skills update --yes' bloqueado (sobrescreveria a versão auditada).", "fonte": "https://github.com/remotion-dev/skills", "sha": "a3f4098a2afd"}, {"n": 16, "nome": "ffmpeg", "grupo": "Design e animação", "funcao": "Converter áudio e vídeo", "status": "existente", "como": "Já presente. install.sh só instala se faltar.", "uso": ["ffmpeg -i entrada.mov -c:v libx264 saida.mp4"], "seguranca": "Ferramenta padrão.", "fonte": "https://ffmpeg.org/download.html", "sha": ""}, {"n": 17, "nome": "Higgsfield", "grupo": "Design e animação", "funcao": "Gerar imagens e vídeos", "status": "existente", "como": "Conector Higgsfield já conectado.", "uso": ["\"gere 3 variações de imagem para este anúncio\" (confira o custo antes)"], "seguranca": "Conector gerenciado, consome créditos.", "fonte": "https://higgsfield.ai/mcp", "sha": ""}, {"n": 18, "nome": "Perplexity", "grupo": "Pesquisa e vendas", "funcao": "Pesquisa com fontes", "status": "mcp", "como": "MCP perplexity: @perplexity-ai/mcp-server@1.5.0 (exige PERPLEXITY_API_KEY)", "uso": ["\"pesquise no Perplexity o preço médio de TMS no Brasil, com fontes\""], "seguranca": "Aprovado. Chave só vai para api.perplexity.ai. 'research' é lento e caro.", "fonte": "https://github.com/perplexityai/modelcontextprotocol", "sha": "51c650ae7551"}, {"n": 19, "nome": "Claude in Chrome", "grupo": "Pesquisa e vendas", "funcao": "Operar o navegador da sua conta", "status": "manual", "como": "Instale a extensão em claude.com/chrome e rode claude --chrome no seu computador.", "uso": ["/chrome para conferir a conexão"], "seguranca": "Opera sessões logadas reais: use em abas dedicadas.", "fonte": "https://claude.com/chrome", "sha": ""}, {"n": 20, "nome": "Firecrawl", "grupo": "Pesquisa e vendas", "funcao": "Extrair texto de páginas", "status": "mcp", "como": "MCP firecrawl: firecrawl-mcp@3.42.0 (exige FIRECRAWL_API_KEY)", "uso": ["\"extraia o conteúdo das páginas de preço destes 5 concorrentes\""], "seguranca": "Aprovado. Pacote inspecionado: só fala com firecrawl.dev, sem child_process nem eval.", "fonte": "https://docs.firecrawl.dev/mcp-server", "sha": ""}, {"n": 21, "nome": "Apify", "grupo": "Pesquisa e vendas", "funcao": "Executar coletores (Actors) da Store", "status": "mcp", "como": "MCP apify HTTP (OAuth na 1ª conexão)", "uso": ["\"use um Actor do Apify para listar transportadoras em Goiânia, teto US$ 2\""], "seguranca": "Servidor do fornecedor (não auditável em código). Pago por uso.", "fonte": "https://docs.apify.com/platform/integrations/mcp", "sha": ""}, {"n": 22, "nome": "last30days", "grupo": "Pesquisa e vendas", "funcao": "Menções recentes em Reddit, X, YouTube, HN, GitHub", "status": "plugin", "como": "Plugin last30days@sizervincio-skills", "uso": ["/last30days \"caminhões elétricos Brasil\""], "seguranca": "Aprovado com ressalvas. Motor Python forçado (LAST30DAYS_ENGINE=python) para não baixar binário. Leitura de cookies do X só com consentimento.", "fonte": "https://github.com/mvanhorn/last30days-skill", "sha": "2107c767942a"}, {"n": 23, "nome": "Gemini CLI", "grupo": "Pesquisa e vendas", "funcao": "Modelos Google no terminal", "status": "script", "como": "install.sh --com-clis instala @google/gemini-cli@0.71.1", "uso": ["gemini (escolha a autenticação no 1º uso)"], "seguranca": "Fornecedor oficial; versão fixada.", "fonte": "https://github.com/google-gemini/gemini-cli", "sha": ""}, {"n": 24, "nome": "Humanizer", "grupo": "Pesquisa e vendas", "funcao": "Revisar o estilo de um texto", "status": "plugin", "como": "Plugin humanizer@sizervincio-skills", "uso": ["\"humanize este e-mail comercial\""], "seguranca": "Aprovado. Um único SKILL.md, sem scripts.", "fonte": "https://github.com/blader/humanizer", "sha": "a32f24407364"}, {"n": 25, "nome": "Metricool", "grupo": "Pesquisa e vendas", "funcao": "Agendar posts e consultar métricas", "status": "existente", "como": "Conector Metricool já conectado.", "uso": ["\"liste os posts agendados da semana\""], "seguranca": "Conector gerenciado.", "fonte": "https://metricool.com/pricing/", "sha": ""}, {"n": 26, "nome": "GPT Image", "grupo": "Conteúdo e mídia", "funcao": "Gerar ou editar imagens", "status": "existente", "como": "Já disponível pela skill codex-imagem; API OpenAI opcional com OPENAI_API_KEY.", "uso": ["\"gere com o Codex um mockup da tela\""], "seguranca": "Consome créditos da OpenAI.", "fonte": "https://developers.openai.com/api/docs/guides/image-generation", "sha": ""}, {"n": 27, "nome": "Nano Banana", "grupo": "Conteúdo e mídia", "funcao": "Edição de imagens no Gemini", "status": "manual", "como": "App Gemini ou API com GEMINI_API_KEY. Alternativas já conectadas: Higgsfield, Flora, Adobe.", "uso": ["Use no app Gemini ou via API"], "seguranca": "Chave de API do usuário.", "fonte": "https://ai.google.dev/gemini-api/docs/image-generation", "sha": ""}, {"n": 28, "nome": "ElevenLabs", "grupo": "Conteúdo e mídia", "funcao": "Locução e transcrição", "status": "mcp", "como": "MCP elevenlabs: elevenlabs-mcp==0.12.2 (exige ELEVENLABS_API_KEY)", "uso": ["\"narre este texto em PT-BR e salve o MP3\""], "seguranca": "Aprovado com ressalvas. Ligação telefônica, clonagem de voz, criação de agente e upload de base pedem confirmação. Saída restrita a ~/elevenlabs-out.", "fonte": "https://github.com/elevenlabs/elevenlabs-mcp", "sha": "c6dc1688ead5"}, {"n": 29, "nome": "Puppeteer", "grupo": "Conteúdo e mídia", "funcao": "Exportar HTML em PNG", "status": "manual", "como": "Biblioteca por projeto: npm i puppeteer dentro do projeto que precisar. Para capturas avulsas, o Playwright MCP já cobre.", "uso": ["npm i puppeteer (na pasta do projeto)"], "seguranca": "Biblioteca oficial.", "fonte": "https://github.com/puppeteer/puppeteer", "sha": ""}, {"n": 30, "nome": "Google Drive", "grupo": "Conteúdo e mídia", "funcao": "Ler e salvar arquivos", "status": "existente", "como": "Conector Google Drive já conectado.", "uso": ["\"procure no Drive a proposta do cliente X\""], "seguranca": "Conector gerenciado.", "fonte": "https://claude.com/marketplace/connectors/google-drive", "sha": ""}, {"n": 31, "nome": "Granola", "grupo": "Conteúdo e mídia", "funcao": "Notas de reunião", "status": "mcp", "como": "MCP granola HTTP (OAuth na 1ª conexão)", "uso": ["\"resuma minha última reunião no Granola\""], "seguranca": "Servidor do fornecedor.", "fonte": "https://www.granola.ai/pricing", "sha": ""}, {"n": 32, "nome": "Whisper", "grupo": "Conteúdo e mídia", "funcao": "Transcrever áudio localmente", "status": "script", "como": "install.sh --com-whisper (venv em ~/.venvs/whisper, openai-whisper==20250625)", "uso": ["~/.venvs/whisper/bin/whisper audio.wav --language Portuguese"], "seguranca": "Pacote oficial. Download grande (PyTorch).", "fonte": "https://github.com/openai/whisper", "sha": ""}, {"n": 33, "nome": "Python", "grupo": "Conteúdo e mídia", "funcao": "Transformar dados e gerar arquivos", "status": "existente", "como": "Já presente (3.13).", "uso": ["python3 -m venv .venv"], "seguranca": "", "fonte": "https://www.python.org/downloads/", "sha": ""}, {"n": 34, "nome": "Notion", "grupo": "Escritório e infraestrutura", "funcao": "Consultar e atualizar páginas", "status": "existente", "como": "Já configurado pelo plugin marketing (MCP mcp.notion.com).", "uso": ["\"leia a página Roadmap no Notion\""], "seguranca": "Conector gerenciado.", "fonte": "https://claude.com/marketplace/connectors/notion", "sha": ""}, {"n": 35, "nome": "Gmail", "grupo": "Escritório e infraestrutura", "funcao": "Buscar mensagens e criar rascunhos", "status": "existente", "como": "Conector Gmail já conectado.", "uso": ["\"crie um rascunho de follow-up para o cliente X\""], "seguranca": "Conector gerenciado.", "fonte": "https://claude.com/marketplace/connectors/gmail", "sha": ""}, {"n": 36, "nome": "Google Calendar", "grupo": "Escritório e infraestrutura", "funcao": "Disponibilidade e reservas", "status": "existente", "como": "Conector Google Calendar já conectado.", "uso": ["\"quais horários livres tenho na quinta?\""], "seguranca": "Conector gerenciado.", "fonte": "https://claude.com/marketplace/connectors/google-calendar", "sha": ""}, {"n": 37, "nome": "Slack", "grupo": "Escritório e infraestrutura", "funcao": "Ler canais e publicar", "status": "existente", "como": "Já configurado pelo plugin marketing (MCP mcp.slack.com).", "uso": ["\"resuma o canal #vendas de hoje\""], "seguranca": "Conector gerenciado.", "fonte": "https://claude.com/marketplace/connectors/slack", "sha": ""}, {"n": 38, "nome": "Zapier", "grupo": "Escritório e infraestrutura", "funcao": "Executar ações em apps", "status": "manual", "como": "Crie o servidor em zapier.com/mcp, exporte ZAPIER_MCP_URL e rode o install.sh de novo.", "uso": ["Depois: \"crie um card no Trello via Zapier\""], "seguranca": "URL pessoal = credencial: não versionar.", "fonte": "https://zapier.com/mcp", "sha": ""}, {"n": 39, "nome": "Caveman", "grupo": "Escritório e infraestrutura", "funcao": "Respostas mais curtas", "status": "skill", "como": "Skill vendorizada .claude/skills/caveman (só a central, sem hooks)", "uso": ["/caveman para ativar o modo enxuto na conversa"], "seguranca": "Aprovado parcialmente. Skills de gateway (roteiam LLM para caveman.so) e hooks em todo prompt ficaram de fora.", "fonte": "https://github.com/JuliusBrussee/caveman", "sha": "a8c62ab1661"}, {"n": 40, "nome": "find-skills", "grupo": "Escritório e infraestrutura", "funcao": "Descobrir skills por tarefa", "status": "skill", "como": "Skill vendorizada .claude/skills/find-skills (com trava de auditoria)", "uso": ["\"existe uma skill para changelog?\""], "seguranca": "Aprovado com edição: removido o '-y' (instalava sem confirmar), CLI fixada em skills@1.9.1, telemetria desligada, revisão obrigatória antes de instalar.", "fonte": "https://github.com/vercel-labs/skills", "sha": "e7fd0e9e52f0"}, {"n": 41, "nome": "Node.js", "grupo": "Escritório e infraestrutura", "funcao": "Executar JS, npm e npx", "status": "existente", "como": "Já presente (22.x).", "uso": ["node --version"], "seguranca": "", "fonte": "https://nodejs.org/en/download", "sha": ""}, {"n": 42, "nome": "Ollama", "grupo": "Escritório e infraestrutura", "funcao": "Modelos locais", "status": "manual", "como": "Instale pelo instalador oficial (ollama.com/download). No Linux o oficial é curl|sh: baixe, leia e só então rode.", "uso": ["ollama run llama3.2"], "seguranca": "Fora do script para não executar curl|sh.", "fonte": "https://ollama.com/download", "sha": ""}, {"n": 43, "nome": "treg (seção 6 do guia)", "grupo": "Pesquisa e vendas", "funcao": "Prospecção: Google Maps, e-mail por domínio, 4.000+ ferramentas", "status": "plugin", "como": "Plugin treg@sizervincio-skills (skill + MCP https://treg.to/mcp/). O install.sh de treg.to foi REPROVADO.", "uso": ["\"use o treg para listar 20 transportadoras em Anápolis, teto US$ 3\"", "Antes: treg catalog get para ver o preço"], "seguranca": "Plugin aprovado. Instalador REPROVADO: conteúdo gerado pelo servidor na hora, canal beta que baixa e executa outro script, binário com checksum do mesmo servidor.", "fonte": "https://github.com/superdesigndev/treg", "sha": "4b48c1d3955c"}];
+const STATUS = {
+  plugin:{label:"Plugin instalado"}, skill:{label:"Skill instalada"}, mcp:{label:"MCP instalado"},
+  existente:{label:"Já existia"}, script:{label:"Instalador local"}, manual:{label:"Ação manual"}
+};
+const FLOWS = [
+  {t:"Revisar antes do commit",p:["superpowers","codex","Playwright"],
+   d:"Plano e TDD com o Superpowers, segunda opinião do Codex, teste de interface no navegador.",
+   q:"Planeje a mudança com superpowers, implemente com TDD, rode /codex:review --base main e teste o fluxo no Playwright."},
+  {t:"Prospecção comercial",p:["treg","Firecrawl","Humanizer","Gmail"],
+   d:"Lista deduplicada por nicho e cidade, enriquecimento no site, rascunho humanizado no Gmail.",
+   q:"Use o treg para 20 transportadoras em Goiânia (teto US$ 3), confira o site com Firecrawl e crie rascunhos humanizados no Gmail. Mostre o custo antes."},
+  {t:"Interface premium",p:["ui-ux-pro-max","taste-skill","impeccable","Playwright"],
+   d:"Sistema visual, direção de arte, polimento e verificação em 390 px e 1440 px.",
+   q:"Gere o design system com ui-ux-pro-max, construa com a taste-skill, refine com impeccable e valide no Playwright em 390 e 1440 px."},
+  {t:"Vídeo curto com locução",p:["HyperFrames","ElevenLabs","ffmpeg"],
+   d:"Roteiro em HTML animado, narração em PT-BR, ajuste final de formato.",
+   q:"Crie um vídeo vertical de 20s com HyperFrames, narre com ElevenLabs em português e exporte MP4 1080x1920."},
+  {t:"Pesquisa de mercado",p:["last30days","Perplexity","Notion"],
+   d:"Sinais recentes de redes, pesquisa com fontes e registro no Notion.",
+   q:"Rode /last30days sobre TMS para transportadoras, complemente com Perplexity citando fontes e salve o resumo no Notion."},
+  {t:"Entender um repositório",p:["graphify","superpowers"],
+   d:"Grafo de dependências e plano de mudança com base nele.",
+   q:"Mapeie este repositório com o graphify e, a partir do grafo, escreva um plano de refatoração com superpowers."}
+];
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let fStatus = "todos", fGrupo = "todos";
+
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1600)}
+async function copy(text){
+  try{await navigator.clipboard.writeText(text);toast("Copiado")}
+  catch(e){const r=document.createRange(),ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");toast("Copiado")}catch(_){toast("Selecione e copie manualmente")}ta.remove()}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(b)copy(b.getAttribute("data-copy"))});
+
+function verdictClass(s){s=s.toLowerCase();if(s.includes("reprovad")||s.includes("rejeit"))return s.includes("plugin aprovado")?"v-warn":"v-bad";
+  if(s.includes("ressalva")||s.includes("parcial")||s.includes("editad")||s.includes("só "))return "v-warn";if(s.includes("aprovado"))return "v-ok";return ""}
+
+function renderTally(){
+  const c={};DATA.forEach(i=>c[i.status]=(c[i.status]||0)+1);
+  $("#tally").innerHTML=Object.keys(STATUS).filter(k=>c[k]).map(k=>`<span><b>${c[k]}</b>${STATUS[k].label}</span>`).join("");
+}
+function renderFilters(){
+  const st=["todos",...Object.keys(STATUS)];
+  $("#f-status").innerHTML=st.map(k=>`<button type="button" class="chip" data-st="${k}" aria-pressed="${k===fStatus}">${k==="todos"?"Todos":STATUS[k].label}</button>`).join("");
+  const gr=["todos",...new Set(DATA.map(i=>i.grupo))];
+  $("#f-grupo").innerHTML=gr.map(g=>`<button type="button" class="chip" data-gr="${esc(g)}" aria-pressed="${g===fGrupo}">${g==="todos"?"Todos os grupos":esc(g)}</button>`).join("");
+}
+function card(i){
+  const uso=i.uso.map(u=>`<li><span>${esc(u)}</span><button type="button" data-copy="${esc(u.replace(/^Peça: /,""))}" aria-label="Copiar">copiar</button></li>`).join("");
+  return `<article class="card">
+    <div class="row"><div><div class="num">#${String(i.n).padStart(2,"0")} · ${esc(i.grupo)}</div><h3>${esc(i.nome)}</h3></div>
+    <span class="tag s-${i.status}">${STATUS[i.status].label}</span></div>
+    <p class="fn">${esc(i.funcao)}</p>
+    <dl><div><dt>Onde está</dt><dd>${esc(i.como)}</dd></div>
+    <div><dt>Como acionar</dt><dd><ul class="uso">${uso}</ul></dd></div></dl>
+    ${i.seguranca?`<p class="sec ${verdictClass(i.seguranca)}">${esc(i.seguranca)}</p>`:""}
+    <div class="src"><a href="${esc(i.fonte)}" target="_blank" rel="noopener">Origem</a>${i.sha?`<span class="sha" title="Commit auditado">${esc(i.sha)}</span>`:""}</div>
+  </article>`;
+}
+function render(){
+  const q=$("#q").value.trim().toLowerCase();
+  const list=DATA.filter(i=>(fStatus==="todos"||i.status===fStatus)&&(fGrupo==="todos"||i.grupo===fGrupo)&&
+    (!q||[i.nome,i.funcao,i.como,i.grupo,i.uso.join(" ")].join(" ").toLowerCase().includes(q)));
+  $("#grid").innerHTML=list.length?list.map(card).join(""):`<div class="empty">Nada encontrado para esse filtro. Limpe a busca ou escolha “Todos”.</div>`;
+  $("#count").textContent=`${list.length} de ${DATA.length}`;
+}
+function renderFlows(){
+  $("#flows").innerHTML=FLOWS.map(f=>`<div class="flow"><h3>${esc(f.t)}</h3>
+    <div class="pipe">${f.p.map(x=>`<span>${esc(x)}</span>`).join("<i>→</i>")}</div>
+    <p class="note">${esc(f.d)}</p>
+    <div class="prompt"><span>${esc(f.q)}</span><button type="button" class="chip" data-copy="${esc(f.q)}">Copiar</button></div></div>`).join("");
+}
+document.addEventListener("click",e=>{
+  const s=e.target.closest("[data-st]");if(s){fStatus=s.dataset.st;renderFilters();render()}
+  const g=e.target.closest("[data-gr]");if(g){fGrupo=g.dataset.gr;renderFilters();render()}
+});
+$("#q").addEventListener("input",render);
+renderTally();renderFilters();render();renderFlows();
+</script>

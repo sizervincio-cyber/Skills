@@ -1,0 +1,6 @@
+.playwright-mcp/
+.taste-skill/
+graphify-out/
+.claude/settings.local.json
+.env
+*.local.json

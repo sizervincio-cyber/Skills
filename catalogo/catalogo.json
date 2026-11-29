@@ -1,0 +1,622 @@
+[
+ {
+  "n": 1,
+  "nome": "Superpowers",
+  "grupo": "Construir e testar",
+  "funcao": "Planejar, TDD, depurar e revisar mudanças com subagentes",
+  "status": "plugin",
+  "como": "Plugin superpowers@sizervincio-skills",
+  "uso": [
+   "Peça: \"planeje esta feature antes de codar\" (writing-plans)",
+   "\"depure este erro sistematicamente\" (systematic-debugging)",
+   "\"revise meu código antes do PR\" (requesting-code-review)"
+  ],
+  "seguranca": "Aprovado. Hook SessionStart só injeta o texto da skill using-superpowers; sem rede.",
+  "fonte": "https://github.com/obra/superpowers",
+  "sha": "22f0b463e7a5"
+ },
+ {
+  "n": 2,
+  "nome": "gstack",
+  "grupo": "Construir e testar",
+  "funcao": "Planejamento, revisão e QA com navegador de teste",
+  "status": "script",
+  "como": "install.sh --com-gstack (commit fixado, hooks globais desligados, sem --team)",
+  "uso": [
+   "/review, /qa, /office-hours após instalar",
+   "Responda 'off' ao convite de telemetria"
+  ],
+  "seguranca": "Aprovado com ressalvas. Setup instala 6 hooks globais por padrão e o modo --team faz auto-upgrade não fixado: ambos desligados no script.",
+  "fonte": "https://github.com/garrytan/gstack",
+  "sha": "4cb7e40547c9"
+ },
+ {
+  "n": 3,
+  "nome": "graphify",
+  "grupo": "Construir e testar",
+  "funcao": "Consultar um grafo de conhecimento do projeto",
+  "status": "skill",
+  "como": "Skill vendorizada em .claude/skills/graphify + CLI graphifyy==0.9.123 (install.sh --com-clis)",
+  "uso": [
+   "\"use o graphify para mapear este repositório\"",
+   "\"quais módulos dependem de X?\""
+  ],
+  "seguranca": "Aprovado só como skill. Hooks do plugin REJEITADOS (rodavam código do PyPI antes de cada Read/Bash). Instalação automática da skill foi fixada em 0.9.123.",
+  "fonte": "https://github.com/Graphify-Labs/graphify",
+  "sha": "5d962d2da8a9"
+ },
+ {
+  "n": 4,
+  "nome": "GitHub CLI",
+  "grupo": "Construir e testar",
+  "funcao": "Issues, PRs e CI pelo terminal",
+  "status": "existente",
+  "como": "Já presente (gh). install.sh só instala se faltar (brew/winget).",
+  "uso": [
+   "gh auth login",
+   "gh pr status",
+   "gh run list"
+  ],
+  "seguranca": "Fornecedor oficial (GitHub).",
+  "fonte": "https://github.com/cli/cli",
+  "sha": ""
+ },
+ {
+  "n": 5,
+  "nome": "Vercel",
+  "grupo": "Construir e testar",
+  "funcao": "Projetos, logs e deploy",
+  "status": "plugin",
+  "como": "Plugin vercel@sizervincio-skills (40 skills, 4 comandos, MCP oficial OAuth) + CLI vercel@68.0.0 opcional",
+  "uso": [
+   "/vercel:status",
+   "/vercel:deploy (pede confirmação)",
+   "\"veja os logs do último deploy\""
+  ],
+  "seguranca": "Aprovado com ressalvas. Telemetria padrão ligada: desligada com VERCEL_PLUGIN_TELEMETRY=off. 'vercel deploy' fica em modo perguntar.",
+  "fonte": "https://github.com/vercel/vercel-plugin",
+  "sha": "50af4780eed8"
+ },
+ {
+  "n": 6,
+  "nome": "Playwright MCP",
+  "grupo": "Construir e testar",
+  "funcao": "Testar interface num navegador real",
+  "status": "mcp",
+  "como": "MCP playwright: @playwright/mcp@0.0.86 --isolated --no-webmcp",
+  "uso": [
+   "\"abra localhost:3000 e teste o fluxo de login\"",
+   "\"tire screenshot da home em 390px\""
+  ],
+  "seguranca": "Aprovado com ressalvas. browser_run_code_unsafe BLOQUEADO; perfil isolado (sem cookies persistidos); ferramentas registradas por páginas desligadas.",
+  "fonte": "https://github.com/microsoft/playwright-mcp",
+  "sha": "2337aff0213d"
+ },
+ {
+  "n": 7,
+  "nome": "Codex no Claude Code",
+  "grupo": "Construir e testar",
+  "funcao": "Segunda revisão de código pela OpenAI",
+  "status": "plugin",
+  "como": "Plugin codex@sizervincio-skills + Codex CLI @openai/codex@0.172.0 (install.sh --com-clis)",
+  "uso": [
+   "/codex:setup (login e diagnóstico)",
+   "/codex:review --base main",
+   "/codex:adversarial-review foco: idempotência",
+   "/codex:status · /codex:result · /codex:cancel"
+  ],
+  "seguranca": "Aprovado com ressalvas. Envia código à OpenAI; /codex:transfer envia a transcrição; /codex:rescue grava sem pedir a cada mudança. Portão de revisão desligado por padrão.",
+  "fonte": "https://github.com/openai/codex-plugin-cc",
+  "sha": "db52e28f4d9d"
+ },
+ {
+  "n": 8,
+  "nome": "Claude HUD",
+  "grupo": "Construir e testar",
+  "funcao": "Barra de status com contexto e progresso",
+  "status": "plugin",
+  "como": "Plugin hud-statusline@sizervincio-skills (renomeado: 'claude-' é prefixo reservado)",
+  "uso": [
+   "Rode a skill /hud e aceite instalar a statusLine",
+   "Ela faz backup do settings.json antes"
+  ],
+  "seguranca": "Aprovado. Roda sob o modelo de permissões do Node, sem rede.",
+  "fonte": "https://github.com/jarrodwatts/claude-hud",
+  "sha": "33081ae097bc"
+ },
+ {
+  "n": 9,
+  "nome": "Figma",
+  "grupo": "Design e animação",
+  "funcao": "Ler componentes e variáveis de arquivos",
+  "status": "existente",
+  "como": "Conector Figma já conectado na sua conta.",
+  "uso": [
+   "Cole um link figma.com/design/... e peça o código do frame"
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://developers.figma.com/docs/figma-mcp-server/",
+  "sha": ""
+ },
+ {
+  "n": 10,
+  "nome": "UI UX Pro Max",
+  "grupo": "Design e animação",
+  "funcao": "Definir o sistema visual (paletas, fontes, guias UX)",
+  "status": "skill",
+  "como": "Skill vendorizada .claude/skills/ui-ux-pro-max (só a skill central)",
+  "uso": [
+   "\"gere um design system para um SaaS de logística\"",
+   "\"revise a acessibilidade desta tela\""
+  ],
+  "seguranca": "Aprovado com ressalvas. Instalada só a skill central (Python stdlib, sem rede). As 6 skills extras do plugin ficaram de fora: uma lê ~/.claude/.env e envia prompts a APIs de terceiros.",
+  "fonte": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "sha": "968fb3156775"
+ },
+ {
+  "n": 11,
+  "nome": "Impeccable",
+  "grupo": "Design e animação",
+  "funcao": "Refinar uma interface existente",
+  "status": "skill",
+  "como": "Skill vendorizada .claude/skills/impeccable (sem os hooks)",
+  "uso": [
+   "\"use o impeccable para polir esta página\"",
+   "No 1º uso baixa um binário verificado por SHA-256"
+  ],
+  "seguranca": "Aprovado com ressalvas. Hooks (rodavam o motor sem sandbox a cada edição) ficaram de fora. Telemetria desligada (IMPECCABLE_NO_TELEMETRY).",
+  "fonte": "https://github.com/pbakaus/impeccable",
+  "sha": "89dd7ea1627f"
+ },
+ {
+  "n": 12,
+  "nome": "Taste Skill",
+  "grupo": "Design e animação",
+  "funcao": "Direção de arte de front-end com checagem em navegador",
+  "status": "plugin",
+  "como": "Plugin taste-skill@sizervincio-skills",
+  "uso": [
+   "\"crie a landing page com a taste-skill\"",
+   "Usa Chrome headless e fotos do Wikimedia/Picsum"
+  ],
+  "seguranca": "Aprovado com ressalvas. Hook de 'portão de entrega' bloqueia o fim até a página passar (máx. 4 vezes).",
+  "fonte": "https://github.com/Leonxlnx/taste-skill",
+  "sha": "952435f63ace"
+ },
+ {
+  "n": 13,
+  "nome": "emil-design-eng",
+  "grupo": "Design e animação",
+  "funcao": "Interação e movimento",
+  "status": "skill",
+  "como": "Skills vendorizadas .claude/skills/emil-design-eng e choreograph",
+  "uso": [
+   "\"melhore as animações deste componente\""
+  ],
+  "seguranca": "Aprovado. Só texto, sem scripts.",
+  "fonte": "https://github.com/emilkowalski/skills",
+  "sha": "cdc447ac47ad"
+ },
+ {
+  "n": 14,
+  "nome": "HyperFrames",
+  "grupo": "Design e animação",
+  "funcao": "HTML animado renderizado em vídeo",
+  "status": "plugin",
+  "como": "Conector HyperFrames já existia. Adicionado o plugin hyperframes@sizervincio-skills (9 skills locais + CLI)",
+  "uso": [
+   "\"crie um vídeo de 15s com HyperFrames a partir deste roteiro\"",
+   "Renderização local via npx hyperframes"
+  ],
+  "seguranca": "Aprovado com ressalvas. Telemetria PostHog e 'events/feedback' automáticos DESLIGADOS (env + deny). share/publish pedem confirmação.",
+  "fonte": "https://github.com/heygen-com/hyperframes",
+  "sha": "8d220e765c10"
+ },
+ {
+  "n": 15,
+  "nome": "Remotion",
+  "grupo": "Design e animação",
+  "funcao": "Vídeo programado em React",
+  "status": "plugin",
+  "como": "Plugin remotion@sizervincio-skills (skill remotion-best-practices)",
+  "uso": [
+   "\"crie uma composição Remotion de 1080x1920 com legenda\""
+  ],
+  "seguranca": "Aprovado com ressalvas. 'npx skills update --yes' bloqueado (sobrescreveria a versão auditada).",
+  "fonte": "https://github.com/remotion-dev/skills",
+  "sha": "a3f4098a2afd"
+ },
+ {
+  "n": 16,
+  "nome": "ffmpeg",
+  "grupo": "Design e animação",
+  "funcao": "Converter áudio e vídeo",
+  "status": "existente",
+  "como": "Já presente. install.sh só instala se faltar.",
+  "uso": [
+   "ffmpeg -i entrada.mov -c:v libx264 saida.mp4"
+  ],
+  "seguranca": "Ferramenta padrão.",
+  "fonte": "https://ffmpeg.org/download.html",
+  "sha": ""
+ },
+ {
+  "n": 17,
+  "nome": "Higgsfield",
+  "grupo": "Design e animação",
+  "funcao": "Gerar imagens e vídeos",
+  "status": "existente",
+  "como": "Conector Higgsfield já conectado.",
+  "uso": [
+   "\"gere 3 variações de imagem para este anúncio\" (confira o custo antes)"
+  ],
+  "seguranca": "Conector gerenciado, consome créditos.",
+  "fonte": "https://higgsfield.ai/mcp",
+  "sha": ""
+ },
+ {
+  "n": 18,
+  "nome": "Perplexity",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Pesquisa com fontes",
+  "status": "mcp",
+  "como": "MCP perplexity: @perplexity-ai/mcp-server@1.5.0 (exige PERPLEXITY_API_KEY)",
+  "uso": [
+   "\"pesquise no Perplexity o preço médio de TMS no Brasil, com fontes\""
+  ],
+  "seguranca": "Aprovado. Chave só vai para api.perplexity.ai. 'research' é lento e caro.",
+  "fonte": "https://github.com/perplexityai/modelcontextprotocol",
+  "sha": "51c650ae7551"
+ },
+ {
+  "n": 19,
+  "nome": "Claude in Chrome",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Operar o navegador da sua conta",
+  "status": "manual",
+  "como": "Instale a extensão em claude.com/chrome e rode claude --chrome no seu computador.",
+  "uso": [
+   "/chrome para conferir a conexão"
+  ],
+  "seguranca": "Opera sessões logadas reais: use em abas dedicadas.",
+  "fonte": "https://claude.com/chrome",
+  "sha": ""
+ },
+ {
+  "n": 20,
+  "nome": "Firecrawl",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Extrair texto de páginas",
+  "status": "mcp",
+  "como": "MCP firecrawl: firecrawl-mcp@3.42.0 (exige FIRECRAWL_API_KEY)",
+  "uso": [
+   "\"extraia o conteúdo das páginas de preço destes 5 concorrentes\""
+  ],
+  "seguranca": "Aprovado. Pacote inspecionado: só fala com firecrawl.dev, sem child_process nem eval.",
+  "fonte": "https://docs.firecrawl.dev/mcp-server",
+  "sha": ""
+ },
+ {
+  "n": 21,
+  "nome": "Apify",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Executar coletores (Actors) da Store",
+  "status": "mcp",
+  "como": "MCP apify HTTP (OAuth na 1ª conexão)",
+  "uso": [
+   "\"use um Actor do Apify para listar transportadoras em Goiânia, teto US$ 2\""
+  ],
+  "seguranca": "Servidor do fornecedor (não auditável em código). Pago por uso.",
+  "fonte": "https://docs.apify.com/platform/integrations/mcp",
+  "sha": ""
+ },
+ {
+  "n": 22,
+  "nome": "last30days",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Menções recentes em Reddit, X, YouTube, HN, GitHub",
+  "status": "plugin",
+  "como": "Plugin last30days@sizervincio-skills",
+  "uso": [
+   "/last30days \"caminhões elétricos Brasil\""
+  ],
+  "seguranca": "Aprovado com ressalvas. Motor Python forçado (LAST30DAYS_ENGINE=python) para não baixar binário. Leitura de cookies do X só com consentimento.",
+  "fonte": "https://github.com/mvanhorn/last30days-skill",
+  "sha": "2107c767942a"
+ },
+ {
+  "n": 23,
+  "nome": "Gemini CLI",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Modelos Google no terminal",
+  "status": "script",
+  "como": "install.sh --com-clis instala @google/gemini-cli@0.71.1",
+  "uso": [
+   "gemini (escolha a autenticação no 1º uso)"
+  ],
+  "seguranca": "Fornecedor oficial; versão fixada.",
+  "fonte": "https://github.com/google-gemini/gemini-cli",
+  "sha": ""
+ },
+ {
+  "n": 24,
+  "nome": "Humanizer",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Revisar o estilo de um texto",
+  "status": "plugin",
+  "como": "Plugin humanizer@sizervincio-skills",
+  "uso": [
+   "\"humanize este e-mail comercial\""
+  ],
+  "seguranca": "Aprovado. Um único SKILL.md, sem scripts.",
+  "fonte": "https://github.com/blader/humanizer",
+  "sha": "a32f24407364"
+ },
+ {
+  "n": 25,
+  "nome": "Metricool",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Agendar posts e consultar métricas",
+  "status": "existente",
+  "como": "Conector Metricool já conectado.",
+  "uso": [
+   "\"liste os posts agendados da semana\""
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://metricool.com/pricing/",
+  "sha": ""
+ },
+ {
+  "n": 26,
+  "nome": "GPT Image",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Gerar ou editar imagens",
+  "status": "existente",
+  "como": "Já disponível pela skill codex-imagem; API OpenAI opcional com OPENAI_API_KEY.",
+  "uso": [
+   "\"gere com o Codex um mockup da tela\""
+  ],
+  "seguranca": "Consome créditos da OpenAI.",
+  "fonte": "https://developers.openai.com/api/docs/guides/image-generation",
+  "sha": ""
+ },
+ {
+  "n": 27,
+  "nome": "Nano Banana",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Edição de imagens no Gemini",
+  "status": "manual",
+  "como": "App Gemini ou API com GEMINI_API_KEY. Alternativas já conectadas: Higgsfield, Flora, Adobe.",
+  "uso": [
+   "Use no app Gemini ou via API"
+  ],
+  "seguranca": "Chave de API do usuário.",
+  "fonte": "https://ai.google.dev/gemini-api/docs/image-generation",
+  "sha": ""
+ },
+ {
+  "n": 28,
+  "nome": "ElevenLabs",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Locução e transcrição",
+  "status": "mcp",
+  "como": "MCP elevenlabs: elevenlabs-mcp==0.12.2 (exige ELEVENLABS_API_KEY)",
+  "uso": [
+   "\"narre este texto em PT-BR e salve o MP3\""
+  ],
+  "seguranca": "Aprovado com ressalvas. Ligação telefônica, clonagem de voz, criação de agente e upload de base pedem confirmação. Saída restrita a ~/elevenlabs-out.",
+  "fonte": "https://github.com/elevenlabs/elevenlabs-mcp",
+  "sha": "c6dc1688ead5"
+ },
+ {
+  "n": 29,
+  "nome": "Puppeteer",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Exportar HTML em PNG",
+  "status": "manual",
+  "como": "Biblioteca por projeto: npm i puppeteer dentro do projeto que precisar. Para capturas avulsas, o Playwright MCP já cobre.",
+  "uso": [
+   "npm i puppeteer (na pasta do projeto)"
+  ],
+  "seguranca": "Biblioteca oficial.",
+  "fonte": "https://github.com/puppeteer/puppeteer",
+  "sha": ""
+ },
+ {
+  "n": 30,
+  "nome": "Google Drive",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Ler e salvar arquivos",
+  "status": "existente",
+  "como": "Conector Google Drive já conectado.",
+  "uso": [
+   "\"procure no Drive a proposta do cliente X\""
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://claude.com/marketplace/connectors/google-drive",
+  "sha": ""
+ },
+ {
+  "n": 31,
+  "nome": "Granola",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Notas de reunião",
+  "status": "mcp",
+  "como": "MCP granola HTTP (OAuth na 1ª conexão)",
+  "uso": [
+   "\"resuma minha última reunião no Granola\""
+  ],
+  "seguranca": "Servidor do fornecedor.",
+  "fonte": "https://www.granola.ai/pricing",
+  "sha": ""
+ },
+ {
+  "n": 32,
+  "nome": "Whisper",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Transcrever áudio localmente",
+  "status": "script",
+  "como": "install.sh --com-whisper (venv em ~/.venvs/whisper, openai-whisper==20250625)",
+  "uso": [
+   "~/.venvs/whisper/bin/whisper audio.wav --language Portuguese"
+  ],
+  "seguranca": "Pacote oficial. Download grande (PyTorch).",
+  "fonte": "https://github.com/openai/whisper",
+  "sha": ""
+ },
+ {
+  "n": 33,
+  "nome": "Python",
+  "grupo": "Conteúdo e mídia",
+  "funcao": "Transformar dados e gerar arquivos",
+  "status": "existente",
+  "como": "Já presente (3.13).",
+  "uso": [
+   "python3 -m venv .venv"
+  ],
+  "seguranca": "",
+  "fonte": "https://www.python.org/downloads/",
+  "sha": ""
+ },
+ {
+  "n": 34,
+  "nome": "Notion",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Consultar e atualizar páginas",
+  "status": "existente",
+  "como": "Já configurado pelo plugin marketing (MCP mcp.notion.com).",
+  "uso": [
+   "\"leia a página Roadmap no Notion\""
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://claude.com/marketplace/connectors/notion",
+  "sha": ""
+ },
+ {
+  "n": 35,
+  "nome": "Gmail",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Buscar mensagens e criar rascunhos",
+  "status": "existente",
+  "como": "Conector Gmail já conectado.",
+  "uso": [
+   "\"crie um rascunho de follow-up para o cliente X\""
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://claude.com/marketplace/connectors/gmail",
+  "sha": ""
+ },
+ {
+  "n": 36,
+  "nome": "Google Calendar",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Disponibilidade e reservas",
+  "status": "existente",
+  "como": "Conector Google Calendar já conectado.",
+  "uso": [
+   "\"quais horários livres tenho na quinta?\""
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://claude.com/marketplace/connectors/google-calendar",
+  "sha": ""
+ },
+ {
+  "n": 37,
+  "nome": "Slack",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Ler canais e publicar",
+  "status": "existente",
+  "como": "Já configurado pelo plugin marketing (MCP mcp.slack.com).",
+  "uso": [
+   "\"resuma o canal #vendas de hoje\""
+  ],
+  "seguranca": "Conector gerenciado.",
+  "fonte": "https://claude.com/marketplace/connectors/slack",
+  "sha": ""
+ },
+ {
+  "n": 38,
+  "nome": "Zapier",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Executar ações em apps",
+  "status": "manual",
+  "como": "Crie o servidor em zapier.com/mcp, exporte ZAPIER_MCP_URL e rode o install.sh de novo.",
+  "uso": [
+   "Depois: \"crie um card no Trello via Zapier\""
+  ],
+  "seguranca": "URL pessoal = credencial: não versionar.",
+  "fonte": "https://zapier.com/mcp",
+  "sha": ""
+ },
+ {
+  "n": 39,
+  "nome": "Caveman",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Respostas mais curtas",
+  "status": "skill",
+  "como": "Skill vendorizada .claude/skills/caveman (só a central, sem hooks)",
+  "uso": [
+   "/caveman para ativar o modo enxuto na conversa"
+  ],
+  "seguranca": "Aprovado parcialmente. Skills de gateway (roteiam LLM para caveman.so) e hooks em todo prompt ficaram de fora.",
+  "fonte": "https://github.com/JuliusBrussee/caveman",
+  "sha": "a8c62ab1661"
+ },
+ {
+  "n": 40,
+  "nome": "find-skills",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Descobrir skills por tarefa",
+  "status": "skill",
+  "como": "Skill vendorizada .claude/skills/find-skills (com trava de auditoria)",
+  "uso": [
+   "\"existe uma skill para changelog?\""
+  ],
+  "seguranca": "Aprovado com edição: removido o '-y' (instalava sem confirmar), CLI fixada em skills@1.9.1, telemetria desligada, revisão obrigatória antes de instalar.",
+  "fonte": "https://github.com/vercel-labs/skills",
+  "sha": "e7fd0e9e52f0"
+ },
+ {
+  "n": 41,
+  "nome": "Node.js",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Executar JS, npm e npx",
+  "status": "existente",
+  "como": "Já presente (22.x).",
+  "uso": [
+   "node --version"
+  ],
+  "seguranca": "",
+  "fonte": "https://nodejs.org/en/download",
+  "sha": ""
+ },
+ {
+  "n": 42,
+  "nome": "Ollama",
+  "grupo": "Escritório e infraestrutura",
+  "funcao": "Modelos locais",
+  "status": "manual",
+  "como": "Instale pelo instalador oficial (ollama.com/download). No Linux o oficial é curl|sh: baixe, leia e só então rode.",
+  "uso": [
+   "ollama run llama3.2"
+  ],
+  "seguranca": "Fora do script para não executar curl|sh.",
+  "fonte": "https://ollama.com/download",
+  "sha": ""
+ },
+ {
+  "n": 43,
+  "nome": "treg (seção 6 do guia)",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Prospecção: Google Maps, e-mail por domínio, 4.000+ ferramentas",
+  "status": "plugin",
+  "como": "Plugin treg@sizervincio-skills (skill + MCP https://treg.to/mcp/). O install.sh de treg.to foi REPROVADO.",
+  "uso": [
+   "\"use o treg para listar 20 transportadoras em Anápolis, teto US$ 3\"",
+   "Antes: treg catalog get para ver o preço"
+  ],
+  "seguranca": "Plugin aprovado. Instalador REPROVADO: conteúdo gerado pelo servidor na hora, canal beta que baixa e executa outro script, binário com checksum do mesmo servidor.",
+  "fonte": "https://github.com/superdesigndev/treg",
+  "sha": "4b48c1d3955c"
+ }
+]
