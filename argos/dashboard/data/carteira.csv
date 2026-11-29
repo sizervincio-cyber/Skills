@@ -1,0 +1,872 @@
+instituicao,trimestre,segmento,modalidade,saldo_bi,participacao_pct,vencido15_pct
+BNDES,2025T1,PF,PF Outros Créditos,0.0,0.001,0.0
+BNDES,2025T1,PJ,PJ Infraestrutura e projetos,326.59,96.886,0.039
+BNDES,2025T1,PJ,PJ Rural e Agroindustrial,10.5,3.114,0.0
+BNDES,2025T2,PF,PF Outros Créditos,0.0,0.001,0.0
+BNDES,2025T2,PJ,PJ Infraestrutura e projetos,330.61,96.788,0.014
+BNDES,2025T2,PJ,PJ Rural e Agroindustrial,10.97,3.212,0.0
+BNDES,2025T3,PF,PF Outros Créditos,0.0,0.001,0.0
+BNDES,2025T3,PJ,PJ Infraestrutura e projetos,334.97,96.653,0.029
+BNDES,2025T3,PJ,PJ Rural e Agroindustrial,11.6,3.346,0.0
+BNDES,2025T4,PF,PF Outros Créditos,0.0,0.0,0.0
+BNDES,2025T4,PJ,PJ Infraestrutura e projetos,348.44,96.618,0.029
+BNDES,2025T4,PJ,PJ Rural e Agroindustrial,12.2,3.382,0.0
+BNDES,2026T1,PF,PF Outros Créditos,0.01,0.002,0.0
+BNDES,2026T1,PJ,PJ Infraestrutura e projetos,349.98,96.538,0.044
+BNDES,2026T1,PJ,PJ Rural e Agroindustrial,12.54,3.46,0.0
+BNDES,2026T2,PF,PF Outros Créditos,0.01,0.002,0.0
+BNDES,2026T2,PJ,PJ Infraestrutura e projetos,354.95,96.473,0.035
+BNDES,2026T2,PJ,PJ Rural e Agroindustrial,12.97,3.525,0.0
+Banco Sicoob,2025T1,PF,PF Cartão de Crédito,10.43,29.789,1.244
+Banco Sicoob,2025T1,PF,PF Consignado,3.58,10.23,0.506
+Banco Sicoob,2025T1,PF,PF Pessoal sem consignação,0.47,1.355,1.705
+Banco Sicoob,2025T1,PF,PF Habitação,0.96,2.736,0.27
+Banco Sicoob,2025T1,PF,PF Outros Créditos,0.04,0.118,0.132
+Banco Sicoob,2025T1,PF,PF Rural e Agroindustrial,7.49,21.401,0.0
+Banco Sicoob,2025T1,PJ,PJ Capital de Giro,2.34,6.681,0.0
+Banco Sicoob,2025T1,PJ,PJ Conta garantida,0.0,0.0,0.0
+Banco Sicoob,2025T1,PJ,PJ Comércio Exterior,0.53,1.524,0.624
+Banco Sicoob,2025T1,PJ,PJ Infraestrutura e projetos,3.19,9.106,0.002
+Banco Sicoob,2025T1,PJ,PJ Investimento,0.47,1.341,1.785
+Banco Sicoob,2025T1,PJ,PJ Outros Créditos,5.19,14.836,1.664
+Banco Sicoob,2025T1,PJ,PJ Rural e Agroindustrial,0.31,0.882,0.0
+Banco Sicoob,2025T2,PF,PF Cartão de Crédito,10.65,29.358,1.2
+Banco Sicoob,2025T2,PF,PF Consignado,3.47,9.578,0.463
+Banco Sicoob,2025T2,PF,PF Pessoal sem consignação,0.46,1.28,2.161
+Banco Sicoob,2025T2,PF,PF Habitação,1.07,2.94,0.282
+Banco Sicoob,2025T2,PF,PF Outros Créditos,0.02,0.062,0.41
+Banco Sicoob,2025T2,PF,PF Rural e Agroindustrial,8.31,22.907,0.0
+Banco Sicoob,2025T2,PJ,PJ Capital de Giro,2.31,6.379,0.0
+Banco Sicoob,2025T2,PJ,PJ Conta garantida,0.0,0.0,0.0
+Banco Sicoob,2025T2,PJ,PJ Comércio Exterior,0.59,1.617,0.005
+Banco Sicoob,2025T2,PJ,PJ Infraestrutura e projetos,3.33,9.187,0.001
+Banco Sicoob,2025T2,PJ,PJ Investimento,0.45,1.24,2.412
+Banco Sicoob,2025T2,PJ,PJ Outros Créditos,5.28,14.555,1.548
+Banco Sicoob,2025T2,PJ,PJ Rural e Agroindustrial,0.33,0.896,0.0
+Banco Sicoob,2025T3,PF,PF Cartão de Crédito,11.04,29.499,1.125
+Banco Sicoob,2025T3,PF,PF Consignado,3.4,9.085,0.431
+Banco Sicoob,2025T3,PF,PF Pessoal sem consignação,0.44,1.175,2.37
+Banco Sicoob,2025T3,PF,PF Habitação,1.21,3.228,0.224
+Banco Sicoob,2025T3,PF,PF Outros Créditos,0.02,0.06,0.414
+Banco Sicoob,2025T3,PF,PF Rural e Agroindustrial,8.86,23.671,0.0
+Banco Sicoob,2025T3,PJ,PJ Capital de Giro,2.02,5.4,0.0
+Banco Sicoob,2025T3,PJ,PJ Conta garantida,0.0,0.0,0.0
+Banco Sicoob,2025T3,PJ,PJ Comércio Exterior,0.71,1.894,0.701
+Banco Sicoob,2025T3,PJ,PJ Infraestrutura e projetos,3.43,9.178,0.001
+Banco Sicoob,2025T3,PJ,PJ Investimento,0.41,1.109,2.527
+Banco Sicoob,2025T3,PJ,PJ Outros Créditos,5.54,14.8,1.385
+Banco Sicoob,2025T3,PJ,PJ Rural e Agroindustrial,0.34,0.902,0.0
+Banco Sicoob,2025T4,PF,PF Cartão de Crédito,11.82,29.574,1.047
+Banco Sicoob,2025T4,PF,PF Consignado,3.38,8.464,0.477
+Banco Sicoob,2025T4,PF,PF Pessoal sem consignação,0.42,1.046,2.583
+Banco Sicoob,2025T4,PF,PF Habitação,1.35,3.374,0.241
+Banco Sicoob,2025T4,PF,PF Outros Créditos,0.02,0.053,0.245
+Banco Sicoob,2025T4,PF,PF Rural e Agroindustrial,10.02,25.079,0.0
+Banco Sicoob,2025T4,PJ,PJ Capital de Giro,2.01,5.024,0.0
+Banco Sicoob,2025T4,PJ,PJ Conta garantida,0.0,0.0,0.0
+Banco Sicoob,2025T4,PJ,PJ Comércio Exterior,0.65,1.625,0.12
+Banco Sicoob,2025T4,PJ,PJ Infraestrutura e projetos,3.8,9.503,0.001
+Banco Sicoob,2025T4,PJ,PJ Investimento,0.37,0.92,2.945
+Banco Sicoob,2025T4,PJ,PJ Outros Créditos,5.77,14.429,1.419
+Banco Sicoob,2025T4,PJ,PJ Rural e Agroindustrial,0.36,0.908,0.0
+Banco Sicoob,2026T1,PF,PF Cartão de Crédito,12.12,28.822,1.172
+Banco Sicoob,2026T1,PF,PF Consignado,3.4,8.09,0.516
+Banco Sicoob,2026T1,PF,PF Pessoal sem consignação,0.41,0.964,2.343
+Banco Sicoob,2026T1,PF,PF Habitação,1.4,3.334,0.225
+Banco Sicoob,2026T1,PF,PF Outros Créditos,0.02,0.049,0.224
+Banco Sicoob,2026T1,PF,PF Rural e Agroindustrial,10.92,25.949,0.0
+Banco Sicoob,2026T1,PF,PF Veículos,0.01,0.03,0.0
+Banco Sicoob,2026T1,PJ,PJ Capital de Giro,2.12,5.04,0.0
+Banco Sicoob,2026T1,PJ,PJ Conta garantida,0.0,0.0,0.0
+Banco Sicoob,2026T1,PJ,PJ Comércio Exterior,0.72,1.714,0.566
+Banco Sicoob,2026T1,PJ,PJ Infraestrutura e projetos,4.07,9.67,0.001
+Banco Sicoob,2026T1,PJ,PJ Investimento,0.34,0.81,3.13
+Banco Sicoob,2026T1,PJ,PJ Outros Créditos,6.15,14.61,1.438
+Banco Sicoob,2026T1,PJ,PJ Rural e Agroindustrial,0.39,0.916,0.0
+Banco Sicoob,2026T2,PF,PF Cartão de Crédito,12.39,27.77,1.261
+Banco Sicoob,2026T2,PF,PF Consignado,3.36,7.54,0.562
+Banco Sicoob,2026T2,PF,PF Pessoal sem consignação,0.4,0.886,2.3
+Banco Sicoob,2026T2,PF,PF Habitação,1.41,3.168,0.254
+Banco Sicoob,2026T2,PF,PF Outros Créditos,0.02,0.044,0.157
+Banco Sicoob,2026T2,PF,PF Rural e Agroindustrial,11.9,26.662,0.0
+Banco Sicoob,2026T2,PF,PF Veículos,0.07,0.15,0.0
+Banco Sicoob,2026T2,PJ,PJ Capital de Giro,2.46,5.506,0.0
+Banco Sicoob,2026T2,PJ,PJ Conta garantida,0.0,0.0,0.0
+Banco Sicoob,2026T2,PJ,PJ Comércio Exterior,0.91,2.033,0.018
+Banco Sicoob,2026T2,PJ,PJ Infraestrutura e projetos,4.68,10.478,0.0
+Banco Sicoob,2026T2,PJ,PJ Investimento,0.31,0.704,3.238
+Banco Sicoob,2026T2,PJ,PJ Outros Créditos,6.31,14.143,1.58
+Banco Sicoob,2026T2,PJ,PJ Rural e Agroindustrial,0.41,0.917,0.0
+Banco Sicredi,2025T1,PF,PF Consignado,1.6,3.922,0.0
+Banco Sicredi,2025T1,PF,PF Pessoal sem consignação,0.0,0.0,0.0
+Banco Sicredi,2025T1,PF,PF Habitação,2.19,5.373,0.0
+Banco Sicredi,2025T1,PF,PF Outros Créditos,1.25,3.083,0.164
+Banco Sicredi,2025T1,PF,PF Rural e Agroindustrial,26.21,64.448,0.0
+Banco Sicredi,2025T1,PF,PF Veículos,0.02,0.058,0.0
+Banco Sicredi,2025T1,PJ,PJ Capital de Giro,0.12,0.293,0.0
+Banco Sicredi,2025T1,PJ,PJ Comércio Exterior,1.81,4.442,0.0
+Banco Sicredi,2025T1,PJ,PJ Infraestrutura e projetos,6.78,16.669,0.002
+Banco Sicredi,2025T1,PJ,PJ Investimento,0.03,0.075,4.872
+Banco Sicredi,2025T1,PJ,PJ Outros Créditos,0.19,0.474,0.0
+Banco Sicredi,2025T1,PJ,PJ Rural e Agroindustrial,0.47,1.164,0.0
+Banco Sicredi,2025T2,PF,PF Consignado,1.6,3.793,0.0
+Banco Sicredi,2025T2,PF,PF Pessoal sem consignação,0.0,0.0,0.0
+Banco Sicredi,2025T2,PF,PF Habitação,2.39,5.681,0.0
+Banco Sicredi,2025T2,PF,PF Outros Créditos,1.28,3.044,0.183
+Banco Sicredi,2025T2,PF,PF Rural e Agroindustrial,27.5,65.274,0.0
+Banco Sicredi,2025T2,PF,PF Veículos,0.02,0.053,0.0
+Banco Sicredi,2025T2,PJ,PJ Capital de Giro,0.16,0.374,0.0
+Banco Sicredi,2025T2,PJ,PJ Comércio Exterior,1.79,4.252,0.0
+Banco Sicredi,2025T2,PJ,PJ Infraestrutura e projetos,6.71,15.925,0.003
+Banco Sicredi,2025T2,PJ,PJ Investimento,0.03,0.061,6.079
+Banco Sicredi,2025T2,PJ,PJ Outros Créditos,0.14,0.334,0.0
+Banco Sicredi,2025T2,PJ,PJ Rural e Agroindustrial,0.51,1.208,0.0
+Banco Sicredi,2025T3,PF,PF Consignado,1.62,3.81,0.0
+Banco Sicredi,2025T3,PF,PF Pessoal sem consignação,0.0,0.0,0.0
+Banco Sicredi,2025T3,PF,PF Habitação,2.68,6.288,0.0
+Banco Sicredi,2025T3,PF,PF Outros Créditos,1.3,3.05,0.185
+Banco Sicredi,2025T3,PF,PF Rural e Agroindustrial,27.6,64.796,0.0
+Banco Sicredi,2025T3,PF,PF Veículos,0.02,0.049,0.0
+Banco Sicredi,2025T3,PJ,PJ Capital de Giro,0.15,0.354,0.0
+Banco Sicredi,2025T3,PJ,PJ Comércio Exterior,1.83,4.293,0.0
+Banco Sicredi,2025T3,PJ,PJ Infraestrutura e projetos,6.69,15.708,0.002
+Banco Sicredi,2025T3,PJ,PJ Investimento,0.02,0.049,6.779
+Banco Sicredi,2025T3,PJ,PJ Outros Créditos,0.15,0.342,0.0
+Banco Sicredi,2025T3,PJ,PJ Rural e Agroindustrial,0.54,1.261,0.0
+Banco Sicredi,2025T4,PF,PF Consignado,1.67,3.624,0.0
+Banco Sicredi,2025T4,PF,PF Pessoal sem consignação,0.0,0.0,0.0
+Banco Sicredi,2025T4,PF,PF Habitação,2.96,6.397,0.0
+Banco Sicredi,2025T4,PF,PF Outros Créditos,1.29,2.792,0.17
+Banco Sicredi,2025T4,PF,PF Rural e Agroindustrial,30.32,65.631,0.0
+Banco Sicredi,2025T4,PF,PF Veículos,0.02,0.044,0.0
+Banco Sicredi,2025T4,PJ,PJ Capital de Giro,0.15,0.324,0.0
+Banco Sicredi,2025T4,PJ,PJ Comércio Exterior,2.03,4.402,0.0
+Banco Sicredi,2025T4,PJ,PJ Infraestrutura e projetos,7.0,15.151,0.002
+Banco Sicredi,2025T4,PJ,PJ Investimento,0.02,0.037,7.899
+Banco Sicredi,2025T4,PJ,PJ Outros Créditos,0.09,0.203,0.0
+Banco Sicredi,2025T4,PJ,PJ Rural e Agroindustrial,0.64,1.395,0.0
+Banco Sicredi,2026T1,PF,PF Consignado,1.72,3.557,0.0
+Banco Sicredi,2026T1,PF,PF Pessoal sem consignação,0.0,0.0,0.0
+Banco Sicredi,2026T1,PF,PF Habitação,3.13,6.458,0.0
+Banco Sicredi,2026T1,PF,PF Outros Créditos,1.3,2.678,0.16
+Banco Sicredi,2026T1,PF,PF Rural e Agroindustrial,32.01,66.141,0.0
+Banco Sicredi,2026T1,PF,PF Veículos,0.06,0.131,0.0
+Banco Sicredi,2026T1,PJ,PJ Capital de Giro,0.14,0.286,0.0
+Banco Sicredi,2026T1,PJ,PJ Comércio Exterior,2.07,4.272,0.0
+Banco Sicredi,2026T1,PJ,PJ Infraestrutura e projetos,7.19,14.861,0.002
+Banco Sicredi,2026T1,PJ,PJ Investimento,0.01,0.027,8.585
+Banco Sicredi,2026T1,PJ,PJ Outros Créditos,0.1,0.2,0.0
+Banco Sicredi,2026T1,PJ,PJ Rural e Agroindustrial,0.67,1.388,0.0
+Banco Sicredi,2026T2,PF,PF Consignado,1.76,3.511,0.0
+Banco Sicredi,2026T2,PF,PF Pessoal sem consignação,0.0,0.0,0.0
+Banco Sicredi,2026T2,PF,PF Habitação,3.35,6.677,0.0
+Banco Sicredi,2026T2,PF,PF Outros Créditos,1.27,2.519,0.16
+Banco Sicredi,2026T2,PF,PF Rural e Agroindustrial,33.27,66.22,0.0
+Banco Sicredi,2026T2,PF,PF Veículos,0.14,0.288,0.0
+Banco Sicredi,2026T2,PJ,PJ Capital de Giro,0.12,0.233,0.0
+Banco Sicredi,2026T2,PJ,PJ Comércio Exterior,2.17,4.319,0.0
+Banco Sicredi,2026T2,PJ,PJ Infraestrutura e projetos,7.38,14.699,0.001
+Banco Sicredi,2026T2,PJ,PJ Investimento,0.01,0.02,9.185
+Banco Sicredi,2026T2,PJ,PJ Outros Créditos,0.05,0.093,0.0
+Banco Sicredi,2026T2,PJ,PJ Rural e Agroindustrial,0.71,1.422,0.0
+Banco do Brasil,2025T1,PF,PF Cartão de Crédito,59.6,5.78,7.739
+Banco do Brasil,2025T1,PF,PF Consignado,140.7,13.643,0.244
+Banco do Brasil,2025T1,PF,PF Pessoal sem consignação,51.45,4.989,3.02
+Banco do Brasil,2025T1,PF,PF Habitação,48.13,4.667,1.248
+Banco do Brasil,2025T1,PF,PF Outros Créditos,22.52,2.184,9.428
+Banco do Brasil,2025T1,PF,PF Rural e Agroindustrial,353.51,34.279,3.02
+Banco do Brasil,2025T1,PF,PF Veículos,12.34,1.197,0.814
+Banco do Brasil,2025T1,PJ,PJ Capital de Giro,95.85,9.294,2.402
+Banco do Brasil,2025T1,PJ,PJ Conta garantida,5.37,0.521,5.98
+Banco do Brasil,2025T1,PJ,PJ Comércio Exterior,64.75,6.279,2.355
+Banco do Brasil,2025T1,PJ,PJ Infraestrutura e projetos,39.1,3.792,0.621
+Banco do Brasil,2025T1,PJ,PJ Habitacional,3.71,0.36,0.285
+Banco do Brasil,2025T1,PJ,PJ Investimento,80.31,7.788,0.219
+Banco do Brasil,2025T1,PJ,PJ Recebíveis,13.98,1.356,4.638
+Banco do Brasil,2025T1,PJ,PJ Outros Créditos,34.12,3.309,7.105
+Banco do Brasil,2025T1,PJ,PJ Rural e Agroindustrial,5.83,0.565,0.168
+Banco do Brasil,2025T2,PF,PF Cartão de Crédito,61.35,5.879,7.551
+Banco do Brasil,2025T2,PF,PF Consignado,142.65,13.671,0.281
+Banco do Brasil,2025T2,PF,PF Pessoal sem consignação,52.69,5.05,3.068
+Banco do Brasil,2025T2,PF,PF Habitação,47.74,4.575,1.207
+Banco do Brasil,2025T2,PF,PF Outros Créditos,24.0,2.3,9.105
+Banco do Brasil,2025T2,PF,PF Rural e Agroindustrial,352.11,33.744,4.108
+Banco do Brasil,2025T2,PF,PF Veículos,10.63,1.019,0.946
+Banco do Brasil,2025T2,PJ,PJ Capital de Giro,92.72,8.886,2.224
+Banco do Brasil,2025T2,PJ,PJ Conta garantida,5.69,0.545,5.62
+Banco do Brasil,2025T2,PJ,PJ Comércio Exterior,75.62,7.247,1.248
+Banco do Brasil,2025T2,PJ,PJ Infraestrutura e projetos,38.05,3.646,0.495
+Banco do Brasil,2025T2,PJ,PJ Habitacional,3.94,0.377,0.418
+Banco do Brasil,2025T2,PJ,PJ Investimento,81.17,7.779,0.199
+Banco do Brasil,2025T2,PJ,PJ Recebíveis,12.42,1.19,5.062
+Banco do Brasil,2025T2,PJ,PJ Outros Créditos,36.78,3.525,7.695
+Banco do Brasil,2025T2,PJ,PJ Rural e Agroindustrial,5.93,0.568,0.425
+Banco do Brasil,2025T3,PF,PF Cartão de Crédito,64.49,6.196,9.906
+Banco do Brasil,2025T3,PF,PF Consignado,143.8,13.816,0.254
+Banco do Brasil,2025T3,PF,PF Pessoal sem consignação,53.48,5.138,3.288
+Banco do Brasil,2025T3,PF,PF Habitação,47.31,4.545,1.317
+Banco do Brasil,2025T3,PF,PF Outros Créditos,23.65,2.272,10.02
+Banco do Brasil,2025T3,PF,PF Rural e Agroindustrial,350.02,33.63,5.736
+Banco do Brasil,2025T3,PF,PF Veículos,12.36,1.187,0.938
+Banco do Brasil,2025T3,PJ,PJ Capital de Giro,89.76,8.624,2.11
+Banco do Brasil,2025T3,PJ,PJ Conta garantida,5.16,0.495,7.077
+Banco do Brasil,2025T3,PJ,PJ Comércio Exterior,73.96,7.106,1.332
+Banco do Brasil,2025T3,PJ,PJ Infraestrutura e projetos,38.85,3.733,0.326
+Banco do Brasil,2025T3,PJ,PJ Habitacional,4.24,0.408,0.52
+Banco do Brasil,2025T3,PJ,PJ Investimento,81.26,7.807,0.199
+Banco do Brasil,2025T3,PJ,PJ Recebíveis,11.9,1.144,4.234
+Banco do Brasil,2025T3,PJ,PJ Outros Créditos,34.48,3.312,7.681
+Banco do Brasil,2025T3,PJ,PJ Rural e Agroindustrial,6.1,0.586,0.495
+Banco do Brasil,2025T4,PF,PF Cartão de Crédito,71.77,6.796,8.96
+Banco do Brasil,2025T4,PF,PF Consignado,144.32,13.665,0.338
+Banco do Brasil,2025T4,PF,PF Pessoal sem consignação,53.61,5.076,4.007
+Banco do Brasil,2025T4,PF,PF Habitação,46.66,4.418,0.691
+Banco do Brasil,2025T4,PF,PF Outros Créditos,23.48,2.223,11.125
+Banco do Brasil,2025T4,PF,PF Rural e Agroindustrial,356.65,33.77,6.177
+Banco do Brasil,2025T4,PF,PF Veículos,10.58,1.002,1.2
+Banco do Brasil,2025T4,PJ,PJ Capital de Giro,88.45,8.375,1.665
+Banco do Brasil,2025T4,PJ,PJ Conta garantida,4.72,0.447,7.451
+Banco do Brasil,2025T4,PJ,PJ Comércio Exterior,68.19,6.457,1.032
+Banco do Brasil,2025T4,PJ,PJ Infraestrutura e projetos,40.35,3.82,0.391
+Banco do Brasil,2025T4,PJ,PJ Habitacional,4.51,0.427,0.359
+Banco do Brasil,2025T4,PJ,PJ Investimento,85.64,8.109,1.13
+Banco do Brasil,2025T4,PJ,PJ Recebíveis,13.15,1.245,3.339
+Banco do Brasil,2025T4,PJ,PJ Outros Créditos,35.31,3.343,7.809
+Banco do Brasil,2025T4,PJ,PJ Rural e Agroindustrial,8.74,0.827,0.265
+Banco do Brasil,2026T1,PF,PF Cartão de Crédito,73.0,6.773,9.378
+Banco do Brasil,2026T1,PF,PF Consignado,151.96,14.099,0.451
+Banco do Brasil,2026T1,PF,PF Pessoal sem consignação,56.79,5.269,4.78
+Banco do Brasil,2026T1,PF,PF Habitação,45.91,4.26,0.729
+Banco do Brasil,2026T1,PF,PF Outros Créditos,23.4,2.171,11.82
+Banco do Brasil,2026T1,PF,PF Rural e Agroindustrial,366.5,34.005,5.253
+Banco do Brasil,2026T1,PF,PF Veículos,12.2,1.132,0.97
+Banco do Brasil,2026T1,PJ,PJ Capital de Giro,86.09,7.987,2.18
+Banco do Brasil,2026T1,PJ,PJ Conta garantida,4.92,0.456,8.953
+Banco do Brasil,2026T1,PJ,PJ Comércio Exterior,65.68,6.094,1.128
+Banco do Brasil,2026T1,PJ,PJ Infraestrutura e projetos,40.57,3.764,0.453
+Banco do Brasil,2026T1,PJ,PJ Habitacional,4.74,0.44,0.579
+Banco do Brasil,2026T1,PJ,PJ Investimento,86.06,7.985,0.16
+Banco do Brasil,2026T1,PJ,PJ Recebíveis,13.05,1.21,3.213
+Banco do Brasil,2026T1,PJ,PJ Outros Créditos,36.09,3.348,7.036
+Banco do Brasil,2026T1,PJ,PJ Rural e Agroindustrial,10.83,1.005,0.189
+Banco do Brasil,2026T2,PF,PF Cartão de Crédito,69.88,6.48,15.4
+Banco do Brasil,2026T2,PF,PF Consignado,153.81,14.264,0.532
+Banco do Brasil,2026T2,PF,PF Pessoal sem consignação,56.04,5.197,4.587
+Banco do Brasil,2026T2,PF,PF Habitação,45.23,4.194,0.112
+Banco do Brasil,2026T2,PF,PF Outros Créditos,23.16,2.147,10.506
+Banco do Brasil,2026T2,PF,PF Rural e Agroindustrial,366.83,34.018,6.183
+Banco do Brasil,2026T2,PF,PF Veículos,10.48,0.972,0.973
+Banco do Brasil,2026T2,PJ,PJ Capital de Giro,84.87,7.87,2.417
+Banco do Brasil,2026T2,PJ,PJ Conta garantida,4.84,0.449,9.828
+Banco do Brasil,2026T2,PJ,PJ Comércio Exterior,65.16,6.043,1.259
+Banco do Brasil,2026T2,PJ,PJ Infraestrutura e projetos,40.86,3.789,0.367
+Banco do Brasil,2026T2,PJ,PJ Habitacional,4.95,0.459,0.0
+Banco do Brasil,2026T2,PJ,PJ Investimento,93.19,8.642,0.086
+Banco do Brasil,2026T2,PJ,PJ Recebíveis,12.17,1.128,3.422
+Banco do Brasil,2026T2,PJ,PJ Outros Créditos,35.19,3.263,6.866
+Banco do Brasil,2026T2,PJ,PJ Rural e Agroindustrial,11.69,1.084,0.287
+Bradesco,2025T1,PF,PF Cartão de Crédito,72.27,10.602,10.874
+Bradesco,2025T1,PF,PF Consignado,98.94,14.513,0.428
+Bradesco,2025T1,PF,PF Pessoal sem consignação,46.33,6.797,3.18
+Bradesco,2025T1,PF,PF Habitação,101.8,14.934,0.143
+Bradesco,2025T1,PF,PF Outros Créditos,23.39,3.432,9.095
+Bradesco,2025T1,PF,PF Rural e Agroindustrial,35.01,5.136,1.966
+Bradesco,2025T1,PF,PF Veículos,36.91,5.414,2.228
+Bradesco,2025T1,PJ,PJ Capital de Giro,91.08,13.361,1.708
+Bradesco,2025T1,PJ,PJ Conta garantida,6.91,1.013,8.554
+Bradesco,2025T1,PJ,PJ Comércio Exterior,32.9,4.826,0.207
+Bradesco,2025T1,PJ,PJ Infraestrutura e projetos,27.84,4.084,0.243
+Bradesco,2025T1,PJ,PJ Habitacional,10.19,1.495,0.363
+Bradesco,2025T1,PJ,PJ Investimento,38.91,5.708,1.107
+Bradesco,2025T1,PJ,PJ Recebíveis,35.1,5.148,0.534
+Bradesco,2025T1,PJ,PJ Outros Créditos,20.4,2.993,5.21
+Bradesco,2025T1,PJ,PJ Rural e Agroindustrial,3.71,0.544,0.275
+Bradesco,2025T2,PF,PF Cartão de Crédito,73.25,10.594,10.854
+Bradesco,2025T2,PF,PF Consignado,99.36,14.37,0.422
+Bradesco,2025T2,PF,PF Pessoal sem consignação,50.25,7.267,3.058
+Bradesco,2025T2,PF,PF Habitação,105.87,15.311,0.147
+Bradesco,2025T2,PF,PF Outros Créditos,23.09,3.339,9.78
+Bradesco,2025T2,PF,PF Rural e Agroindustrial,32.35,4.678,3.617
+Bradesco,2025T2,PF,PF Veículos,38.03,5.501,2.316
+Bradesco,2025T2,PJ,PJ Capital de Giro,96.64,13.976,1.589
+Bradesco,2025T2,PJ,PJ Conta garantida,7.47,1.08,9.15
+Bradesco,2025T2,PJ,PJ Comércio Exterior,31.8,4.599,0.073
+Bradesco,2025T2,PJ,PJ Infraestrutura e projetos,28.08,4.061,0.223
+Bradesco,2025T2,PJ,PJ Habitacional,11.0,1.591,0.395
+Bradesco,2025T2,PJ,PJ Investimento,39.58,5.724,1.027
+Bradesco,2025T2,PJ,PJ Recebíveis,28.79,4.163,0.803
+Bradesco,2025T2,PJ,PJ Outros Créditos,22.69,3.281,5.464
+Bradesco,2025T2,PJ,PJ Rural e Agroindustrial,3.22,0.465,0.266
+Bradesco,2025T3,PF,PF Cartão de Crédito,74.17,10.486,10.904
+Bradesco,2025T3,PF,PF Consignado,101.77,14.389,0.509
+Bradesco,2025T3,PF,PF Pessoal sem consignação,48.41,6.845,2.94
+Bradesco,2025T3,PF,PF Habitação,106.63,15.076,0.147
+Bradesco,2025T3,PF,PF Outros Créditos,22.87,3.233,9.854
+Bradesco,2025T3,PF,PF Rural e Agroindustrial,33.87,4.788,4.283
+Bradesco,2025T3,PF,PF Veículos,40.21,5.685,2.57
+Bradesco,2025T3,PJ,PJ Capital de Giro,102.41,14.479,1.427
+Bradesco,2025T3,PJ,PJ Conta garantida,7.15,1.01,9.813
+Bradesco,2025T3,PJ,PJ Comércio Exterior,31.65,4.475,0.023
+Bradesco,2025T3,PJ,PJ Infraestrutura e projetos,29.02,4.103,0.264
+Bradesco,2025T3,PJ,PJ Habitacional,11.74,1.66,0.338
+Bradesco,2025T3,PJ,PJ Investimento,40.27,5.694,1.087
+Bradesco,2025T3,PJ,PJ Recebíveis,29.56,4.179,0.865
+Bradesco,2025T3,PJ,PJ Outros Créditos,25.46,3.6,5.895
+Bradesco,2025T3,PJ,PJ Rural e Agroindustrial,2.1,0.296,2.22
+Bradesco,2025T4,PF,PF Cartão de Crédito,79.25,10.762,10.333
+Bradesco,2025T4,PF,PF Consignado,103.74,14.087,0.487
+Bradesco,2025T4,PF,PF Pessoal sem consignação,49.48,6.719,3.382
+Bradesco,2025T4,PF,PF Habitação,107.1,14.542,0.157
+Bradesco,2025T4,PF,PF Outros Créditos,21.57,2.929,11.22
+Bradesco,2025T4,PF,PF Rural e Agroindustrial,35.88,4.872,4.907
+Bradesco,2025T4,PF,PF Veículos,43.11,5.854,2.466
+Bradesco,2025T4,PJ,PJ Capital de Giro,112.87,15.326,1.604
+Bradesco,2025T4,PJ,PJ Conta garantida,7.03,0.955,12.776
+Bradesco,2025T4,PJ,PJ Comércio Exterior,28.12,3.818,0.185
+Bradesco,2025T4,PJ,PJ Infraestrutura e projetos,33.0,4.481,0.291
+Bradesco,2025T4,PJ,PJ Habitacional,12.75,1.732,0.056
+Bradesco,2025T4,PJ,PJ Investimento,40.94,5.559,1.144
+Bradesco,2025T4,PJ,PJ Recebíveis,34.55,4.691,1.014
+Bradesco,2025T4,PJ,PJ Outros Créditos,24.47,3.323,4.912
+Bradesco,2025T4,PJ,PJ Rural e Agroindustrial,2.59,0.351,1.004
+Bradesco,2026T1,PF,PF Cartão de Crédito,78.69,10.44,10.903
+Bradesco,2026T1,PF,PF Consignado,107.02,14.199,0.433
+Bradesco,2026T1,PF,PF Pessoal sem consignação,49.24,6.534,3.453
+Bradesco,2026T1,PF,PF Habitação,108.28,14.368,0.169
+Bradesco,2026T1,PF,PF Outros Créditos,21.96,2.914,11.227
+Bradesco,2026T1,PF,PF Rural e Agroindustrial,36.44,4.835,4.832
+Bradesco,2026T1,PF,PF Veículos,46.25,6.137,2.775
+Bradesco,2026T1,PJ,PJ Capital de Giro,115.23,15.289,1.515
+Bradesco,2026T1,PJ,PJ Conta garantida,8.01,1.063,12.878
+Bradesco,2026T1,PJ,PJ Comércio Exterior,28.9,3.834,0.23
+Bradesco,2026T1,PJ,PJ Infraestrutura e projetos,34.85,4.624,0.344
+Bradesco,2026T1,PJ,PJ Habitacional,13.21,1.753,0.329
+Bradesco,2026T1,PJ,PJ Investimento,39.64,5.26,1.39
+Bradesco,2026T1,PJ,PJ Recebíveis,29.36,3.896,1.48
+Bradesco,2026T1,PJ,PJ Outros Créditos,33.89,4.496,4.703
+Bradesco,2026T1,PJ,PJ Rural e Agroindustrial,2.7,0.358,0.965
+Bradesco,2026T2,PF,PF Cartão de Crédito,80.05,10.413,11.196
+Bradesco,2026T2,PF,PF Consignado,108.45,14.108,0.472
+Bradesco,2026T2,PF,PF Pessoal sem consignação,48.6,6.321,4.094
+Bradesco,2026T2,PF,PF Habitação,110.42,14.363,0.174
+Bradesco,2026T2,PF,PF Outros Créditos,21.95,2.856,11.414
+Bradesco,2026T2,PF,PF Rural e Agroindustrial,34.83,4.531,6.286
+Bradesco,2026T2,PF,PF Veículos,48.19,6.269,2.386
+Bradesco,2026T2,PJ,PJ Capital de Giro,122.46,15.93,1.8
+Bradesco,2026T2,PJ,PJ Conta garantida,8.59,1.117,13.926
+Bradesco,2026T2,PJ,PJ Comércio Exterior,28.45,3.701,0.264
+Bradesco,2026T2,PJ,PJ Infraestrutura e projetos,36.96,4.808,0.377
+Bradesco,2026T2,PJ,PJ Habitacional,14.07,1.83,0.207
+Bradesco,2026T2,PJ,PJ Investimento,38.87,5.057,1.391
+Bradesco,2026T2,PJ,PJ Recebíveis,27.85,3.623,1.434
+Bradesco,2026T2,PJ,PJ Outros Créditos,34.56,4.496,4.547
+Bradesco,2026T2,PJ,PJ Rural e Agroindustrial,4.43,0.576,0.879
+Caixa,2025T1,PF,PF Cartão de Crédito,17.84,1.406,15.765
+Caixa,2025T1,PF,PF Consignado,104.84,8.266,1.706
+Caixa,2025T1,PF,PF Pessoal sem consignação,10.94,0.862,3.126
+Caixa,2025T1,PF,PF Habitação,823.73,64.945,0.247
+Caixa,2025T1,PF,PF Outros Créditos,13.77,1.085,13.486
+Caixa,2025T1,PF,PF Rural e Agroindustrial,52.24,4.118,4.169
+Caixa,2025T1,PF,PF Veículos,0.08,0.006,3.963
+Caixa,2025T1,PJ,PJ Capital de Giro,79.22,6.246,3.703
+Caixa,2025T1,PJ,PJ Conta garantida,3.28,0.258,23.476
+Caixa,2025T1,PJ,PJ Comércio Exterior,8.07,0.636,0.598
+Caixa,2025T1,PJ,PJ Infraestrutura e projetos,110.78,8.735,0.013
+Caixa,2025T1,PJ,PJ Habitacional,24.38,1.922,0.458
+Caixa,2025T1,PJ,PJ Investimento,3.02,0.238,2.491
+Caixa,2025T1,PJ,PJ Recebíveis,0.03,0.002,14.561
+Caixa,2025T1,PJ,PJ Outros Créditos,11.53,0.909,8.322
+Caixa,2025T1,PJ,PJ Rural e Agroindustrial,4.61,0.363,0.782
+Caixa,2025T2,PF,PF Cartão de Crédito,5.69,0.444,61.69
+Caixa,2025T2,PF,PF Consignado,106.52,8.311,1.607
+Caixa,2025T2,PF,PF Pessoal sem consignação,11.26,0.879,3.658
+Caixa,2025T2,PF,PF Habitação,848.27,66.188,0.215
+Caixa,2025T2,PF,PF Outros Créditos,13.8,1.077,13.532
+Caixa,2025T2,PF,PF Rural e Agroindustrial,50.68,3.954,6.255
+Caixa,2025T2,PF,PF Veículos,0.08,0.006,4.677
+Caixa,2025T2,PJ,PJ Capital de Giro,79.72,6.22,4.917
+Caixa,2025T2,PJ,PJ Conta garantida,3.47,0.271,25.516
+Caixa,2025T2,PJ,PJ Comércio Exterior,8.69,0.678,1.141
+Caixa,2025T2,PJ,PJ Infraestrutura e projetos,111.35,8.688,0.021
+Caixa,2025T2,PJ,PJ Habitacional,25.34,1.977,0.53
+Caixa,2025T2,PJ,PJ Investimento,3.04,0.237,3.903
+Caixa,2025T2,PJ,PJ Recebíveis,0.02,0.002,17.835
+Caixa,2025T2,PJ,PJ Outros Créditos,9.33,0.728,12.612
+Caixa,2025T2,PJ,PJ Rural e Agroindustrial,4.34,0.339,1.611
+Caixa,2025T3,PF,PF Cartão de Crédito,6.19,0.47,66.81
+Caixa,2025T3,PF,PF Consignado,109.31,8.298,1.318
+Caixa,2025T3,PF,PF Pessoal sem consignação,11.59,0.88,3.54
+Caixa,2025T3,PF,PF Habitação,875.25,66.442,0.21
+Caixa,2025T3,PF,PF Outros Créditos,14.4,1.093,15.104
+Caixa,2025T3,PF,PF Rural e Agroindustrial,49.65,3.769,9.209
+Caixa,2025T3,PF,PF Veículos,0.09,0.006,4.845
+Caixa,2025T3,PJ,PJ Capital de Giro,80.63,6.121,5.551
+Caixa,2025T3,PJ,PJ Conta garantida,3.34,0.253,30.482
+Caixa,2025T3,PJ,PJ Comércio Exterior,10.92,0.829,2.254
+Caixa,2025T3,PJ,PJ Infraestrutura e projetos,112.3,8.525,0.012
+Caixa,2025T3,PJ,PJ Habitacional,24.17,1.835,0.654
+Caixa,2025T3,PJ,PJ Investimento,3.01,0.229,4.339
+Caixa,2025T3,PJ,PJ Recebíveis,0.02,0.002,20.557
+Caixa,2025T3,PJ,PJ Outros Créditos,12.39,0.94,10.965
+Caixa,2025T3,PJ,PJ Rural e Agroindustrial,4.05,0.307,2.791
+Caixa,2025T4,PF,PF Cartão de Crédito,22.15,1.602,20.752
+Caixa,2025T4,PF,PF Consignado,110.72,8.011,1.241
+Caixa,2025T4,PF,PF Pessoal sem consignação,11.44,0.827,3.466
+Caixa,2025T4,PF,PF Habitação,913.75,66.109,0.669
+Caixa,2025T4,PF,PF Outros Créditos,14.97,1.083,16.161
+Caixa,2025T4,PF,PF Rural e Agroindustrial,49.43,3.576,8.291
+Caixa,2025T4,PF,PF Veículos,0.09,0.006,4.245
+Caixa,2025T4,PJ,PJ Capital de Giro,84.61,6.121,5.805
+Caixa,2025T4,PJ,PJ Conta garantida,3.11,0.225,32.729
+Caixa,2025T4,PJ,PJ Comércio Exterior,11.48,0.831,2.727
+Caixa,2025T4,PJ,PJ Infraestrutura e projetos,111.98,8.102,0.04
+Caixa,2025T4,PJ,PJ Habitacional,25.57,1.85,0.946
+Caixa,2025T4,PJ,PJ Investimento,3.37,0.244,5.181
+Caixa,2025T4,PJ,PJ Recebíveis,0.02,0.002,18.847
+Caixa,2025T4,PJ,PJ Outros Créditos,15.58,1.127,9.109
+Caixa,2025T4,PJ,PJ Rural e Agroindustrial,3.93,0.284,1.643
+Caixa,2026T1,PF,PF Cartão de Crédito,22.45,1.586,22.579
+Caixa,2026T1,PF,PF Consignado,113.28,8.002,1.439
+Caixa,2026T1,PF,PF Pessoal sem consignação,11.04,0.78,4.127
+Caixa,2026T1,PF,PF Habitação,942.1,66.549,0.679
+Caixa,2026T1,PF,PF Outros Créditos,16.09,1.136,16.606
+Caixa,2026T1,PF,PF Rural e Agroindustrial,48.74,3.443,12.163
+Caixa,2026T1,PF,PF Veículos,0.09,0.006,6.008
+Caixa,2026T1,PJ,PJ Capital de Giro,84.01,5.934,6.8
+Caixa,2026T1,PJ,PJ Conta garantida,3.24,0.229,35.573
+Caixa,2026T1,PJ,PJ Comércio Exterior,11.54,0.815,1.639
+Caixa,2026T1,PJ,PJ Infraestrutura e projetos,111.54,7.879,0.013
+Caixa,2026T1,PJ,PJ Habitacional,26.2,1.851,1.124
+Caixa,2026T1,PJ,PJ Investimento,3.28,0.232,6.789
+Caixa,2026T1,PJ,PJ Recebíveis,0.02,0.002,19.503
+Caixa,2026T1,PJ,PJ Outros Créditos,17.15,1.212,9.971
+Caixa,2026T1,PJ,PJ Rural e Agroindustrial,4.89,0.345,1.492
+Caixa,2026T2,PF,PF Cartão de Crédito,23.14,1.59,22.7
+Caixa,2026T2,PF,PF Consignado,114.78,7.886,1.619
+Caixa,2026T2,PF,PF Pessoal sem consignação,10.53,0.724,4.074
+Caixa,2026T2,PF,PF Habitação,979.18,67.278,0.571
+Caixa,2026T2,PF,PF Outros Créditos,16.99,1.167,14.847
+Caixa,2026T2,PF,PF Rural e Agroindustrial,46.73,3.211,14.385
+Caixa,2026T2,PF,PF Veículos,0.09,0.006,6.463
+Caixa,2026T2,PJ,PJ Capital de Giro,80.58,5.537,7.264
+Caixa,2026T2,PJ,PJ Conta garantida,3.23,0.222,35.765
+Caixa,2026T2,PJ,PJ Comércio Exterior,11.42,0.785,1.501
+Caixa,2026T2,PJ,PJ Infraestrutura e projetos,115.65,7.946,0.013
+Caixa,2026T2,PJ,PJ Habitacional,28.07,1.929,1.158
+Caixa,2026T2,PJ,PJ Investimento,3.44,0.236,6.714
+Caixa,2026T2,PJ,PJ Recebíveis,0.02,0.001,24.213
+Caixa,2026T2,PJ,PJ Outros Créditos,16.72,1.149,10.312
+Caixa,2026T2,PJ,PJ Rural e Agroindustrial,4.86,0.334,1.99
+Inter,2025T1,PF,PF Cartão de Crédito,11.49,31.977,11.123
+Inter,2025T1,PF,PF Consignado,4.72,13.125,0.445
+Inter,2025T1,PF,PF Pessoal sem consignação,4.02,11.19,1.981
+Inter,2025T1,PF,PF Habitação,6.24,17.354,0.244
+Inter,2025T1,PF,PF Outros Créditos,2.5,6.949,3.213
+Inter,2025T1,PF,PF Rural e Agroindustrial,0.07,0.199,6.284
+Inter,2025T1,PF,PF Veículos,0.02,0.043,0.828
+Inter,2025T1,PJ,PJ Capital de Giro,3.41,9.491,0.677
+Inter,2025T1,PJ,PJ Conta garantida,0.01,0.036,0.379
+Inter,2025T1,PJ,PJ Comércio Exterior,0.08,0.218,16.002
+Inter,2025T1,PJ,PJ Infraestrutura e projetos,0.0,0.001,0.0
+Inter,2025T1,PJ,PJ Investimento,0.86,2.386,0.09
+Inter,2025T1,PJ,PJ Recebíveis,1.6,4.458,0.575
+Inter,2025T1,PJ,PJ Outros Créditos,0.71,1.976,8.601
+Inter,2025T1,PJ,PJ Rural e Agroindustrial,0.21,0.596,0.0
+Inter,2025T2,PF,PF Cartão de Crédito,12.23,31.607,10.801
+Inter,2025T2,PF,PF Consignado,5.39,13.939,0.401
+Inter,2025T2,PF,PF Pessoal sem consignação,4.27,11.023,2.081
+Inter,2025T2,PF,PF Habitação,6.92,17.873,0.23
+Inter,2025T2,PF,PF Outros Créditos,2.78,7.195,3.328
+Inter,2025T2,PF,PF Rural e Agroindustrial,0.07,0.178,8.423
+Inter,2025T2,PF,PF Veículos,0.02,0.058,0.443
+Inter,2025T2,PJ,PJ Capital de Giro,3.67,9.471,0.829
+Inter,2025T2,PJ,PJ Conta garantida,0.01,0.024,25.727
+Inter,2025T2,PJ,PJ Comércio Exterior,0.13,0.341,7.903
+Inter,2025T2,PJ,PJ Infraestrutura e projetos,0.0,0.001,0.0
+Inter,2025T2,PJ,PJ Investimento,0.89,2.311,0.105
+Inter,2025T2,PJ,PJ Recebíveis,1.4,3.611,0.989
+Inter,2025T2,PJ,PJ Outros Créditos,0.7,1.797,9.115
+Inter,2025T2,PJ,PJ Rural e Agroindustrial,0.22,0.571,0.0
+Inter,2025T3,PF,PF Cartão de Crédito,13.17,31.252,11.052
+Inter,2025T3,PF,PF Consignado,6.12,14.533,0.513
+Inter,2025T3,PF,PF Pessoal sem consignação,4.56,10.823,2.063
+Inter,2025T3,PF,PF Habitação,7.7,18.265,0.223
+Inter,2025T3,PF,PF Outros Créditos,3.13,7.428,3.121
+Inter,2025T3,PF,PF Rural e Agroindustrial,0.06,0.131,10.515
+Inter,2025T3,PF,PF Veículos,0.03,0.067,0.569
+Inter,2025T3,PJ,PJ Capital de Giro,3.75,8.907,0.977
+Inter,2025T3,PJ,PJ Conta garantida,0.01,0.026,29.781
+Inter,2025T3,PJ,PJ Comércio Exterior,0.12,0.28,0.0
+Inter,2025T3,PJ,PJ Infraestrutura e projetos,0.0,0.001,0.0
+Inter,2025T3,PJ,PJ Investimento,0.96,2.269,0.082
+Inter,2025T3,PJ,PJ Recebíveis,1.53,3.619,0.265
+Inter,2025T3,PJ,PJ Outros Créditos,0.73,1.725,9.892
+Inter,2025T3,PJ,PJ Rural e Agroindustrial,0.28,0.674,0.0
+Inter,2025T4,PF,PF Cartão de Crédito,14.44,31.292,11.292
+Inter,2025T4,PF,PF Consignado,6.98,15.127,0.795
+Inter,2025T4,PF,PF Pessoal sem consignação,4.68,10.149,1.968
+Inter,2025T4,PF,PF Habitação,8.51,18.435,0.211
+Inter,2025T4,PF,PF Outros Créditos,3.59,7.767,3.225
+Inter,2025T4,PF,PF Rural e Agroindustrial,0.06,0.133,0.0
+Inter,2025T4,PF,PF Veículos,0.03,0.074,0.355
+Inter,2025T4,PJ,PJ Capital de Giro,4.02,8.714,0.782
+Inter,2025T4,PJ,PJ Conta garantida,0.01,0.026,26.554
+Inter,2025T4,PJ,PJ Comércio Exterior,0.12,0.257,0.0
+Inter,2025T4,PJ,PJ Infraestrutura e projetos,0.0,0.0,0.0
+Inter,2025T4,PJ,PJ Investimento,1.03,2.242,0.513
+Inter,2025T4,PJ,PJ Recebíveis,1.62,3.508,0.235
+Inter,2025T4,PJ,PJ Outros Créditos,0.73,1.571,10.723
+Inter,2025T4,PJ,PJ Rural e Agroindustrial,0.33,0.705,0.0
+Inter,2026T1,PF,PF Cartão de Crédito,14.72,30.81,12.726
+Inter,2026T1,PF,PF Consignado,7.64,16.005,1.229
+Inter,2026T1,PF,PF Pessoal sem consignação,4.68,9.803,1.755
+Inter,2026T1,PF,PF Habitação,9.14,19.144,0.203
+Inter,2026T1,PF,PF Outros Créditos,3.86,8.078,2.874
+Inter,2026T1,PF,PF Rural e Agroindustrial,0.07,0.142,0.0
+Inter,2026T1,PF,PF Veículos,0.04,0.079,0.314
+Inter,2026T1,PJ,PJ Capital de Giro,4.16,8.71,1.083
+Inter,2026T1,PJ,PJ Conta garantida,0.02,0.036,19.699
+Inter,2026T1,PJ,PJ Comércio Exterior,0.11,0.229,0.0
+Inter,2026T1,PJ,PJ Infraestrutura e projetos,0.0,0.0,0.0
+Inter,2026T1,PJ,PJ Investimento,1.09,2.274,0.057
+Inter,2026T1,PJ,PJ Recebíveis,1.1,2.304,0.659
+Inter,2026T1,PJ,PJ Outros Créditos,0.77,1.622,10.599
+Inter,2026T1,PJ,PJ Rural e Agroindustrial,0.37,0.764,0.0
+Inter,2026T2,PF,PF Cartão de Crédito,15.11,30.22,13.032
+Inter,2026T2,PF,PF Consignado,7.89,15.774,1.905
+Inter,2026T2,PF,PF Pessoal sem consignação,4.6,9.21,1.697
+Inter,2026T2,PF,PF Habitação,9.71,19.421,0.194
+Inter,2026T2,PF,PF Outros Créditos,4.15,8.291,2.882
+Inter,2026T2,PF,PF Rural e Agroindustrial,0.06,0.113,0.0
+Inter,2026T2,PF,PF Veículos,0.04,0.085,0.39
+Inter,2026T2,PJ,PJ Capital de Giro,4.28,8.55,0.752
+Inter,2026T2,PJ,PJ Conta garantida,0.02,0.035,16.543
+Inter,2026T2,PJ,PJ Comércio Exterior,0.18,0.358,0.0
+Inter,2026T2,PJ,PJ Infraestrutura e projetos,0.01,0.02,0.0
+Inter,2026T2,PJ,PJ Investimento,1.21,2.429,0.27
+Inter,2026T2,PJ,PJ Recebíveis,1.58,3.16,0.769
+Inter,2026T2,PJ,PJ Outros Créditos,0.77,1.548,10.121
+Inter,2026T2,PJ,PJ Rural e Agroindustrial,0.39,0.786,0.0
+Itaú Unibanco,2025T1,PF,PF Cartão de Crédito,139.87,19.585,6.834
+Itaú Unibanco,2025T1,PF,PF Consignado,74.1,10.375,0.748
+Itaú Unibanco,2025T1,PF,PF Pessoal sem consignação,29.68,4.156,5.388
+Itaú Unibanco,2025T1,PF,PF Habitação,131.38,18.396,0.084
+Itaú Unibanco,2025T1,PF,PF Outros Créditos,40.99,5.739,10.368
+Itaú Unibanco,2025T1,PF,PF Rural e Agroindustrial,6.42,0.898,0.233
+Itaú Unibanco,2025T1,PF,PF Veículos,37.15,5.202,2.07
+Itaú Unibanco,2025T1,PJ,PJ Capital de Giro,86.42,12.1,0.787
+Itaú Unibanco,2025T1,PJ,PJ Conta garantida,16.4,2.296,8.406
+Itaú Unibanco,2025T1,PJ,PJ Comércio Exterior,35.93,5.03,0.02
+Itaú Unibanco,2025T1,PJ,PJ Infraestrutura e projetos,17.77,2.488,0.058
+Itaú Unibanco,2025T1,PJ,PJ Habitacional,9.12,1.277,0.002
+Itaú Unibanco,2025T1,PJ,PJ Investimento,19.86,2.781,0.504
+Itaú Unibanco,2025T1,PJ,PJ Recebíveis,33.51,4.692,0.489
+Itaú Unibanco,2025T1,PJ,PJ Outros Créditos,24.79,3.472,7.483
+Itaú Unibanco,2025T1,PJ,PJ Rural e Agroindustrial,10.81,1.514,0.0
+Itaú Unibanco,2025T2,PF,PF Cartão de Crédito,142.0,19.478,6.975
+Itaú Unibanco,2025T2,PF,PF Consignado,72.83,9.991,0.788
+Itaú Unibanco,2025T2,PF,PF Pessoal sem consignação,30.12,4.132,5.1
+Itaú Unibanco,2025T2,PF,PF Habitação,134.09,18.393,0.083
+Itaú Unibanco,2025T2,PF,PF Outros Créditos,40.2,5.514,10.518
+Itaú Unibanco,2025T2,PF,PF Rural e Agroindustrial,5.44,0.747,0.483
+Itaú Unibanco,2025T2,PF,PF Veículos,36.52,5.009,2.123
+Itaú Unibanco,2025T2,PJ,PJ Capital de Giro,92.47,12.684,0.575
+Itaú Unibanco,2025T2,PJ,PJ Conta garantida,16.07,2.204,9.178
+Itaú Unibanco,2025T2,PJ,PJ Comércio Exterior,37.64,5.163,0.036
+Itaú Unibanco,2025T2,PJ,PJ Infraestrutura e projetos,17.96,2.464,0.079
+Itaú Unibanco,2025T2,PJ,PJ Habitacional,9.76,1.339,0.582
+Itaú Unibanco,2025T2,PJ,PJ Investimento,19.32,2.65,0.518
+Itaú Unibanco,2025T2,PJ,PJ Recebíveis,31.59,4.334,0.717
+Itaú Unibanco,2025T2,PJ,PJ Outros Créditos,26.54,3.64,5.687
+Itaú Unibanco,2025T2,PJ,PJ Rural e Agroindustrial,16.46,2.258,0.0
+Itaú Unibanco,2025T3,PF,PF Cartão de Crédito,143.08,19.125,6.931
+Itaú Unibanco,2025T3,PF,PF Consignado,72.44,9.683,0.682
+Itaú Unibanco,2025T3,PF,PF Pessoal sem consignação,31.13,4.161,5.104
+Itaú Unibanco,2025T3,PF,PF Habitação,136.82,18.289,0.077
+Itaú Unibanco,2025T3,PF,PF Outros Créditos,40.19,5.373,11.029
+Itaú Unibanco,2025T3,PF,PF Rural e Agroindustrial,6.39,0.854,0.383
+Itaú Unibanco,2025T3,PF,PF Veículos,36.58,4.89,2.034
+Itaú Unibanco,2025T3,PJ,PJ Capital de Giro,99.65,13.32,0.553
+Itaú Unibanco,2025T3,PJ,PJ Conta garantida,15.02,2.007,10.705
+Itaú Unibanco,2025T3,PJ,PJ Comércio Exterior,40.17,5.37,0.031
+Itaú Unibanco,2025T3,PJ,PJ Infraestrutura e projetos,23.24,3.106,0.152
+Itaú Unibanco,2025T3,PJ,PJ Habitacional,10.13,1.354,0.005
+Itaú Unibanco,2025T3,PJ,PJ Investimento,18.93,2.531,0.489
+Itaú Unibanco,2025T3,PJ,PJ Recebíveis,32.94,4.403,0.793
+Itaú Unibanco,2025T3,PJ,PJ Outros Créditos,25.71,3.437,6.184
+Itaú Unibanco,2025T3,PJ,PJ Rural e Agroindustrial,15.7,2.098,0.0
+Itaú Unibanco,2025T4,PF,PF Cartão de Crédito,154.45,19.713,6.716
+Itaú Unibanco,2025T4,PF,PF Consignado,75.33,9.614,0.69
+Itaú Unibanco,2025T4,PF,PF Pessoal sem consignação,31.18,3.98,5.392
+Itaú Unibanco,2025T4,PF,PF Habitação,141.49,18.059,0.081
+Itaú Unibanco,2025T4,PF,PF Outros Créditos,39.59,5.053,11.539
+Itaú Unibanco,2025T4,PF,PF Rural e Agroindustrial,6.9,0.881,0.328
+Itaú Unibanco,2025T4,PF,PF Veículos,36.55,4.665,2.014
+Itaú Unibanco,2025T4,PJ,PJ Capital de Giro,106.98,13.655,0.638
+Itaú Unibanco,2025T4,PJ,PJ Conta garantida,15.61,1.992,11.063
+Itaú Unibanco,2025T4,PJ,PJ Comércio Exterior,40.74,5.2,0.045
+Itaú Unibanco,2025T4,PJ,PJ Infraestrutura e projetos,28.35,3.619,0.166
+Itaú Unibanco,2025T4,PJ,PJ Habitacional,10.62,1.355,0.047
+Itaú Unibanco,2025T4,PJ,PJ Investimento,18.65,2.381,0.5
+Itaú Unibanco,2025T4,PJ,PJ Recebíveis,35.08,4.478,0.734
+Itaú Unibanco,2025T4,PJ,PJ Outros Créditos,25.93,3.31,6.406
+Itaú Unibanco,2025T4,PJ,PJ Rural e Agroindustrial,16.02,2.045,0.007
+Itaú Unibanco,2026T1,PF,PF Cartão de Crédito,151.11,19.174,6.878
+Itaú Unibanco,2026T1,PF,PF Consignado,78.6,9.973,0.737
+Itaú Unibanco,2026T1,PF,PF Pessoal sem consignação,31.31,3.973,5.567
+Itaú Unibanco,2026T1,PF,PF Habitação,146.12,18.542,0.082
+Itaú Unibanco,2026T1,PF,PF Outros Créditos,40.72,5.166,11.576
+Itaú Unibanco,2026T1,PF,PF Rural e Agroindustrial,7.49,0.95,0.269
+Itaú Unibanco,2026T1,PF,PF Veículos,35.91,4.557,2.08
+Itaú Unibanco,2026T1,PJ,PJ Capital de Giro,110.6,14.035,0.697
+Itaú Unibanco,2026T1,PJ,PJ Conta garantida,16.94,2.149,10.713
+Itaú Unibanco,2026T1,PJ,PJ Comércio Exterior,38.05,4.828,0.088
+Itaú Unibanco,2026T1,PJ,PJ Infraestrutura e projetos,28.75,3.648,0.182
+Itaú Unibanco,2026T1,PJ,PJ Habitacional,10.8,1.371,0.099
+Itaú Unibanco,2026T1,PJ,PJ Investimento,17.79,2.257,0.532
+Itaú Unibanco,2026T1,PJ,PJ Recebíveis,29.18,3.702,0.925
+Itaú Unibanco,2026T1,PJ,PJ Outros Créditos,27.08,3.436,6.651
+Itaú Unibanco,2026T1,PJ,PJ Rural e Agroindustrial,17.64,2.239,0.006
+Itaú Unibanco,2026T2,PF,PF Cartão de Crédito,151.29,18.796,7.055
+Itaú Unibanco,2026T2,PF,PF Consignado,81.32,10.103,0.835
+Itaú Unibanco,2026T2,PF,PF Pessoal sem consignação,30.7,3.814,5.756
+Itaú Unibanco,2026T2,PF,PF Habitação,151.91,18.873,0.089
+Itaú Unibanco,2026T2,PF,PF Outros Créditos,40.98,5.091,11.617
+Itaú Unibanco,2026T2,PF,PF Rural e Agroindustrial,6.03,0.749,0.77
+Itaú Unibanco,2026T2,PF,PF Veículos,35.29,4.385,2.137
+Itaú Unibanco,2026T2,PJ,PJ Capital de Giro,118.99,14.783,0.693
+Itaú Unibanco,2026T2,PJ,PJ Conta garantida,17.42,2.165,11.238
+Itaú Unibanco,2026T2,PJ,PJ Comércio Exterior,40.69,5.055,0.022
+Itaú Unibanco,2026T2,PJ,PJ Infraestrutura e projetos,27.88,3.464,0.24
+Itaú Unibanco,2026T2,PJ,PJ Habitacional,11.15,1.385,0.003
+Itaú Unibanco,2026T2,PJ,PJ Investimento,17.43,2.165,0.602
+Itaú Unibanco,2026T2,PJ,PJ Recebíveis,29.94,3.72,0.889
+Itaú Unibanco,2026T2,PJ,PJ Outros Créditos,25.13,3.122,7.076
+Itaú Unibanco,2026T2,PJ,PJ Rural e Agroindustrial,18.75,2.329,0.018
+Nubank,2025T1,PF,PF Cartão de Crédito,85.2,62.906,11.954
+Nubank,2025T1,PF,PF Consignado,2.43,1.797,0.263
+Nubank,2025T1,PF,PF Pessoal sem consignação,42.1,31.087,9.298
+Nubank,2025T1,PF,PF Outros Créditos,0.39,0.291,17.639
+Nubank,2025T1,PJ,PJ Capital de Giro,2.1,1.552,11.599
+Nubank,2025T1,PJ,PJ Outros Créditos,3.21,2.367,7.054
+Nubank,2025T2,PF,PF Cartão de Crédito,92.19,61.99,13.532
+Nubank,2025T2,PF,PF Consignado,2.9,1.951,0.348
+Nubank,2025T2,PF,PF Pessoal sem consignação,46.66,31.376,11.474
+Nubank,2025T2,PF,PF Outros Créditos,0.47,0.316,21.447
+Nubank,2025T2,PJ,PJ Capital de Giro,2.74,1.846,13.499
+Nubank,2025T2,PJ,PJ Recebíveis,0.0,0.0,0.0
+Nubank,2025T2,PJ,PJ Outros Créditos,3.75,2.522,9.069
+Nubank,2025T3,PF,PF Cartão de Crédito,98.64,60.922,13.626
+Nubank,2025T3,PF,PF Consignado,3.57,2.206,0.383
+Nubank,2025T3,PF,PF Pessoal sem consignação,51.46,31.785,11.802
+Nubank,2025T3,PF,PF Outros Créditos,0.53,0.329,22.076
+Nubank,2025T3,PJ,PJ Capital de Giro,3.54,2.187,12.814
+Nubank,2025T3,PJ,PJ Recebíveis,0.02,0.012,19.178
+Nubank,2025T3,PJ,PJ Outros Créditos,4.14,2.559,11.203
+Nubank,2025T4,PF,PF Cartão de Crédito,109.89,61.25,13.006
+Nubank,2025T4,PF,PF Consignado,4.1,2.284,0.472
+Nubank,2025T4,PF,PF Pessoal sem consignação,55.77,31.082,12.178
+Nubank,2025T4,PF,PF Outros Créditos,0.63,0.35,22.589
+Nubank,2025T4,PJ,PJ Capital de Giro,4.4,2.45,12.902
+Nubank,2025T4,PJ,PJ Recebíveis,0.03,0.016,56.416
+Nubank,2025T4,PJ,PJ Outros Créditos,4.61,2.568,12.742
+Nubank,2026T1,PF,PF Cartão de Crédito,115.96,59.853,13.603
+Nubank,2026T1,PF,PF Consignado,4.99,2.577,0.606
+Nubank,2026T1,PF,PF Pessoal sem consignação,61.78,31.89,12.307
+Nubank,2026T1,PF,PF Outros Créditos,0.68,0.349,22.645
+Nubank,2026T1,PJ,PJ Capital de Giro,5.15,2.659,14.124
+Nubank,2026T1,PJ,PJ Recebíveis,0.04,0.02,68.421
+Nubank,2026T1,PJ,PJ Outros Créditos,5.14,2.652,14.23
+Nubank,2026T2,PF,PF Cartão de Crédito,115.85,60.018,10.304
+Nubank,2026T2,PF,PF Consignado,5.87,3.04,0.607
+Nubank,2026T2,PF,PF Pessoal sem consignação,60.28,31.228,8.393
+Nubank,2026T2,PF,PF Outros Créditos,0.59,0.306,16.348
+Nubank,2026T2,PJ,PJ Capital de Giro,5.04,2.609,12.001
+Nubank,2026T2,PJ,PJ Recebíveis,0.05,0.024,73.97
+Nubank,2026T2,PJ,PJ Outros Créditos,5.36,2.775,12.128
+SFN (soma IF.data),2025T1,PF,PF Cartão de Crédito,636.54,9.61,9.923
+SFN (soma IF.data),2025T1,PF,PF Consignado,711.47,10.741,0.926
+SFN (soma IF.data),2025T1,PF,PF Pessoal sem consignação,358.44,5.411,4.797
+SFN (soma IF.data),2025T1,PF,PF Habitação,1206.98,18.222,0.252
+SFN (soma IF.data),2025T1,PF,PF Outros Créditos,221.01,3.337,8.091
+SFN (soma IF.data),2025T1,PF,PF Rural e Agroindustrial,661.91,9.993,2.454
+SFN (soma IF.data),2025T1,PF,PF Veículos,370.54,5.594,1.905
+SFN (soma IF.data),2025T1,PJ,PJ Capital de Giro,695.4,10.498,1.798
+SFN (soma IF.data),2025T1,PJ,PJ Conta garantida,64.48,0.973,8.255
+SFN (soma IF.data),2025T1,PJ,PJ Comércio Exterior,252.8,3.816,0.842
+SFN (soma IF.data),2025T1,PJ,PJ Infraestrutura e projetos,615.77,9.296,0.134
+SFN (soma IF.data),2025T1,PJ,PJ Habitacional,52.08,0.786,0.308
+SFN (soma IF.data),2025T1,PJ,PJ Investimento,309.36,4.67,0.809
+SFN (soma IF.data),2025T1,PJ,PJ Recebíveis,223.91,3.38,0.883
+SFN (soma IF.data),2025T1,PJ,PJ Outros Créditos,172.76,2.608,7.155
+SFN (soma IF.data),2025T1,PJ,PJ Rural e Agroindustrial,70.36,1.062,0.228
+SFN (soma IF.data),2025T2,PF,PF Cartão de Crédito,648.18,9.62,10.815
+SFN (soma IF.data),2025T2,PF,PF Consignado,720.2,10.689,0.947
+SFN (soma IF.data),2025T2,PF,PF Pessoal sem consignação,372.8,5.533,5.544
+SFN (soma IF.data),2025T2,PF,PF Habitação,1240.99,18.419,0.227
+SFN (soma IF.data),2025T2,PF,PF Outros Créditos,224.79,3.336,8.829
+SFN (soma IF.data),2025T2,PF,PF Rural e Agroindustrial,651.87,9.675,3.617
+SFN (soma IF.data),2025T2,PF,PF Veículos,379.91,5.639,2.122
+SFN (soma IF.data),2025T2,PJ,PJ Capital de Giro,716.2,10.63,1.914
+SFN (soma IF.data),2025T2,PJ,PJ Conta garantida,64.42,0.956,9.146
+SFN (soma IF.data),2025T2,PJ,PJ Comércio Exterior,262.4,3.895,0.655
+SFN (soma IF.data),2025T2,PJ,PJ Infraestrutura e projetos,621.36,9.222,0.122
+SFN (soma IF.data),2025T2,PJ,PJ Habitacional,54.93,0.815,0.466
+SFN (soma IF.data),2025T2,PJ,PJ Investimento,312.56,4.639,0.901
+SFN (soma IF.data),2025T2,PJ,PJ Recebíveis,208.26,3.091,1.059
+SFN (soma IF.data),2025T2,PJ,PJ Outros Créditos,181.31,2.691,7.766
+SFN (soma IF.data),2025T2,PJ,PJ Rural e Agroindustrial,77.39,1.149,0.339
+SFN (soma IF.data),2025T3,PF,PF Cartão de Crédito,667.14,9.694,11.271
+SFN (soma IF.data),2025T3,PF,PF Consignado,736.33,10.699,0.901
+SFN (soma IF.data),2025T3,PF,PF Pessoal sem consignação,384.66,5.589,5.769
+SFN (soma IF.data),2025T3,PF,PF Habitação,1274.55,18.519,0.225
+SFN (soma IF.data),2025T3,PF,PF Outros Créditos,229.43,3.334,9.307
+SFN (soma IF.data),2025T3,PF,PF Rural e Agroindustrial,661.1,9.606,4.738
+SFN (soma IF.data),2025T3,PF,PF Veículos,395.74,5.75,2.274
+SFN (soma IF.data),2025T3,PJ,PJ Capital de Giro,727.58,10.572,1.977
+SFN (soma IF.data),2025T3,PJ,PJ Conta garantida,61.26,0.89,10.196
+SFN (soma IF.data),2025T3,PJ,PJ Comércio Exterior,267.19,3.882,0.71
+SFN (soma IF.data),2025T3,PJ,PJ Infraestrutura e projetos,639.03,9.285,0.147
+SFN (soma IF.data),2025T3,PJ,PJ Habitacional,55.49,0.806,0.44
+SFN (soma IF.data),2025T3,PJ,PJ Investimento,315.24,4.58,0.982
+SFN (soma IF.data),2025T3,PJ,PJ Recebíveis,202.43,2.941,1.067
+SFN (soma IF.data),2025T3,PJ,PJ Outros Créditos,188.88,2.744,8.176
+SFN (soma IF.data),2025T3,PJ,PJ Rural e Agroindustrial,76.26,1.108,0.471
+SFN (soma IF.data),2025T4,PF,PF Cartão de Crédito,735.38,10.251,11.047
+SFN (soma IF.data),2025T4,PF,PF Consignado,751.79,10.48,1.0
+SFN (soma IF.data),2025T4,PF,PF Pessoal sem consignação,392.6,5.473,5.954
+SFN (soma IF.data),2025T4,PF,PF Habitação,1320.4,18.407,0.521
+SFN (soma IF.data),2025T4,PF,PF Outros Créditos,233.94,3.261,9.649
+SFN (soma IF.data),2025T4,PF,PF Rural e Agroindustrial,683.23,9.524,4.806
+SFN (soma IF.data),2025T4,PF,PF Veículos,413.49,5.764,2.416
+SFN (soma IF.data),2025T4,PJ,PJ Capital de Giro,757.29,10.557,1.998
+SFN (soma IF.data),2025T4,PJ,PJ Conta garantida,60.39,0.842,10.772
+SFN (soma IF.data),2025T4,PJ,PJ Comércio Exterior,260.04,3.625,0.713
+SFN (soma IF.data),2025T4,PJ,PJ Infraestrutura e projetos,670.49,9.347,0.158
+SFN (soma IF.data),2025T4,PJ,PJ Habitacional,58.99,0.822,0.52
+SFN (soma IF.data),2025T4,PJ,PJ Investimento,320.97,4.474,1.335
+SFN (soma IF.data),2025T4,PJ,PJ Recebíveis,234.31,3.266,0.927
+SFN (soma IF.data),2025T4,PJ,PJ Outros Créditos,198.14,2.762,7.96
+SFN (soma IF.data),2025T4,PJ,PJ Rural e Agroindustrial,82.03,1.144,0.328
+SFN (soma IF.data),2026T1,PF,PF Cartão de Crédito,739.48,10.126,11.692
+SFN (soma IF.data),2026T1,PF,PF Consignado,786.3,10.767,1.168
+SFN (soma IF.data),2026T1,PF,PF Pessoal sem consignação,404.82,5.543,6.569
+SFN (soma IF.data),2026T1,PF,PF Habitação,1356.41,18.574,0.533
+SFN (soma IF.data),2026T1,PF,PF Outros Créditos,238.16,3.261,10.273
+SFN (soma IF.data),2026T1,PF,PF Rural e Agroindustrial,700.59,9.594,4.565
+SFN (soma IF.data),2026T1,PF,PF Veículos,431.18,5.904,2.633
+SFN (soma IF.data),2026T1,PJ,PJ Capital de Giro,764.16,10.464,2.307
+SFN (soma IF.data),2026T1,PJ,PJ Conta garantida,65.57,0.898,11.034
+SFN (soma IF.data),2026T1,PJ,PJ Comércio Exterior,255.23,3.495,0.638
+SFN (soma IF.data),2026T1,PJ,PJ Infraestrutura e projetos,674.15,9.231,0.182
+SFN (soma IF.data),2026T1,PJ,PJ Habitacional,60.48,0.828,0.638
+SFN (soma IF.data),2026T1,PJ,PJ Investimento,318.23,4.358,1.303
+SFN (soma IF.data),2026T1,PJ,PJ Recebíveis,206.74,2.831,1.191
+SFN (soma IF.data),2026T1,PJ,PJ Outros Créditos,213.79,2.928,8.325
+SFN (soma IF.data),2026T1,PJ,PJ Rural e Agroindustrial,87.43,1.197,0.342
+SFN (soma IF.data),2026T2,PF,PF Cartão de Crédito,747.69,10.112,12.131
+SFN (soma IF.data),2026T2,PF,PF Consignado,800.07,10.82,1.366
+SFN (soma IF.data),2026T2,PF,PF Pessoal sem consignação,399.9,5.408,6.401
+SFN (soma IF.data),2026T2,PF,PF Habitação,1402.95,18.974,0.44
+SFN (soma IF.data),2026T2,PF,PF Outros Créditos,235.72,3.188,10.54
+SFN (soma IF.data),2026T2,PF,PF Rural e Agroindustrial,686.18,9.28,5.617
+SFN (soma IF.data),2026T2,PF,PF Veículos,426.35,5.766,2.802
+SFN (soma IF.data),2026T2,PJ,PJ Capital de Giro,780.75,10.559,2.406
+SFN (soma IF.data),2026T2,PJ,PJ Conta garantida,67.03,0.906,11.83
+SFN (soma IF.data),2026T2,PJ,PJ Comércio Exterior,256.2,3.465,0.67
+SFN (soma IF.data),2026T2,PJ,PJ Infraestrutura e projetos,689.03,9.319,0.187
+SFN (soma IF.data),2026T2,PJ,PJ Habitacional,63.54,0.859,0.613
+SFN (soma IF.data),2026T2,PJ,PJ Investimento,321.28,4.345,1.36
+SFN (soma IF.data),2026T2,PJ,PJ Recebíveis,216.29,2.925,1.253
+SFN (soma IF.data),2026T2,PJ,PJ Outros Créditos,210.19,2.843,8.507
+SFN (soma IF.data),2026T2,PJ,PJ Rural e Agroindustrial,91.03,1.231,0.344
+Santander,2025T1,PF,PF Cartão de Crédito,59.35,13.015,6.567
+Santander,2025T1,PF,PF Consignado,67.44,14.789,3.257
+Santander,2025T1,PF,PF Pessoal sem consignação,14.6,3.201,5.058
+Santander,2025T1,PF,PF Habitação,63.39,13.902,0.162
+Santander,2025T1,PF,PF Outros Créditos,28.35,6.217,8.756
+Santander,2025T1,PF,PF Rural e Agroindustrial,10.74,2.355,3.369
+Santander,2025T1,PF,PF Veículos,75.76,16.615,1.409
+Santander,2025T1,PJ,PJ Capital de Giro,31.58,6.926,2.521
+Santander,2025T1,PJ,PJ Conta garantida,7.48,1.64,8.565
+Santander,2025T1,PJ,PJ Comércio Exterior,15.15,3.323,0.336
+Santander,2025T1,PJ,PJ Infraestrutura e projetos,3.87,0.849,0.34
+Santander,2025T1,PJ,PJ Investimento,19.68,4.316,1.165
+Santander,2025T1,PJ,PJ Recebíveis,26.94,5.907,0.307
+Santander,2025T1,PJ,PJ Outros Créditos,20.22,4.434,9.873
+Santander,2025T1,PJ,PJ Rural e Agroindustrial,11.44,2.51,0.177
+Santander,2025T2,PF,PF Cartão de Crédito,58.93,13.05,5.226
+Santander,2025T2,PF,PF Consignado,64.56,14.297,3.508
+Santander,2025T2,PF,PF Pessoal sem consignação,14.21,3.147,4.318
+Santander,2025T2,PF,PF Habitação,64.81,14.351,0.142
+Santander,2025T2,PF,PF Outros Créditos,28.01,6.202,9.243
+Santander,2025T2,PF,PF Rural e Agroindustrial,10.25,2.27,4.668
+Santander,2025T2,PF,PF Veículos,77.03,17.058,1.453
+Santander,2025T2,PJ,PJ Capital de Giro,32.64,7.227,2.462
+Santander,2025T2,PJ,PJ Conta garantida,7.46,1.652,8.81
+Santander,2025T2,PJ,PJ Comércio Exterior,14.38,3.184,1.046
+Santander,2025T2,PJ,PJ Infraestrutura e projetos,3.75,0.83,0.395
+Santander,2025T2,PJ,PJ Investimento,19.31,4.277,1.181
+Santander,2025T2,PJ,PJ Recebíveis,23.24,5.147,0.355
+Santander,2025T2,PJ,PJ Outros Créditos,20.86,4.618,10.062
+Santander,2025T2,PJ,PJ Rural e Agroindustrial,12.15,2.69,0.278
+Santander,2025T3,PF,PF Cartão de Crédito,61.01,13.28,6.094
+Santander,2025T3,PF,PF Consignado,62.09,13.515,3.617
+Santander,2025T3,PF,PF Pessoal sem consignação,14.43,3.141,3.752
+Santander,2025T3,PF,PF Habitação,66.49,14.473,0.13
+Santander,2025T3,PF,PF Outros Créditos,28.0,6.094,9.028
+Santander,2025T3,PF,PF Rural e Agroindustrial,9.58,2.084,6.083
+Santander,2025T3,PF,PF Veículos,78.26,17.034,1.474
+Santander,2025T3,PJ,PJ Capital de Giro,33.79,7.356,2.556
+Santander,2025T3,PJ,PJ Conta garantida,7.5,1.633,9.468
+Santander,2025T3,PJ,PJ Comércio Exterior,15.14,3.296,0.764
+Santander,2025T3,PJ,PJ Infraestrutura e projetos,5.0,1.089,0.526
+Santander,2025T3,PJ,PJ Investimento,19.39,4.221,1.083
+Santander,2025T3,PJ,PJ Recebíveis,25.79,5.613,0.387
+Santander,2025T3,PJ,PJ Outros Créditos,21.72,4.728,11.584
+Santander,2025T3,PJ,PJ Rural e Agroindustrial,11.22,2.441,0.263
+Santander,2025T4,PF,PF Cartão de Crédito,66.48,14.114,6.679
+Santander,2025T4,PF,PF Consignado,60.14,12.768,3.987
+Santander,2025T4,PF,PF Pessoal sem consignação,14.77,3.137,3.737
+Santander,2025T4,PF,PF Habitação,67.83,14.401,0.143
+Santander,2025T4,PF,PF Outros Créditos,27.76,5.893,9.198
+Santander,2025T4,PF,PF Rural e Agroindustrial,9.36,1.987,6.456
+Santander,2025T4,PF,PF Veículos,80.71,17.135,1.55
+Santander,2025T4,PJ,PJ Capital de Giro,36.82,7.817,2.746
+Santander,2025T4,PJ,PJ Conta garantida,7.25,1.54,11.215
+Santander,2025T4,PJ,PJ Comércio Exterior,15.05,3.196,2.621
+Santander,2025T4,PJ,PJ Infraestrutura e projetos,6.47,1.373,0.478
+Santander,2025T4,PJ,PJ Investimento,19.37,4.113,1.335
+Santander,2025T4,PJ,PJ Recebíveis,25.35,5.383,0.472
+Santander,2025T4,PJ,PJ Outros Créditos,22.81,4.843,11.315
+Santander,2025T4,PJ,PJ Rural e Agroindustrial,10.84,2.301,0.27
+Santander,2026T1,PF,PF Cartão de Crédito,63.42,13.565,5.317
+Santander,2026T1,PF,PF Consignado,57.98,12.401,4.79
+Santander,2026T1,PF,PF Pessoal sem consignação,14.94,3.195,4.368
+Santander,2026T1,PF,PF Habitação,68.9,14.737,0.161
+Santander,2026T1,PF,PF Outros Créditos,28.58,6.113,9.961
+Santander,2026T1,PF,PF Rural e Agroindustrial,9.44,2.018,6.743
+Santander,2026T1,PF,PF Veículos,82.38,17.621,1.954
+Santander,2026T1,PJ,PJ Capital de Giro,35.85,7.669,2.862
+Santander,2026T1,PJ,PJ Conta garantida,8.26,1.767,10.415
+Santander,2026T1,PJ,PJ Comércio Exterior,15.63,3.343,1.252
+Santander,2026T1,PJ,PJ Infraestrutura e projetos,5.8,1.241,0.695
+Santander,2026T1,PJ,PJ Investimento,19.16,4.097,1.689
+Santander,2026T1,PJ,PJ Recebíveis,24.3,5.198,0.676
+Santander,2026T1,PJ,PJ Outros Créditos,22.33,4.777,12.863
+Santander,2026T1,PJ,PJ Rural e Agroindustrial,10.55,2.257,0.313
+Santander,2026T2,PF,PF Cartão de Crédito,65.25,13.863,7.11
+Santander,2026T2,PF,PF Consignado,56.08,11.915,4.735
+Santander,2026T2,PF,PF Pessoal sem consignação,14.28,3.035,2.659
+Santander,2026T2,PF,PF Habitação,70.33,14.943,0.169
+Santander,2026T2,PF,PF Outros Créditos,27.26,5.792,8.57
+Santander,2026T2,PF,PF Rural e Agroindustrial,8.71,1.851,7.821
+Santander,2026T2,PF,PF Veículos,83.85,17.815,2.317
+Santander,2026T2,PJ,PJ Capital de Giro,37.52,7.972,3.141
+Santander,2026T2,PJ,PJ Conta garantida,8.28,1.76,11.716
+Santander,2026T2,PJ,PJ Comércio Exterior,16.5,3.505,0.82
+Santander,2026T2,PJ,PJ Infraestrutura e projetos,5.82,1.236,0.819
+Santander,2026T2,PJ,PJ Investimento,19.27,4.094,1.607
+Santander,2026T2,PJ,PJ Recebíveis,26.13,5.552,0.728
+Santander,2026T2,PJ,PJ Outros Créditos,21.26,4.518,12.107
+Santander,2026T2,PJ,PJ Rural e Agroindustrial,10.12,2.15,0.348

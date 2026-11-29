@@ -1,0 +1,43 @@
+mes,chave,modalidade,grupo,saldo_bi,inad90_pct,saldo_inad_bi,juros_aa_pct
+2022-01,pf_cartao_total,Cartão de crédito PF,Consumo,391.3,5.49,21.48,64.54
+2022-01,pf_pessoal_nc,Pessoal não consignado,Consumo,219.7,5.51,12.11,79.81
+2022-01,pf_cheque,Cheque especial,Consumo,26.0,10.92,2.84,125.65
+2022-01,pf_consignado,Consignado,Consumo,514.7,2.7,13.9,23.09
+2022-01,pf_veiculos,Veículos PF,Consumo,242.5,4.01,9.72,26.87
+2022-01,imob_pf,Imobiliário PF,Habitação,822.5,1.6,13.16,9.39
+2022-01,pj_giro,Capital de giro PJ,Produtivo,462.6,2.45,11.33,22.33
+2022-01,pj_veiculos,Veículos PJ (livres),Produtivo,91.6,1.01,0.92,
+2022-01,pj_duplicatas,Duplicatas e recebíveis,Produtivo,159.2,0.24,0.38,
+2022-01,pj_conta_garantida,Conta garantida PJ,Produtivo,35.3,1.24,0.44,
+2022-01,rural_pf,Rural PF,Produtivo,319.1,1.09,3.48,7.9
+2022-01,rural_pj,Rural PJ,Produtivo,60.2,0.43,0.26,9.74
+2022-01,bndes_pj,Recursos BNDES PJ,Produtivo,370.7,0.92,3.41,10.85
+2022-01,bndes_pf,Recursos BNDES PF,Produtivo,57.8,0.31,0.18,8.42
+2024-12,pf_cartao_total,Cartão de crédito PF,Consumo,610.3,6.84,41.75,77.8
+2024-12,pf_pessoal_nc,Pessoal não consignado,Consumo,326.6,6.46,21.1,103.35
+2024-12,pf_cheque,Cheque especial,Consumo,35.1,12.65,4.44,134.83
+2024-12,pf_consignado,Consignado,Consumo,677.8,2.3,15.59,23.95
+2024-12,pf_veiculos,Veículos PF,Consumo,343.3,4.27,14.66,27.51
+2024-12,imob_pf,Imobiliário PF,Habitação,1167.2,1.09,12.72,9.88
+2024-12,pj_giro,Capital de giro PJ,Produtivo,494.4,4.4,21.75,22.86
+2024-12,pj_veiculos,Veículos PJ (livres),Produtivo,140.0,2.54,3.56,
+2024-12,pj_duplicatas,Duplicatas e recebíveis,Produtivo,226.5,0.52,1.18,
+2024-12,pj_conta_garantida,Conta garantida PJ,Produtivo,42.2,2.53,1.07,
+2024-12,rural_pf,Rural PF,Produtivo,537.1,2.33,12.51,10.46
+2024-12,rural_pj,Rural PJ,Produtivo,88.1,0.37,0.33,13.7
+2024-12,bndes_pj,Recursos BNDES PJ,Produtivo,434.8,0.71,3.09,12.11
+2024-12,bndes_pf,Recursos BNDES PF,Produtivo,82.3,1.32,1.09,9.79
+2026-10,pf_cartao_total,Cartão de crédito PF,Consumo,740.2,10.08,74.61,100.38
+2026-10,pf_pessoal_nc,Pessoal não consignado,Consumo,399.1,11.48,45.81,113.76
+2026-10,pf_cheque,Cheque especial,Consumo,46.5,16.08,7.47,136.14
+2026-10,pf_consignado,Consignado,Consumo,804.0,3.9,31.36,28.28
+2026-10,pf_veiculos,Veículos PF,Consumo,421.6,6.63,27.95,26.32
+2026-10,imob_pf,Imobiliário PF,Habitação,1459.5,1.35,19.7,10.69
+2026-10,pj_giro,Capital de giro PJ,Produtivo,481.0,6.09,29.29,24.41
+2026-10,pj_veiculos,Veículos PJ (livres),Produtivo,130.5,6.12,7.99,
+2026-10,pj_duplicatas,Duplicatas e recebíveis,Produtivo,176.8,0.89,1.57,
+2026-10,pj_conta_garantida,Conta garantida PJ,Produtivo,47.7,5.13,2.45,
+2026-10,rural_pf,Rural PF,Produtivo,550.5,9.59,52.79,10.7
+2026-10,rural_pj,Rural PJ,Produtivo,130.6,0.91,1.19,13.01
+2026-10,bndes_pj,Recursos BNDES PJ,Produtivo,500.4,0.6,3.0,15.31
+2026-10,bndes_pf,Recursos BNDES PF,Produtivo,100.1,3.42,3.42,8.65

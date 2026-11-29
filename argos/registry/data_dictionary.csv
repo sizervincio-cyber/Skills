@@ -1,0 +1,15 @@
+campo,definicao,unidade,fonte,periodo
+inadimplida_90_brl,Carteira ativa inadimplida arrastada: saldo integral das operações com atraso acima de 90 dias,R$,IF.data rel. 16,2025T1 a 2026T2
+ativos_problematicos_brl,"Carteira de ativos problemáticos (atraso >90 dias ou indicativo de não pagamento, inclui reestruturados)",R$,IF.data rel. 16,2025T1 a 2026T2
+risco_E_H_brl,"Saldo classificado nos níveis E a H da Res. 2.682. Proxy, não equivale a inadimplida_90",R$,IF.data rel. 8,2022T1 a 2024T4
+vencido_15d_brl,Parcelas vencidas há mais de 15 dias (não é o saldo integral do contrato),R$,"IF.data rel. 11, 12, 13",2022T1 a 2026T2
+pct_vencido_15d,vencido_15d_brl / saldo_brl,%,calculado,
+participacao_pct,saldo da modalidade / soma das modalidades PF e PJ da instituição,%,calculado,
+contribuicao_pp,participação x taxa da modalidade,p.p.,calculado,
+pct_vencido_15d_padronizado,"Soma das taxas do banco por modalidade ponderadas pelos pesos do SFN; onde o banco não opera, usa a taxa do SFN",%,calculado,
+efeito_composicao_pp / efeito_taxa_interna_pp,Decomposição simétrica (Kitagawa) da diferença banco menos SFN,p.p.,calculado,
+cobertura_pesos_sfn_pct,Parcela da carteira do SFN em modalidades que o banco opera,%,calculado,
+inad90 (SGS),Saldo das operações com parcela vencida há mais de 90 dias / saldo,%,SGS,jan/2022 a out/2026
+atraso15_90 (SGS),Saldo das operações com atraso entre 15 e 90 dias / saldo,%,SGS,
+perimetro,conglomerado financeiro (2022-2024) ou conglomerado prudencial (2025+),texto,IF.data,
+SFN (soma IF.data),Soma de todas as instituições do relatório. Contém dupla contagem de repasses,,, 

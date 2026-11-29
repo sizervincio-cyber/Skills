@@ -1,0 +1,303 @@
+{
+ "nodes": [
+  {
+   "id": "sfn",
+   "tipo": "sistema",
+   "inad90": 5.1,
+   "periodo": "2026-10",
+   "fonte": "S02",
+   "confianca": "alta"
+  },
+  {
+   "id": "nubank",
+   "tipo": "instituicao",
+   "modelo": "digital, cartão e pessoal",
+   "inad90_bc": 9.38,
+   "inad90_divulgado": 7.3,
+   "periodo": "2026T2/3T26",
+   "fonte": "S01,S04",
+   "confianca": "media"
+  },
+  {
+   "id": "bb",
+   "tipo": "instituicao",
+   "modelo": "banco público, agro e varejo",
+   "inad90_bc": 5.86,
+   "inad90_divulgado": 6.08,
+   "fonte": "S01,S04",
+   "confianca": "alta"
+  },
+  {
+   "id": "bradesco",
+   "tipo": "instituicao",
+   "inad90_bc": 4.01,
+   "inad90_divulgado": 4.6,
+   "fonte": "S01,S04",
+   "confianca": "alta"
+  },
+  {
+   "id": "itau",
+   "tipo": "instituicao",
+   "inad90_bc": 2.33,
+   "inad90_divulgado": 2.0,
+   "fonte": "S01,S04",
+   "confianca": "alta"
+  },
+  {
+   "id": "santander",
+   "tipo": "instituicao",
+   "inad90_bc": 4.03,
+   "inad90_divulgado": 3.4,
+   "fonte": "S01,S04",
+   "confianca": "alta"
+  },
+  {
+   "id": "caixa",
+   "tipo": "instituicao",
+   "modelo": "habitação",
+   "inad90_bc": 3.6,
+   "inad90_divulgado": 4.01,
+   "fonte": "S01,S04",
+   "confianca": "alta"
+  },
+  {
+   "id": "inter",
+   "tipo": "instituicao",
+   "inad90_bc": 5.07,
+   "inad90_divulgado": 5.5,
+   "fonte": "S01,S04",
+   "confianca": "alta"
+  },
+  {
+   "id": "bndes",
+   "tipo": "instituicao",
+   "modelo": "fomento, direto e repasse",
+   "inad90_bc": 0.11,
+   "inad90_divulgado": 0.05,
+   "ativos_problematicos": 4.51,
+   "fonte": "S01,S05",
+   "confianca": "media"
+  },
+  {
+   "id": "agente_financeiro",
+   "tipo": "papel"
+  },
+  {
+   "id": "tomador_final_finame",
+   "tipo": "perfil"
+  },
+  {
+   "id": "cartao_pf",
+   "tipo": "modalidade",
+   "inad90": 10.08,
+   "juros": 100.38,
+   "fonte": "S02"
+  },
+  {
+   "id": "pessoal_nc",
+   "tipo": "modalidade",
+   "inad90": 11.48,
+   "juros": 113.76,
+   "fonte": "S02"
+  },
+  {
+   "id": "rural_pf",
+   "tipo": "modalidade",
+   "inad90": 9.59,
+   "juros": 10.7,
+   "fonte": "S02"
+  },
+  {
+   "id": "giro_pj",
+   "tipo": "modalidade",
+   "inad90": 6.09,
+   "juros": 24.41,
+   "fonte": "S02"
+  },
+  {
+   "id": "veiculos_pj",
+   "tipo": "modalidade",
+   "inad90": 6.12,
+   "juros": 18.25,
+   "fonte": "S02"
+  },
+  {
+   "id": "bndes_pj_invest",
+   "tipo": "modalidade",
+   "inad90": 0.52,
+   "fonte": "S02"
+  },
+  {
+   "id": "imob_pf",
+   "tipo": "modalidade",
+   "inad90": 1.35,
+   "juros": 10.69,
+   "fonte": "S02"
+  },
+  {
+   "id": "selic",
+   "tipo": "macro",
+   "valor": 13.75,
+   "pico": 15.0
+  },
+  {
+   "id": "desocupacao",
+   "tipo": "macro",
+   "valor": 5.1
+  },
+  {
+   "id": "comprometimento_renda",
+   "tipo": "macro",
+   "valor": 29.02
+  },
+  {
+   "id": "res_4966",
+   "tipo": "regulacao",
+   "vigencia": "2025-01"
+  },
+  {
+   "id": "garantia",
+   "tipo": "atributo"
+  },
+  {
+   "id": "porte",
+   "tipo": "atributo"
+  }
+ ],
+ "edges": [
+  {
+   "de": "bndes",
+   "para": "agente_financeiro",
+   "relacao": "repassa recursos; agente deve ao BNDES",
+   "tipo": "contratual",
+   "confianca": "media"
+  },
+  {
+   "de": "agente_financeiro",
+   "para": "tomador_final_finame",
+   "relacao": "concede crédito e assume o risco",
+   "tipo": "contratual",
+   "confianca": "media"
+  },
+  {
+   "de": "tomador_final_finame",
+   "para": "bndes_pj_invest",
+   "relacao": "inadimplência medida no SCR",
+   "tipo": "contabil",
+   "confianca": "media"
+  },
+  {
+   "de": "nubank",
+   "para": "cartao_pf",
+   "relacao": "60% da carteira",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "nubank",
+   "para": "pessoal_nc",
+   "relacao": "31% da carteira",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "bb",
+   "para": "rural_pf",
+   "relacao": "34% da carteira",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "caixa",
+   "para": "imob_pf",
+   "relacao": "67% da carteira",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "cartao_pf",
+   "para": "sfn",
+   "relacao": "contribuiu +0,54 p.p.",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "rural_pf",
+   "para": "sfn",
+   "relacao": "contribuiu +0,63 p.p.",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "pessoal_nc",
+   "para": "sfn",
+   "relacao": "contribuiu +0,36 p.p.",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "giro_pj",
+   "para": "sfn",
+   "relacao": "contribuiu +0,15 p.p.",
+   "tipo": "contabil",
+   "confianca": "alta"
+  },
+  {
+   "de": "selic",
+   "para": "sfn",
+   "relacao": "alta de juros acompanha alta da inadimplência",
+   "tipo": "correlacao",
+   "confianca": "media"
+  },
+  {
+   "de": "comprometimento_renda",
+   "para": "sfn",
+   "relacao": "sobe junto com a inadimplência PF",
+   "tipo": "correlacao",
+   "confianca": "media"
+  },
+  {
+   "de": "desocupacao",
+   "para": "sfn",
+   "relacao": "caiu enquanto a inadimplência subiu",
+   "tipo": "correlacao",
+   "confianca": "alta"
+  },
+  {
+   "de": "res_4966",
+   "para": "sfn",
+   "relacao": "atrasa baixas e eleva o índice desde 2025",
+   "tipo": "hipotese causal",
+   "confianca": "media"
+  },
+  {
+   "de": "garantia",
+   "para": "pessoal_nc",
+   "relacao": "3,49% com garantia x 16,14% sem",
+   "tipo": "correlacao",
+   "confianca": "alta"
+  },
+  {
+   "de": "porte",
+   "para": "sfn",
+   "relacao": "MPMe 6,11% x grandes 0,70%",
+   "tipo": "correlacao",
+   "confianca": "alta"
+  },
+  {
+   "de": "bndes_pj_invest",
+   "para": "veiculos_pj",
+   "relacao": "mesmo tipo de ativo, inadimplência 0,52% x 6,12%; seleção não controlada",
+   "tipo": "hipotese causal",
+   "confianca": "baixa"
+  }
+ ],
+ "tipos_de_relacao": [
+  "contabil",
+  "contratual",
+  "correlacao",
+  "hipotese causal",
+  "causal com evidencia"
+ ],
+ "nota": "Nenhuma aresta foi classificada como causal com evidência."
+}

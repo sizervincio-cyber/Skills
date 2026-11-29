@@ -1,0 +1,813 @@
+mes,modalidade,classe,saldo_brl_mi,inad90_pct,saldo_inad_brl_mi,juros_aa_pct
+2022-01,pf_cartao_total,consumo,391287.0,5.49,21481.7,64.54
+2022-01,pf_pessoal_nc,consumo,219734.0,5.51,12107.3,79.81
+2022-01,pf_cheque,consumo,26047.0,10.92,2844.3,125.65
+2022-01,pf_consignado,consumo (com consignação),514659.0,2.7,13895.8,23.09
+2022-01,pf_veiculos,consumo/bem durável (alienação fiduciária),242464.0,4.01,9722.8,26.87
+2022-01,imob_pf,habitação (garantia real),822505.0,1.6,13160.1,9.39
+2022-01,pj_giro,produtivo - giro (sem ativo vinculado),462595.0,2.45,11333.6,22.33
+2022-01,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),91551.0,1.01,924.7,
+2022-01,pj_duplicatas,produtivo - recebíveis,159199.0,0.24,382.1,
+2022-01,pj_conta_garantida,produtivo - rotativo,35337.0,1.24,438.2,
+2022-01,rural_pf,produtivo - rural PF,319123.0,1.09,3478.4,7.9
+2022-01,rural_pj,produtivo - rural PJ,60180.0,0.43,258.8,9.74
+2022-01,bndes_pj,produtivo - BNDES PJ (investimento),370659.0,0.92,3410.1,10.85
+2022-01,bndes_pf,produtivo - BNDES PF,57773.0,0.31,179.1,8.42
+2022-02,pf_cartao_total,consumo,393468.0,5.79,22781.8,70.05
+2022-02,pf_pessoal_nc,consumo,223617.0,5.57,12455.5,83.4
+2022-02,pf_cheque,consumo,25571.0,11.08,2833.3,132.49
+2022-02,pf_consignado,consumo (com consignação),516322.0,2.68,13837.4,22.94
+2022-02,pf_veiculos,consumo/bem durável (alienação fiduciária),244071.0,4.08,9958.1,26.46
+2022-02,imob_pf,habitação (garantia real),829827.0,1.86,15434.8,8.14
+2022-02,pj_giro,produtivo - giro (sem ativo vinculado),467094.0,2.35,10976.7,22.51
+2022-02,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),93545.0,1.0,935.5,
+2022-02,pj_duplicatas,produtivo - recebíveis,162968.0,0.26,423.7,
+2022-02,pj_conta_garantida,produtivo - rotativo,35898.0,1.18,423.6,
+2022-02,rural_pf,produtivo - rural PF,322872.0,1.06,3422.4,8.38
+2022-02,rural_pj,produtivo - rural PJ,61590.0,0.41,252.5,10.98
+2022-02,bndes_pj,produtivo - BNDES PJ (investimento),370871.0,1.04,3857.1,10.67
+2022-02,bndes_pf,produtivo - BNDES PF,57991.0,0.34,197.2,8.36
+2022-03,pf_cartao_total,consumo,410725.0,5.86,24068.5,70.59
+2022-03,pf_pessoal_nc,consumo,228771.0,6.0,13726.3,87.95
+2022-03,pf_cheque,consumo,27121.0,11.12,3015.9,127.84
+2022-03,pf_consignado,consumo (com consignação),521654.0,2.63,13719.5,23.57
+2022-03,pf_veiculos,consumo/bem durável (alienação fiduciária),244946.0,4.29,10508.2,27.15
+2022-03,imob_pf,habitação (garantia real),841773.0,1.8,15151.9,9.39
+2022-03,pj_giro,produtivo - giro (sem ativo vinculado),469501.0,2.44,11455.8,22.35
+2022-03,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),94988.0,1.11,1054.4,
+2022-03,pj_duplicatas,produtivo - recebíveis,170867.0,0.24,410.1,
+2022-03,pj_conta_garantida,produtivo - rotativo,36968.0,1.28,473.2,
+2022-03,rural_pf,produtivo - rural PF,324237.0,1.04,3372.1,8.81
+2022-03,rural_pj,produtivo - rural PJ,64029.0,0.41,262.5,11.75
+2022-03,bndes_pj,produtivo - BNDES PJ (investimento),372066.0,0.94,3497.4,11.54
+2022-03,bndes_pf,produtivo - BNDES PF,57900.0,0.32,185.3,9.71
+2022-04,pf_cartao_total,consumo,418904.0,6.33,26516.6,73.25
+2022-04,pf_pessoal_nc,consumo,231938.0,6.19,14357.0,84.19
+2022-04,pf_cheque,consumo,27574.0,11.11,3063.5,132.69
+2022-04,pf_consignado,consumo (com consignação),535399.0,2.57,13759.8,24.08
+2022-04,pf_veiculos,consumo/bem durável (alienação fiduciária),245439.0,4.51,11069.3,27.23
+2022-04,imob_pf,habitação (garantia real),845088.0,1.71,14451.0,9.41
+2022-04,pj_giro,produtivo - giro (sem ativo vinculado),475482.0,2.49,11839.5,22.28
+2022-04,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),96433.0,1.15,1109.0,
+2022-04,pj_duplicatas,produtivo - recebíveis,159591.0,0.28,446.9,
+2022-04,pj_conta_garantida,produtivo - rotativo,37894.0,1.34,507.8,
+2022-04,rural_pf,produtivo - rural PF,322634.0,1.0,3226.3,9.31
+2022-04,rural_pj,produtivo - rural PJ,63737.0,0.44,280.4,12.02
+2022-04,bndes_pj,produtivo - BNDES PJ (investimento),369372.0,0.91,3361.3,16.28
+2022-04,bndes_pf,produtivo - BNDES PF,57159.0,0.29,165.8,11.45
+2022-05,pf_cartao_total,consumo,434643.0,6.58,28599.5,73.62
+2022-05,pf_pessoal_nc,consumo,235852.0,6.61,15589.8,86.28
+2022-05,pf_cheque,consumo,28496.0,11.51,3279.9,127.85
+2022-05,pf_consignado,consumo (com consignação),543693.0,2.59,14081.6,24.13
+2022-05,pf_veiculos,consumo/bem durável (alienação fiduciária),246705.0,4.81,11866.5,27.15
+2022-05,imob_pf,habitação (garantia real),858722.0,1.63,13997.2,10.09
+2022-05,pj_giro,produtivo - giro (sem ativo vinculado),482321.0,2.6,12540.3,22.03
+2022-05,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),98290.0,1.32,1297.4,
+2022-05,pj_duplicatas,produtivo - recebíveis,160824.0,0.32,514.6,
+2022-05,pj_conta_garantida,produtivo - rotativo,38521.0,1.44,554.7,
+2022-05,rural_pf,produtivo - rural PF,324729.0,0.96,3117.4,9.37
+2022-05,rural_pj,produtivo - rural PJ,65465.0,0.43,281.5,11.13
+2022-05,bndes_pj,produtivo - BNDES PJ (investimento),373005.0,0.9,3357.0,12.45
+2022-05,bndes_pf,produtivo - BNDES PF,54552.0,0.29,158.2,11.22
+2022-06,pf_cartao_total,consumo,440123.0,6.64,29224.2,75.69
+2022-06,pf_pessoal_nc,consumo,238667.0,6.86,16372.6,87.41
+2022-06,pf_cheque,consumo,28685.0,11.56,3316.0,129.16
+2022-06,pf_consignado,consumo (com consignação),549160.0,2.48,13619.2,24.65
+2022-06,pf_veiculos,consumo/bem durável (alienação fiduciária),247837.0,4.84,11995.3,27.43
+2022-06,imob_pf,habitação (garantia real),869329.0,1.45,12605.3,10.07
+2022-06,pj_giro,produtivo - giro (sem ativo vinculado),487351.0,2.49,12135.0,23.27
+2022-06,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),100180.0,1.4,1402.5,
+2022-06,pj_duplicatas,produtivo - recebíveis,175535.0,0.33,579.3,
+2022-06,pj_conta_garantida,produtivo - rotativo,39121.0,1.56,610.3,
+2022-06,rural_pf,produtivo - rural PF,332503.0,0.89,2959.3,9.41
+2022-06,rural_pj,produtivo - rural PJ,68685.0,0.4,274.7,12.51
+2022-06,bndes_pj,produtivo - BNDES PJ (investimento),378963.0,0.9,3410.7,10.97
+2022-06,bndes_pf,produtivo - BNDES PF,53643.0,0.27,144.8,10.59
+2022-07,pf_cartao_total,consumo,447688.0,7.1,31785.8,82.01
+2022-07,pf_pessoal_nc,consumo,241111.0,7.2,17360.0,86.5
+2022-07,pf_cheque,consumo,28456.0,11.61,3303.7,127.42
+2022-07,pf_consignado,consumo (com consignação),555333.0,2.48,13772.3,24.99
+2022-07,pf_veiculos,consumo/bem durável (alienação fiduciária),248639.0,4.99,12407.1,27.64
+2022-07,imob_pf,habitação (garantia real),881188.0,1.49,13129.7,10.66
+2022-07,pj_giro,produtivo - giro (sem ativo vinculado),486452.0,2.66,12939.6,23.44
+2022-07,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),102584.0,1.45,1487.5,
+2022-07,pj_duplicatas,produtivo - recebíveis,167904.0,0.37,621.2,
+2022-07,pj_conta_garantida,produtivo - rotativo,39207.0,1.68,658.7,
+2022-07,rural_pf,produtivo - rural PF,339126.0,0.89,3018.2,9.39
+2022-07,rural_pj,produtivo - rural PJ,67611.0,0.41,277.2,11.11
+2022-07,bndes_pj,produtivo - BNDES PJ (investimento),377548.0,0.97,3662.2,17.27
+2022-07,bndes_pf,produtivo - BNDES PF,53277.0,0.31,165.2,7.92
+2022-08,pf_cartao_total,consumo,455599.0,7.33,33395.4,84.53
+2022-08,pf_pessoal_nc,consumo,243261.0,7.59,18463.5,85.3
+2022-08,pf_cheque,consumo,29678.0,12.53,3718.7,128.44
+2022-08,pf_consignado,consumo (com consignação),559811.0,2.4,13435.5,25.07
+2022-08,pf_veiculos,consumo/bem durável (alienação fiduciária),250965.0,5.14,12899.6,27.42
+2022-08,imob_pf,habitação (garantia real),889582.0,1.45,12898.9,10.47
+2022-08,pj_giro,produtivo - giro (sem ativo vinculado),489163.0,2.76,13500.9,22.37
+2022-08,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),105023.0,1.56,1638.4,
+2022-08,pj_duplicatas,produtivo - recebíveis,172518.0,0.4,690.1,
+2022-08,pj_conta_garantida,produtivo - rotativo,39491.0,1.87,738.5,
+2022-08,rural_pf,produtivo - rural PF,360059.0,0.9,3240.5,9.88
+2022-08,rural_pj,produtivo - rural PJ,65811.0,0.4,263.2,13.01
+2022-08,bndes_pj,produtivo - BNDES PJ (investimento),381977.0,0.84,3208.6,7.02
+2022-08,bndes_pf,produtivo - BNDES PF,56617.0,0.41,232.1,9.59
+2022-09,pf_cartao_total,consumo,460091.0,7.61,35012.9,85.69
+2022-09,pf_pessoal_nc,consumo,245777.0,7.75,19047.7,81.58
+2022-09,pf_cheque,consumo,29838.0,12.74,3801.4,134.3
+2022-09,pf_consignado,consumo (com consignação),565533.0,2.26,12781.0,25.36
+2022-09,pf_veiculos,consumo/bem durável (alienação fiduciária),252682.0,5.23,13215.3,27.1
+2022-09,imob_pf,habitação (garantia real),900670.0,1.39,12519.3,10.13
+2022-09,pj_giro,produtivo - giro (sem ativo vinculado),489100.0,2.88,14086.1,22.52
+2022-09,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),107697.0,1.53,1647.8,
+2022-09,pj_duplicatas,produtivo - recebíveis,189939.0,0.42,797.7,
+2022-09,pj_conta_garantida,produtivo - rotativo,39764.0,1.99,791.3,
+2022-09,rural_pf,produtivo - rural PF,374549.0,0.86,3221.1,11.07
+2022-09,rural_pj,produtivo - rural PJ,68148.0,0.39,265.8,14.31
+2022-09,bndes_pj,produtivo - BNDES PJ (investimento),383128.0,0.83,3180.0,8.02
+2022-09,bndes_pf,produtivo - BNDES PF,58734.0,0.35,205.6,10.0
+2022-10,pf_cartao_total,consumo,468459.0,7.87,36867.7,91.37
+2022-10,pf_pessoal_nc,consumo,248752.0,7.89,19626.5,83.43
+2022-10,pf_cheque,consumo,31115.0,12.53,3898.7,133.38
+2022-10,pf_consignado,consumo (com consignação),580699.0,2.22,12891.5,27.67
+2022-10,pf_veiculos,consumo/bem durável (alienação fiduciária),254314.0,5.4,13733.0,27.2
+2022-10,imob_pf,habitação (garantia real),910510.0,1.46,13293.4,9.96
+2022-10,pj_giro,produtivo - giro (sem ativo vinculado),489044.0,3.14,15356.0,22.32
+2022-10,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),109702.0,1.56,1711.4,
+2022-10,pj_duplicatas,produtivo - recebíveis,176319.0,0.58,1022.7,
+2022-10,pj_conta_garantida,produtivo - rotativo,40520.0,2.04,826.6,
+2022-10,rural_pf,produtivo - rural PF,386926.0,0.8,3095.4,11.84
+2022-10,rural_pj,produtivo - rural PJ,68763.0,0.34,233.8,13.11
+2022-10,bndes_pj,produtivo - BNDES PJ (investimento),384076.0,0.84,3226.2,8.46
+2022-10,bndes_pf,produtivo - BNDES PF,60165.0,0.32,192.5,10.52
+2022-11,pf_cartao_total,consumo,484555.0,7.84,37989.1,95.16
+2022-11,pf_pessoal_nc,consumo,250277.0,8.06,20172.3,86.35
+2022-11,pf_cheque,consumo,30764.0,12.65,3891.6,133.75
+2022-11,pf_consignado,consumo (com consignação),584214.0,2.2,12852.7,26.24
+2022-11,pf_veiculos,consumo/bem durável (alienação fiduciária),256508.0,5.55,14236.2,27.65
+2022-11,imob_pf,habitação (garantia real),921705.0,1.5,13825.6,10.25
+2022-11,pj_giro,produtivo - giro (sem ativo vinculado),486813.0,3.3,16064.8,22.83
+2022-11,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),111329.0,1.64,1825.8,
+2022-11,pj_duplicatas,produtivo - recebíveis,176499.0,0.51,900.1,
+2022-11,pj_conta_garantida,produtivo - rotativo,40515.0,2.2,891.3,
+2022-11,rural_pf,produtivo - rural PF,395980.0,0.78,3088.6,11.94
+2022-11,rural_pj,produtivo - rural PJ,68485.0,0.35,239.7,13.55
+2022-11,bndes_pj,produtivo - BNDES PJ (investimento),388660.0,0.82,3187.0,10.89
+2022-11,bndes_pf,produtivo - BNDES PF,61080.0,0.31,189.3,10.97
+2022-12,pf_cartao_total,consumo,493424.0,7.94,39177.9,90.11
+2022-12,pf_pessoal_nc,consumo,251615.0,8.14,20481.5,81.94
+2022-12,pf_cheque,consumo,28589.0,13.55,3873.8,132.12
+2022-12,pf_consignado,consumo (com consignação),587831.0,2.24,13167.4,26.51
+2022-12,pf_veiculos,consumo/bem durável (alienação fiduciária),258449.0,5.46,14111.3,28.68
+2022-12,imob_pf,habitação (garantia real),931014.0,1.42,13220.4,10.47
+2022-12,pj_giro,produtivo - giro (sem ativo vinculado),485622.0,3.39,16462.6,23.19
+2022-12,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),113739.0,1.7,1933.6,
+2022-12,pj_duplicatas,produtivo - recebíveis,210597.0,0.47,989.8,
+2022-12,pj_conta_garantida,produtivo - rotativo,40664.0,2.32,943.4,
+2022-12,rural_pf,produtivo - rural PF,407666.0,0.77,3139.0,12.13
+2022-12,rural_pj,produtivo - rural PJ,67273.0,0.25,168.2,13.24
+2022-12,bndes_pj,produtivo - BNDES PJ (investimento),394485.0,0.78,3077.0,11.29
+2022-12,bndes_pf,produtivo - BNDES PF,61987.0,0.33,204.6,11.52
+2023-01,pf_cartao_total,consumo,493432.0,8.29,40905.5,90.94
+2023-01,pf_pessoal_nc,consumo,255040.0,8.27,21091.8,84.24
+2023-01,pf_cheque,consumo,31756.0,13.4,4255.3,131.1
+2023-01,pf_consignado,consumo (com consignação),597082.0,2.29,13673.2,26.7
+2023-01,pf_veiculos,consumo/bem durável (alienação fiduciária),260332.0,5.59,14552.6,29.05
+2023-01,imob_pf,habitação (garantia real),938541.0,1.58,14828.9,10.75
+2023-01,pj_giro,produtivo - giro (sem ativo vinculado),485254.0,3.68,17857.3,24.56
+2023-01,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),114223.0,1.83,2090.3,
+2023-01,pj_duplicatas,produtivo - recebíveis,177773.0,0.6,1066.6,
+2023-01,pj_conta_garantida,produtivo - rotativo,41445.0,2.55,1056.8,
+2023-01,rural_pf,produtivo - rural PF,414407.0,0.82,3398.1,11.56
+2023-01,rural_pj,produtivo - rural PJ,66577.0,0.24,159.8,13.66
+2023-01,bndes_pj,produtivo - BNDES PJ (investimento),393057.0,0.78,3065.8,12.73
+2023-01,bndes_pf,produtivo - BNDES PF,62509.0,0.35,218.8,12.19
+2023-02,pf_cartao_total,consumo,483999.0,8.63,41769.1,97.19
+2023-02,pf_pessoal_nc,consumo,256097.0,8.15,20871.9,86.67
+2023-02,pf_cheque,consumo,33125.0,12.0,3975.0,134.66
+2023-02,pf_consignado,consumo (com consignação),602658.0,2.23,13439.3,26.67
+2023-02,pf_veiculos,consumo/bem durável (alienação fiduciária),260651.0,5.67,14778.9,28.96
+2023-02,imob_pf,habitação (garantia real),945457.0,1.71,16167.3,9.44
+2023-02,pj_giro,produtivo - giro (sem ativo vinculado),479057.0,3.89,18635.3,24.38
+2023-02,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),114579.0,1.93,2211.4,
+2023-02,pj_duplicatas,produtivo - recebíveis,164092.0,0.63,1033.8,
+2023-02,pj_conta_garantida,produtivo - rotativo,41446.0,2.38,986.4,
+2023-02,rural_pf,produtivo - rural PF,420224.0,0.83,3487.9,10.89
+2023-02,rural_pj,produtivo - rural PJ,65323.0,0.25,163.3,13.5
+2023-02,bndes_pj,produtivo - BNDES PJ (investimento),392941.0,0.76,2986.4,12.71
+2023-02,bndes_pf,produtivo - BNDES PF,63006.0,0.39,245.7,11.77
+2023-03,pf_cartao_total,consumo,496637.0,8.61,42760.4,98.46
+2023-03,pf_pessoal_nc,consumo,255144.0,8.14,20768.7,88.01
+2023-03,pf_cheque,consumo,31945.0,12.4,3961.2,130.35
+2023-03,pf_consignado,consumo (com consignação),605682.0,2.16,13082.7,26.35
+2023-03,pf_veiculos,consumo/bem durável (alienação fiduciária),262902.0,5.53,14538.5,28.58
+2023-03,imob_pf,habitação (garantia real),956837.0,1.67,15979.2,10.58
+2023-03,pj_giro,produtivo - giro (sem ativo vinculado),470349.0,4.01,18861.0,23.8
+2023-03,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),115905.0,2.0,2318.1,
+2023-03,pj_duplicatas,produtivo - recebíveis,175329.0,0.62,1087.0,
+2023-03,pj_conta_garantida,produtivo - rotativo,39733.0,2.65,1052.9,
+2023-03,rural_pf,produtivo - rural PF,427347.0,0.82,3504.2,11.34
+2023-03,rural_pj,produtivo - rural PJ,63546.0,0.26,165.2,13.36
+2023-03,bndes_pj,produtivo - BNDES PJ (investimento),390325.0,0.77,3005.5,13.32
+2023-03,bndes_pf,produtivo - BNDES PF,63316.0,0.36,227.9,11.61
+2023-04,pf_cartao_total,consumo,493607.0,8.92,44029.7,103.71
+2023-04,pf_pessoal_nc,consumo,260037.0,8.15,21193.0,92.42
+2023-04,pf_cheque,consumo,32255.0,12.63,4073.8,133.5
+2023-04,pf_consignado,consumo (com consignação),609920.0,2.19,13357.2,25.9
+2023-04,pf_veiculos,consumo/bem durável (alienação fiduciária),264487.0,5.58,14758.4,28.46
+2023-04,imob_pf,habitação (garantia real),965601.0,1.86,17960.2,10.24
+2023-04,pj_giro,produtivo - giro (sem ativo vinculado),465730.0,4.3,20026.4,23.2
+2023-04,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),116772.0,2.04,2382.1,
+2023-04,pj_duplicatas,produtivo - recebíveis,161960.0,2.09,3385.0,
+2023-04,pj_conta_garantida,produtivo - rotativo,40100.0,2.75,1102.8,
+2023-04,rural_pf,produtivo - rural PF,422607.0,0.84,3549.9,12.1
+2023-04,rural_pj,produtivo - rural PJ,63608.0,0.26,165.4,12.89
+2023-04,bndes_pj,produtivo - BNDES PJ (investimento),388869.0,0.72,2799.9,13.74
+2023-04,bndes_pf,produtivo - BNDES PF,62567.0,0.35,219.0,12.26
+2023-05,pf_cartao_total,consumo,505435.0,8.94,45185.9,101.86
+2023-05,pf_pessoal_nc,consumo,262949.0,8.11,21325.2,91.47
+2023-05,pf_cheque,consumo,33493.0,13.11,4390.9,130.75
+2023-05,pf_consignado,consumo (com consignação),613182.0,2.25,13796.6,25.81
+2023-05,pf_veiculos,consumo/bem durável (alienação fiduciária),266897.0,5.74,15319.9,28.08
+2023-05,imob_pf,habitação (garantia real),974866.0,1.89,18425.0,11.24
+2023-05,pj_giro,produtivo - giro (sem ativo vinculado),460509.0,4.77,21966.3,23.03
+2023-05,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),117156.0,2.19,2565.7,
+2023-05,pj_duplicatas,produtivo - recebíveis,154578.0,2.42,3740.8,
+2023-05,pj_conta_garantida,produtivo - rotativo,38692.0,2.75,1064.0,
+2023-05,rural_pf,produtivo - rural PF,419653.0,0.85,3567.1,12.22
+2023-05,rural_pj,produtivo - rural PJ,62377.0,0.31,193.4,12.35
+2023-05,bndes_pj,produtivo - BNDES PJ (investimento),390558.0,0.73,2851.1,12.51
+2023-05,bndes_pf,produtivo - BNDES PF,59242.0,0.33,195.5,12.32
+2023-06,pf_cartao_total,consumo,501357.0,8.73,43768.5,99.81
+2023-06,pf_pessoal_nc,consumo,258786.0,8.08,20909.9,91.25
+2023-06,pf_cheque,consumo,32742.0,12.96,4243.4,134.56
+2023-06,pf_consignado,consumo (com consignação),609563.0,2.32,14141.9,25.92
+2023-06,pf_veiculos,consumo/bem durável (alienação fiduciária),268837.0,5.59,15028.0,26.81
+2023-06,imob_pf,habitação (garantia real),983640.0,1.75,17213.7,11.06
+2023-06,pj_giro,produtivo - giro (sem ativo vinculado),457756.0,4.9,22430.0,21.97
+2023-06,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),117864.0,2.16,2545.9,
+2023-06,pj_duplicatas,produtivo - recebíveis,171339.0,2.85,4883.2,
+2023-06,pj_conta_garantida,produtivo - rotativo,38304.0,2.76,1057.2,
+2023-06,rural_pf,produtivo - rural PF,423486.0,0.82,3472.6,12.35
+2023-06,rural_pj,produtivo - rural PJ,59354.0,0.35,207.7,12.48
+2023-06,bndes_pj,produtivo - BNDES PJ (investimento),391937.0,0.73,2861.1,10.58
+2023-06,bndes_pf,produtivo - BNDES PF,58873.0,0.33,194.3,11.11
+2023-07,pf_cartao_total,consumo,508132.0,8.6,43699.4,97.72
+2023-07,pf_pessoal_nc,consumo,258014.0,7.89,20357.3,92.61
+2023-07,pf_cheque,consumo,32765.0,13.21,4328.3,132.04
+2023-07,pf_consignado,consumo (com consignação),610296.0,2.28,13914.7,25.35
+2023-07,pf_veiculos,consumo/bem durável (alienação fiduciária),270976.0,5.54,15012.1,26.06
+2023-07,imob_pf,habitação (garantia real),992762.0,1.85,18366.1,11.42
+2023-07,pj_giro,produtivo - giro (sem ativo vinculado),454703.0,5.05,22962.5,22.64
+2023-07,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),118580.0,2.19,2596.9,
+2023-07,pj_duplicatas,produtivo - recebíveis,154504.0,3.75,5793.9,
+2023-07,pj_conta_garantida,produtivo - rotativo,37664.0,2.92,1099.8,
+2023-07,rural_pf,produtivo - rural PF,426959.0,0.9,3842.6,11.38
+2023-07,rural_pj,produtivo - rural PJ,62896.0,0.39,245.3,11.66
+2023-07,bndes_pj,produtivo - BNDES PJ (investimento),392417.0,0.73,2864.6,9.23
+2023-07,bndes_pf,produtivo - BNDES PF,59693.0,0.39,232.8,10.89
+2023-08,pf_cartao_total,consumo,512544.0,8.51,43617.5,97.25
+2023-08,pf_pessoal_nc,consumo,261721.0,7.55,19759.9,92.6
+2023-08,pf_cheque,consumo,34348.0,12.29,4221.4,131.89
+2023-08,pf_consignado,consumo (com consignação),615156.0,2.26,13902.5,24.86
+2023-08,pf_veiculos,consumo/bem durável (alienação fiduciária),274930.0,5.48,15066.2,26.18
+2023-08,imob_pf,habitação (garantia real),1002140.0,1.8,18038.5,10.86
+2023-08,pj_giro,produtivo - giro (sem ativo vinculado),456022.0,5.17,23576.3,22.12
+2023-08,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),120094.0,2.16,2594.0,
+2023-08,pj_duplicatas,produtivo - recebíveis,155348.0,4.26,6617.8,
+2023-08,pj_conta_garantida,produtivo - rotativo,37363.0,3.27,1221.8,
+2023-08,rural_pf,produtivo - rural PF,447972.0,0.95,4255.7,10.73
+2023-08,rural_pj,produtivo - rural PJ,75437.0,0.32,241.4,11.38
+2023-08,bndes_pj,produtivo - BNDES PJ (investimento),395540.0,0.73,2887.4,9.77
+2023-08,bndes_pf,produtivo - BNDES PF,60996.0,0.67,408.7,9.05
+2023-09,pf_cartao_total,consumo,505204.0,8.39,42386.6,97.08
+2023-09,pf_pessoal_nc,consumo,262805.0,7.29,19158.5,91.3
+2023-09,pf_cheque,consumo,34141.0,11.93,4073.0,133.94
+2023-09,pf_consignado,consumo (com consignação),619601.0,2.3,14250.8,24.77
+2023-09,pf_veiculos,consumo/bem durável (alienação fiduciária),278054.0,5.4,15014.9,25.95
+2023-09,imob_pf,habitação (garantia real),1012868.0,1.71,17320.0,10.22
+2023-09,pj_giro,produtivo - giro (sem ativo vinculado),457104.0,5.4,24683.6,22.45
+2023-09,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),121683.0,2.09,2543.2,
+2023-09,pj_duplicatas,produtivo - recebíveis,179591.0,3.97,7129.8,
+2023-09,pj_conta_garantida,produtivo - rotativo,38097.0,3.13,1192.4,
+2023-09,rural_pf,produtivo - rural PF,458497.0,0.97,4447.4,10.73
+2023-09,rural_pj,produtivo - rural PJ,77777.0,0.3,233.3,11.29
+2023-09,bndes_pj,produtivo - BNDES PJ (investimento),398151.0,0.71,2826.9,10.34
+2023-09,bndes_pf,produtivo - BNDES PF,62228.0,0.65,404.5,9.13
+2023-10,pf_cartao_total,consumo,515275.0,8.25,42510.2,94.81
+2023-10,pf_pessoal_nc,consumo,266196.0,7.11,18926.5,89.55
+2023-10,pf_cheque,consumo,34573.0,12.8,4425.3,131.57
+2023-10,pf_consignado,consumo (com consignação),624152.0,2.36,14730.0,24.54
+2023-10,pf_veiculos,consumo/bem durável (alienação fiduciária),281688.0,5.39,15183.0,26.19
+2023-10,imob_pf,habitação (garantia real),1022315.0,1.62,16561.5,9.95
+2023-10,pj_giro,produtivo - giro (sem ativo vinculado),460002.0,5.36,24656.1,21.92
+2023-10,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),122933.0,2.06,2532.4,
+2023-10,pj_duplicatas,produtivo - recebíveis,165678.0,4.77,7902.8,
+2023-10,pj_conta_garantida,produtivo - rotativo,37058.0,3.32,1230.3,
+2023-10,rural_pf,produtivo - rural PF,465695.0,1.05,4889.8,10.7
+2023-10,rural_pj,produtivo - rural PJ,79883.0,0.42,335.5,11.83
+2023-10,bndes_pj,produtivo - BNDES PJ (investimento),401675.0,0.72,2892.1,10.28
+2023-10,bndes_pf,produtivo - BNDES PF,65530.0,0.65,425.9,9.24
+2023-11,pf_cartao_total,consumo,535705.0,7.63,40874.3,90.73
+2023-11,pf_pessoal_nc,consumo,268383.0,6.83,18330.6,93.92
+2023-11,pf_cheque,consumo,34041.0,15.6,5310.4,132.49
+2023-11,pf_consignado,consumo (com consignação),625213.0,2.39,14942.6,24.44
+2023-11,pf_veiculos,consumo/bem durável (alienação fiduciária),282913.0,5.47,15475.3,25.98
+2023-11,imob_pf,habitação (garantia real),1030974.0,1.55,15980.1,9.99
+2023-11,pj_giro,produtivo - giro (sem ativo vinculado),459280.0,5.3,24341.8,22.27
+2023-11,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),124178.0,2.09,2595.3,
+2023-11,pj_duplicatas,produtivo - recebíveis,172870.0,4.83,8349.6,
+2023-11,pj_conta_garantida,produtivo - rotativo,37901.0,3.21,1216.6,
+2023-11,rural_pf,produtivo - rural PF,471855.0,1.11,5237.6,10.46
+2023-11,rural_pj,produtivo - rural PJ,83794.0,0.43,360.3,11.82
+2023-11,bndes_pj,produtivo - BNDES PJ (investimento),400917.0,0.71,2846.5,10.13
+2023-11,bndes_pf,produtivo - BNDES PF,67368.0,0.64,431.2,9.35
+2023-12,pf_cartao_total,consumo,542522.0,7.49,40634.9,88.95
+2023-12,pf_pessoal_nc,consumo,267016.0,6.75,18023.6,94.07
+2023-12,pf_cheque,consumo,31164.0,13.63,4247.7,128.11
+2023-12,pf_consignado,consumo (com consignação),626007.0,2.36,14773.8,24.43
+2023-12,pf_veiculos,consumo/bem durável (alienação fiduciária),289405.0,5.29,15309.5,25.52
+2023-12,imob_pf,habitação (garantia real),1040749.0,1.44,14986.8,9.18
+2023-12,pj_giro,produtivo - giro (sem ativo vinculado),471154.0,5.12,24123.1,20.48
+2023-12,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),126117.0,2.1,2648.5,
+2023-12,pj_duplicatas,produtivo - recebíveis,204731.0,2.95,6039.6,
+2023-12,pj_conta_garantida,produtivo - rotativo,37206.0,3.29,1224.1,
+2023-12,rural_pf,produtivo - rural PF,480070.0,1.15,5520.8,10.31
+2023-12,rural_pj,produtivo - rural PJ,86147.0,0.42,361.8,11.59
+2023-12,bndes_pj,produtivo - BNDES PJ (investimento),403335.0,0.71,2863.7,10.28
+2023-12,bndes_pf,produtivo - BNDES PF,68907.0,0.69,475.5,9.46
+2024-01,pf_cartao_total,consumo,544558.0,7.34,39970.6,83.77
+2024-01,pf_pessoal_nc,consumo,277178.0,6.63,18376.9,90.04
+2024-01,pf_cheque,consumo,34635.0,12.88,4461.0,125.76
+2024-01,pf_consignado,consumo (com consignação),634180.0,2.35,14903.2,24.28
+2024-01,pf_veiculos,consumo/bem durável (alienação fiduciária),293747.0,5.25,15421.7,26.07
+2024-01,imob_pf,habitação (garantia real),1045758.0,1.49,15581.8,9.25
+2024-01,pj_giro,produtivo - giro (sem ativo vinculado),473609.0,5.05,23917.3,22.17
+2024-01,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),125245.0,2.25,2818.0,
+2024-01,pj_duplicatas,produtivo - recebíveis,168571.0,3.93,6624.8,
+2024-01,pj_conta_garantida,produtivo - rotativo,38121.0,3.22,1227.5,
+2024-01,rural_pf,produtivo - rural PF,487700.0,1.29,6291.3,10.21
+2024-01,rural_pj,produtivo - rural PJ,87044.0,0.48,417.8,11.68
+2024-01,bndes_pj,produtivo - BNDES PJ (investimento),404694.0,0.72,2913.8,11.92
+2024-01,bndes_pf,produtivo - BNDES PF,69992.0,0.71,496.9,9.01
+2024-02,pf_cartao_total,consumo,534342.0,7.4,39541.3,85.4
+2024-02,pf_pessoal_nc,consumo,282474.0,6.49,18332.6,91.81
+2024-02,pf_cheque,consumo,35777.0,12.13,4339.8,132.09
+2024-02,pf_consignado,consumo (com consignação),640855.0,2.32,14867.8,23.82
+2024-02,pf_veiculos,consumo/bem durável (alienação fiduciária),297222.0,5.11,15188.0,25.85
+2024-02,imob_pf,habitação (garantia real),1053419.0,1.56,16433.3,8.89
+2024-02,pj_giro,produtivo - giro (sem ativo vinculado),472962.0,5.11,24168.4,21.62
+2024-02,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),125717.0,2.29,2878.9,
+2024-02,pj_duplicatas,produtivo - recebíveis,166824.0,4.43,7390.3,
+2024-02,pj_conta_garantida,produtivo - rotativo,38475.0,2.66,1023.4,
+2024-02,rural_pf,produtivo - rural PF,494101.0,1.34,6621.0,10.33
+2024-02,rural_pj,produtivo - rural PJ,86878.0,0.51,443.1,11.69
+2024-02,bndes_pj,produtivo - BNDES PJ (investimento),403536.0,0.72,2905.5,11.55
+2024-02,bndes_pf,produtivo - BNDES PF,69979.0,0.72,503.8,8.75
+2024-03,pf_cartao_total,consumo,536243.0,7.28,39038.5,87.04
+2024-03,pf_pessoal_nc,consumo,287011.0,6.44,18483.5,96.32
+2024-03,pf_cheque,consumo,34978.0,12.04,4211.4,128.12
+2024-03,pf_consignado,consumo (com consignação),645721.0,2.3,14851.6,23.49
+2024-03,pf_veiculos,consumo/bem durável (alienação fiduciária),301801.0,4.97,14999.5,25.43
+2024-03,imob_pf,habitação (garantia real),1063198.0,1.52,16160.6,9.26
+2024-03,pj_giro,produtivo - giro (sem ativo vinculado),476607.0,4.98,23735.0,19.83
+2024-03,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),127322.0,2.31,2941.1,
+2024-03,pj_duplicatas,produtivo - recebíveis,190755.0,3.59,6848.1,
+2024-03,pj_conta_garantida,produtivo - rotativo,38526.0,2.6,1001.7,
+2024-03,rural_pf,produtivo - rural PF,500316.0,1.41,7054.5,10.86
+2024-03,rural_pj,produtivo - rural PJ,87234.0,0.53,462.3,11.36
+2024-03,bndes_pj,produtivo - BNDES PJ (investimento),402758.0,0.71,2859.6,12.66
+2024-03,bndes_pf,produtivo - BNDES PF,71745.0,0.74,530.9,8.18
+2024-04,pf_cartao_total,consumo,542935.0,7.46,40503.0,85.31
+2024-04,pf_pessoal_nc,consumo,288878.0,6.48,18719.3,95.78
+2024-04,pf_cheque,consumo,35987.0,11.51,4142.1,130.64
+2024-04,pf_consignado,consumo (com consignação),649580.0,2.26,14680.5,23.38
+2024-04,pf_veiculos,consumo/bem durável (alienação fiduciária),306769.0,4.89,15001.0,25.44
+2024-04,imob_pf,habitação (garantia real),1073207.0,1.5,16098.1,9.34
+2024-04,pj_giro,produtivo - giro (sem ativo vinculado),478403.0,5.05,24159.4,20.2
+2024-04,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),128120.0,2.37,3036.4,
+2024-04,pj_duplicatas,produtivo - recebíveis,169524.0,3.74,6340.2,
+2024-04,pj_conta_garantida,produtivo - rotativo,38291.0,2.54,972.6,
+2024-04,rural_pf,produtivo - rural PF,502753.0,1.46,7340.2,11.03
+2024-04,rural_pj,produtivo - rural PJ,88261.0,0.57,503.1,11.43
+2024-04,bndes_pj,produtivo - BNDES PJ (investimento),402595.0,0.72,2898.7,9.97
+2024-04,bndes_pf,produtivo - BNDES PF,71573.0,0.71,508.2,8.25
+2024-05,pf_cartao_total,consumo,549396.0,7.56,41534.3,84.62
+2024-05,pf_pessoal_nc,consumo,294413.0,6.53,19225.2,95.58
+2024-05,pf_cheque,consumo,35172.0,12.13,4266.4,131.88
+2024-05,pf_consignado,consumo (com consignação),653455.0,2.34,15290.8,23.17
+2024-05,pf_veiculos,consumo/bem durável (alienação fiduciária),311604.0,4.92,15330.9,25.54
+2024-05,imob_pf,habitação (garantia real),1085714.0,1.51,16394.3,9.37
+2024-05,pj_giro,produtivo - giro (sem ativo vinculado),477138.0,5.21,24858.9,20.39
+2024-05,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),129036.0,2.55,3290.4,
+2024-05,pj_duplicatas,produtivo - recebíveis,167267.0,3.11,5202.0,
+2024-05,pj_conta_garantida,produtivo - rotativo,37990.0,2.57,976.3,
+2024-05,rural_pf,produtivo - rural PF,502438.0,1.54,7737.5,10.88
+2024-05,rural_pj,produtivo - rural PJ,88323.0,0.63,556.4,11.52
+2024-05,bndes_pj,produtivo - BNDES PJ (investimento),406900.0,0.81,3295.9,10.55
+2024-05,bndes_pf,produtivo - BNDES PF,69230.0,0.72,498.5,9.48
+2024-06,pf_cartao_total,consumo,550276.0,7.47,41105.6,84.96
+2024-06,pf_pessoal_nc,consumo,296499.0,6.48,19213.1,95.32
+2024-06,pf_cheque,consumo,33872.0,12.37,4190.0,131.28
+2024-06,pf_consignado,consumo (com consignação),658555.0,2.26,14883.3,23.22
+2024-06,pf_veiculos,consumo/bem durável (alienação fiduciária),317386.0,4.63,14695.0,25.52
+2024-06,imob_pf,habitação (garantia real),1098295.0,1.38,15156.5,9.58
+2024-06,pj_giro,produtivo - giro (sem ativo vinculado),478392.0,5.11,24445.8,21.07
+2024-06,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),130434.0,2.58,3365.2,
+2024-06,pj_duplicatas,produtivo - recebíveis,195510.0,2.59,5063.7,
+2024-06,pj_conta_garantida,produtivo - rotativo,37804.0,2.48,937.5,
+2024-06,rural_pf,produtivo - rural PF,501995.0,1.56,7831.1,10.97
+2024-06,rural_pj,produtivo - rural PJ,90770.0,0.56,508.3,11.72
+2024-06,bndes_pj,produtivo - BNDES PJ (investimento),411650.0,0.81,3334.4,11.4
+2024-06,bndes_pf,produtivo - BNDES PF,70217.0,0.77,540.7,9.34
+2024-07,pf_cartao_total,consumo,562579.0,7.38,41518.3,81.75
+2024-07,pf_pessoal_nc,consumo,300613.0,6.59,19810.4,99.16
+2024-07,pf_cheque,consumo,34735.0,12.11,4206.4,131.59
+2024-07,pf_consignado,consumo (com consignação),664121.0,2.32,15407.6,23.16
+2024-07,pf_veiculos,consumo/bem durável (alienação fiduciária),321147.0,4.72,15158.1,25.45
+2024-07,imob_pf,habitação (garantia real),1110408.0,1.33,14768.4,9.46
+2024-07,pj_giro,produtivo - giro (sem ativo vinculado),479372.0,5.21,24975.3,21.47
+2024-07,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),131426.0,2.58,3390.8,
+2024-07,pj_duplicatas,produtivo - recebíveis,167755.0,0.61,1023.3,
+2024-07,pj_conta_garantida,produtivo - rotativo,37813.0,2.67,1009.6,
+2024-07,rural_pf,produtivo - rural PF,502382.0,1.9,9545.3,11.45
+2024-07,rural_pj,produtivo - rural PJ,89609.0,0.52,466.0,11.99
+2024-07,bndes_pj,produtivo - BNDES PJ (investimento),413365.0,0.73,3017.6,10.01
+2024-07,bndes_pf,produtivo - BNDES PF,70293.0,0.92,646.7,10.18
+2024-08,pf_cartao_total,consumo,562776.0,7.51,42264.5,81.95
+2024-08,pf_pessoal_nc,consumo,306733.0,6.5,19937.6,95.44
+2024-08,pf_cheque,consumo,34912.0,11.8,4119.6,132.92
+2024-08,pf_consignado,consumo (com consignação),669811.0,2.3,15405.7,23.07
+2024-08,pf_veiculos,consumo/bem durável (alienação fiduciária),327580.0,4.65,15232.5,25.72
+2024-08,imob_pf,habitação (garantia real),1123337.0,1.32,14828.0,9.48
+2024-08,pj_giro,produtivo - giro (sem ativo vinculado),481709.0,5.32,25626.9,21.59
+2024-08,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),133536.0,2.65,3538.7,
+2024-08,pj_duplicatas,produtivo - recebíveis,170176.0,0.62,1055.1,
+2024-08,pj_conta_garantida,produtivo - rotativo,38748.0,2.65,1026.8,
+2024-08,rural_pf,produtivo - rural PF,513296.0,2.18,11189.9,10.82
+2024-08,rural_pj,produtivo - rural PJ,89299.0,0.58,517.9,11.55
+2024-08,bndes_pj,produtivo - BNDES PJ (investimento),418698.0,0.72,3014.6,10.82
+2024-08,bndes_pf,produtivo - BNDES PF,72060.0,1.4,1008.8,8.28
+2024-09,pf_cartao_total,consumo,565217.0,7.51,42447.8,83.77
+2024-09,pf_pessoal_nc,consumo,313635.0,6.49,20354.9,94.23
+2024-09,pf_cheque,consumo,36670.0,13.25,4858.8,136.29
+2024-09,pf_consignado,consumo (com consignação),671802.0,2.37,15921.7,23.15
+2024-09,pf_veiculos,consumo/bem durável (alienação fiduciária),333415.0,4.61,15370.4,25.51
+2024-09,imob_pf,habitação (garantia real),1135829.0,1.27,14425.0,9.48
+2024-09,pj_giro,produtivo - giro (sem ativo vinculado),486210.0,5.23,25428.8,20.47
+2024-09,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),135808.0,2.63,3571.8,
+2024-09,pj_duplicatas,produtivo - recebíveis,194835.0,0.58,1130.0,
+2024-09,pj_conta_garantida,produtivo - rotativo,40678.0,2.78,1130.8,
+2024-09,rural_pf,produtivo - rural PF,523574.0,2.25,11780.4,10.6
+2024-09,rural_pj,produtivo - rural PJ,89498.0,0.46,411.7,11.94
+2024-09,bndes_pj,produtivo - BNDES PJ (investimento),418440.0,0.75,3138.3,8.87
+2024-09,bndes_pf,produtivo - BNDES PF,73620.0,1.27,935.0,8.82
+2024-10,pf_cartao_total,consumo,573481.0,7.3,41864.1,81.24
+2024-10,pf_pessoal_nc,consumo,321420.0,6.41,20603.0,97.15
+2024-10,pf_cheque,consumo,36838.0,11.69,4306.4,135.46
+2024-10,pf_consignado,consumo (com consignação),674372.0,2.4,16184.9,23.4
+2024-10,pf_veiculos,consumo/bem durável (alienação fiduciária),340331.0,4.53,15417.0,25.9
+2024-10,imob_pf,habitação (garantia real),1147127.0,1.25,14339.1,9.7
+2024-10,pj_giro,produtivo - giro (sem ativo vinculado),484431.0,5.24,25384.2,21.3
+2024-10,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),137329.0,2.54,3488.2,
+2024-10,pj_duplicatas,produtivo - recebíveis,185078.0,0.63,1166.0,
+2024-10,pj_conta_garantida,produtivo - rotativo,39844.0,2.88,1147.5,
+2024-10,rural_pf,produtivo - rural PF,527843.0,2.36,12457.1,10.47
+2024-10,rural_pj,produtivo - rural PJ,88383.0,0.5,441.9,12.28
+2024-10,bndes_pj,produtivo - BNDES PJ (investimento),425707.0,0.74,3150.2,11.8
+2024-10,bndes_pf,produtivo - BNDES PF,75616.0,1.35,1020.8,8.94
+2024-11,pf_cartao_total,consumo,590535.0,7.03,41514.6,81.68
+2024-11,pf_pessoal_nc,consumo,326070.0,6.37,20770.7,99.33
+2024-11,pf_cheque,consumo,36131.0,11.31,4086.4,138.16
+2024-11,pf_consignado,consumo (com consignação),677438.0,2.36,15987.5,23.46
+2024-11,pf_veiculos,consumo/bem durável (alienação fiduciária),345795.0,4.43,15318.7,26.39
+2024-11,imob_pf,habitação (garantia real),1157670.0,1.28,14818.2,9.51
+2024-11,pj_giro,produtivo - giro (sem ativo vinculado),488390.0,5.19,25347.4,21.8
+2024-11,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),138719.0,2.48,3440.2,
+2024-11,pj_duplicatas,produtivo - recebíveis,198313.0,0.59,1170.0,
+2024-11,pj_conta_garantida,produtivo - rotativo,41523.0,2.61,1083.8,
+2024-11,rural_pf,produtivo - rural PF,532532.0,2.49,13260.0,10.3
+2024-11,rural_pj,produtivo - rural PJ,88752.0,0.54,479.3,12.57
+2024-11,bndes_pj,produtivo - BNDES PJ (investimento),430108.0,0.8,3440.9,12.81
+2024-11,bndes_pf,produtivo - BNDES PF,78448.0,1.39,1090.4,9.46
+2024-12,pf_cartao_total,consumo,610310.0,6.84,41745.2,77.8
+2024-12,pf_pessoal_nc,consumo,326582.0,6.46,21097.2,103.35
+2024-12,pf_cheque,consumo,35124.0,12.65,4443.2,134.83
+2024-12,pf_consignado,consumo (com consignação),677826.0,2.3,15590.0,23.95
+2024-12,pf_veiculos,consumo/bem durável (alienação fiduciária),343320.0,4.27,14659.8,27.51
+2024-12,imob_pf,habitação (garantia real),1167195.0,1.09,12722.4,9.88
+2024-12,pj_giro,produtivo - giro (sem ativo vinculado),494431.0,4.4,21755.0,22.86
+2024-12,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),140026.0,2.54,3556.7,
+2024-12,pj_duplicatas,produtivo - recebíveis,226474.0,0.52,1177.7,
+2024-12,pj_conta_garantida,produtivo - rotativo,42225.0,2.53,1068.3,
+2024-12,rural_pf,produtivo - rural PF,537072.0,2.33,12513.8,10.46
+2024-12,rural_pj,produtivo - rural PJ,88051.0,0.37,325.8,13.7
+2024-12,bndes_pj,produtivo - BNDES PJ (investimento),434847.0,0.71,3087.4,12.11
+2024-12,bndes_pf,produtivo - BNDES PF,82302.0,1.32,1086.4,9.79
+2025-01,pf_cartao_total,consumo,612743.0,7.14,43749.9,80.02
+2025-01,pf_pessoal_nc,consumo,336108.0,7.09,23830.1,99.89
+2025-01,pf_cheque,consumo,38325.0,13.06,5005.2,135.54
+2025-01,pf_consignado,consumo (com consignação),686516.0,2.43,16682.3,25.12
+2025-01,pf_veiculos,consumo/bem durável (alienação fiduciária),350514.0,4.46,15632.9,29.52
+2025-01,imob_pf,habitação (garantia real),1176882.0,1.16,13651.8,11.05
+2025-01,pj_giro,produtivo - giro (sem ativo vinculado),489504.0,4.83,23643.0,25.86
+2025-01,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),139882.0,2.85,3986.6,
+2025-01,pj_duplicatas,produtivo - recebíveis,192218.0,0.65,1249.4,
+2025-01,pj_conta_garantida,produtivo - rotativo,43116.0,2.68,1155.5,
+2025-01,rural_pf,produtivo - rural PF,541214.0,2.73,14775.1,11.71
+2025-01,rural_pj,produtivo - rural PJ,89399.0,0.41,366.5,13.5
+2025-01,bndes_pj,produtivo - BNDES PJ (investimento),436405.0,0.71,3098.5,14.17
+2025-01,bndes_pf,produtivo - BNDES PF,85523.0,1.25,1069.0,9.31
+2025-02,pf_cartao_total,consumo,605035.0,7.43,44954.1,86.66
+2025-02,pf_pessoal_nc,consumo,342096.0,7.37,25212.5,106.35
+2025-02,pf_cheque,consumo,38691.0,13.02,5037.6,142.18
+2025-02,pf_consignado,consumo (com consignação),693783.0,2.37,16442.7,25.5
+2025-02,pf_veiculos,consumo/bem durável (alienação fiduciária),351604.0,4.54,15962.8,29.14
+2025-02,imob_pf,habitação (garantia real),1187950.0,1.18,14017.8,10.02
+2025-02,pj_giro,produtivo - giro (sem ativo vinculado),493618.0,5.06,24977.1,24.63
+2025-02,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),139528.0,3.03,4227.7,
+2025-02,pj_duplicatas,produtivo - recebíveis,193324.0,0.69,1333.9,
+2025-02,pj_conta_garantida,produtivo - rotativo,45034.0,2.82,1270.0,
+2025-02,rural_pf,produtivo - rural PF,545630.0,2.96,16150.6,11.57
+2025-02,rural_pj,produtivo - rural PJ,90173.0,0.4,360.7,15.37
+2025-02,bndes_pj,produtivo - BNDES PJ (investimento),437742.0,0.73,3195.5,11.75
+2025-02,bndes_pf,produtivo - BNDES PF,87490.0,1.24,1084.9,9.37
+2025-03,pf_cartao_total,consumo,619928.0,7.79,48292.4,88.33
+2025-03,pf_pessoal_nc,consumo,345990.0,7.32,25326.5,105.25
+2025-03,pf_cheque,consumo,40065.0,12.6,5048.2,132.21
+2025-03,pf_consignado,consumo (com consignação),699204.0,2.36,16501.2,25.94
+2025-03,pf_veiculos,consumo/bem durável (alienação fiduciária),354987.0,4.83,17145.9,28.59
+2025-03,imob_pf,habitação (garantia real),1199665.0,1.23,14755.9,10.94
+2025-03,pj_giro,produtivo - giro (sem ativo vinculado),500009.0,4.78,23900.4,23.52
+2025-03,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),139673.0,3.17,4427.6,
+2025-03,pj_duplicatas,produtivo - recebíveis,207495.0,0.63,1307.2,
+2025-03,pj_conta_garantida,produtivo - rotativo,45917.0,2.7,1239.8,
+2025-03,rural_pf,produtivo - rural PF,548309.0,2.91,15955.8,12.44
+2025-03,rural_pj,produtivo - rural PJ,89790.0,0.49,440.0,16.95
+2025-03,bndes_pj,produtivo - BNDES PJ (investimento),435460.0,0.73,3178.9,18.74
+2025-03,bndes_pf,produtivo - BNDES PF,87844.0,1.24,1089.3,9.23
+2025-04,pf_cartao_total,consumo,625223.0,8.24,51518.4,89.55
+2025-04,pf_pessoal_nc,consumo,351433.0,7.67,26954.9,105.87
+2025-04,pf_cheque,consumo,40942.0,12.94,5297.9,137.36
+2025-04,pf_consignado,consumo (com consignação),706856.0,2.4,16964.5,26.96
+2025-04,pf_veiculos,consumo/bem durável (alienação fiduciária),358987.0,4.99,17913.5,28.06
+2025-04,imob_pf,habitação (garantia real),1211400.0,1.26,15263.6,10.64
+2025-04,pj_giro,produtivo - giro (sem ativo vinculado),498896.0,5.15,25693.1,23.56
+2025-04,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),139918.0,3.4,4757.2,
+2025-04,pj_duplicatas,produtivo - recebíveis,185997.0,0.75,1395.0,
+2025-04,pj_conta_garantida,produtivo - rotativo,46499.0,2.8,1302.0,
+2025-04,rural_pf,produtivo - rural PF,545396.0,3.25,17725.4,13.22
+2025-04,rural_pj,produtivo - rural PJ,93461.0,0.53,495.3,16.63
+2025-04,bndes_pj,produtivo - BNDES PJ (investimento),439346.0,0.77,3383.0,14.93
+2025-04,bndes_pf,produtivo - BNDES PF,87777.0,1.25,1097.2,8.77
+2025-05,pf_cartao_total,consumo,635415.0,8.47,53819.7,92.73
+2025-05,pf_pessoal_nc,consumo,354813.0,7.91,28065.7,104.3
+2025-05,pf_cheque,consumo,40675.0,13.68,5564.3,134.9
+2025-05,pf_consignado,consumo (com consignação),704816.0,2.41,16986.1,26.79
+2025-05,pf_veiculos,consumo/bem durável (alienação fiduciária),363602.0,5.27,19161.8,27.61
+2025-05,imob_pf,habitação (garantia real),1223480.0,1.26,15415.8,10.76
+2025-05,pj_giro,produtivo - giro (sem ativo vinculado),504142.0,4.97,25055.9,23.5
+2025-05,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),139301.0,3.66,5098.4,
+2025-05,pj_duplicatas,produtivo - recebíveis,197499.0,0.66,1303.5,
+2025-05,pj_conta_garantida,produtivo - rotativo,46378.0,3.01,1396.0,
+2025-05,rural_pf,produtivo - rural PF,541326.0,3.39,18351.0,12.38
+2025-05,rural_pj,produtivo - rural PJ,98381.0,0.47,462.4,14.28
+2025-05,bndes_pj,produtivo - BNDES PJ (investimento),441294.0,0.78,3442.1,13.61
+2025-05,bndes_pf,produtivo - BNDES PF,84841.0,1.32,1119.9,8.69
+2025-06,pf_cartao_total,consumo,639155.0,8.51,54392.1,92.06
+2025-06,pf_pessoal_nc,consumo,359296.0,8.25,29641.9,108.39
+2025-06,pf_cheque,consumo,41226.0,13.96,5755.1,135.74
+2025-06,pf_consignado,consumo (com consignação),704932.0,2.47,17411.8,26.81
+2025-06,pf_veiculos,consumo/bem durável (alienação fiduciária),366882.0,5.27,19334.7,27.59
+2025-06,imob_pf,habitação (garantia real),1233638.0,1.13,13940.1,10.49
+2025-06,pj_giro,produtivo - giro (sem ativo vinculado),498585.0,5.05,25178.5,23.74
+2025-06,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),140630.0,3.69,5189.2,
+2025-06,pj_duplicatas,produtivo - recebíveis,193221.0,0.65,1255.9,
+2025-06,pj_conta_garantida,produtivo - rotativo,47371.0,3.16,1496.9,
+2025-06,rural_pf,produtivo - rural PF,540662.0,3.55,19193.5,12.4
+2025-06,rural_pj,produtivo - rural PJ,99423.0,0.54,536.9,13.45
+2025-06,bndes_pj,produtivo - BNDES PJ (investimento),440821.0,0.75,3306.2,13.71
+2025-06,bndes_pf,produtivo - BNDES PF,85904.0,1.42,1219.8,7.95
+2025-07,pf_cartao_total,consumo,650117.0,8.73,56755.2,90.37
+2025-07,pf_pessoal_nc,consumo,365578.0,8.66,31659.1,104.55
+2025-07,pf_cheque,consumo,40878.0,15.09,6168.5,138.19
+2025-07,pf_consignado,consumo (com consignação),709269.0,2.57,18228.2,26.49
+2025-07,pf_veiculos,consumo/bem durável (alienação fiduciária),371209.0,5.41,20082.4,27.29
+2025-07,imob_pf,habitação (garantia real),1244608.0,1.14,14188.5,10.53
+2025-07,pj_giro,produtivo - giro (sem ativo vinculado),496092.0,5.13,25449.5,24.95
+2025-07,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),140691.0,3.75,5275.9,
+2025-07,pj_duplicatas,produtivo - recebíveis,174925.0,0.81,1416.9,
+2025-07,pj_conta_garantida,produtivo - rotativo,46395.0,3.37,1563.5,
+2025-07,rural_pf,produtivo - rural PF,534838.0,4.47,23907.3,13.2
+2025-07,rural_pj,produtivo - rural PJ,99674.0,0.61,608.0,14.02
+2025-07,bndes_pj,produtivo - BNDES PJ (investimento),448795.0,0.74,3321.1,13.84
+2025-07,bndes_pf,produtivo - BNDES PF,86207.0,1.41,1215.5,8.23
+2025-08,pf_cartao_total,consumo,654266.0,8.96,58622.2,91.77
+2025-08,pf_pessoal_nc,consumo,369249.0,9.13,33712.4,103.97
+2025-08,pf_cheque,consumo,41160.0,14.97,6161.7,138.19
+2025-08,pf_consignado,consumo (com consignação),714598.0,2.61,18651.0,26.67
+2025-08,pf_veiculos,consumo/bem durável (alienação fiduciária),374642.0,5.5,20605.3,27.34
+2025-08,imob_pf,habitação (garantia real),1256772.0,1.18,14829.9,10.49
+2025-08,pj_giro,produtivo - giro (sem ativo vinculado),495007.0,5.2,25740.4,26.12
+2025-08,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),140003.0,3.87,5418.1,
+2025-08,pj_duplicatas,produtivo - recebíveis,176652.0,0.86,1519.2,
+2025-08,pj_conta_garantida,produtivo - rotativo,45562.0,3.61,1644.8,
+2025-08,rural_pf,produtivo - rural PF,542157.0,5.23,28354.8,12.47
+2025-08,rural_pj,produtivo - rural PJ,97332.0,0.68,661.9,13.47
+2025-08,bndes_pj,produtivo - BNDES PJ (investimento),450036.0,0.74,3330.3,13.89
+2025-08,bndes_pf,produtivo - BNDES PF,87585.0,2.24,1961.9,8.91
+2025-09,pf_cartao_total,consumo,660346.0,9.09,60025.5,91.71
+2025-09,pf_pessoal_nc,consumo,373360.0,8.78,32781.0,101.1
+2025-09,pf_cheque,consumo,42561.0,14.44,6145.8,140.73
+2025-09,pf_consignado,consumo (com consignação),716489.0,2.57,18413.8,26.79
+2025-09,pf_veiculos,consumo/bem durável (alienação fiduciária),379850.0,5.52,20967.7,27.3
+2025-09,imob_pf,habitação (garantia real),1269555.0,1.15,14599.9,10.37
+2025-09,pj_giro,produtivo - giro (sem ativo vinculado),490370.0,4.83,23684.9,24.85
+2025-09,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),141540.0,3.88,5491.8,
+2025-09,pj_duplicatas,produtivo - recebíveis,192460.0,0.72,1385.7,
+2025-09,pj_conta_garantida,produtivo - rotativo,45284.0,3.71,1680.0,
+2025-09,rural_pf,produtivo - rural PF,544560.0,5.44,29624.1,11.9
+2025-09,rural_pj,produtivo - rural PJ,99703.0,0.67,668.0,13.42
+2025-09,bndes_pj,produtivo - BNDES PJ (investimento),454462.0,0.75,3408.5,11.62
+2025-09,bndes_pf,produtivo - BNDES PF,88462.0,2.09,1848.9,9.1
+2025-10,pf_cartao_total,consumo,678331.0,8.66,58743.5,92.72
+2025-10,pf_pessoal_nc,consumo,382612.0,8.92,34129.0,101.12
+2025-10,pf_cheque,consumo,42949.0,15.79,6781.6,139.11
+2025-10,pf_consignado,consumo (com consignação),726471.0,2.61,18960.9,27.19
+2025-10,pf_veiculos,consumo/bem durável (alienação fiduciária),385267.0,5.52,21266.7,27.43
+2025-10,imob_pf,habitação (garantia real),1284171.0,1.18,15153.2,10.42
+2025-10,pj_giro,produtivo - giro (sem ativo vinculado),496478.0,5.05,25072.1,25.39
+2025-10,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),141528.0,4.02,5689.4,
+2025-10,pj_duplicatas,produtivo - recebíveis,180921.0,0.81,1465.5,
+2025-10,pj_conta_garantida,produtivo - rotativo,44007.0,4.08,1795.5,
+2025-10,rural_pf,produtivo - rural PF,548991.0,6.22,34147.2,11.69
+2025-10,rural_pj,produtivo - rural PJ,102122.0,0.68,694.4,13.61
+2025-10,bndes_pj,produtivo - BNDES PJ (investimento),461836.0,0.76,3510.0,14.31
+2025-10,bndes_pf,produtivo - BNDES PF,90350.0,2.32,2096.1,9.97
+2025-11,pf_cartao_total,consumo,696050.0,9.02,62783.7,93.81
+2025-11,pf_pessoal_nc,consumo,389439.0,8.91,34699.0,111.43
+2025-11,pf_cheque,consumo,42308.0,15.82,6693.1,140.58
+2025-11,pf_consignado,consumo (com consignação),730834.0,2.62,19147.9,27.04
+2025-11,pf_veiculos,consumo/bem durável (alienação fiduciária),394415.0,5.5,21692.8,27.02
+2025-11,imob_pf,habitação (garantia real),1297715.0,1.22,15832.1,10.34
+2025-11,pj_giro,produtivo - giro (sem ativo vinculado),499192.0,4.75,23711.6,24.73
+2025-11,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),142795.0,3.79,5411.9,
+2025-11,pj_duplicatas,produtivo - recebíveis,173714.0,0.8,1389.7,
+2025-11,pj_conta_garantida,produtivo - rotativo,45534.0,3.8,1730.3,
+2025-11,rural_pf,produtivo - rural PF,556061.0,6.72,37367.3,11.66
+2025-11,rural_pj,produtivo - rural PJ,104091.0,0.63,655.8,12.99
+2025-11,bndes_pj,produtivo - BNDES PJ (investimento),466976.0,0.77,3595.7,11.56
+2025-11,bndes_pf,produtivo - BNDES PF,91422.0,2.59,2367.8,10.24
+2025-12,pf_cartao_total,consumo,718479.0,8.89,63872.8,89.18
+2025-12,pf_pessoal_nc,consumo,388304.0,9.16,35568.6,116.59
+2025-12,pf_cheque,consumo,40651.0,17.33,7044.8,138.89
+2025-12,pf_consignado,consumo (com consignação),735355.0,2.81,20663.5,27.16
+2025-12,pf_veiculos,consumo/bem durável (alienação fiduciária),397953.0,5.69,22643.5,26.44
+2025-12,imob_pf,habitação (garantia real),1311347.0,1.06,13900.3,10.78
+2025-12,pj_giro,produtivo - giro (sem ativo vinculado),506107.0,4.61,23331.5,23.43
+2025-12,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),142510.0,3.99,5686.1,
+2025-12,pj_duplicatas,produtivo - recebíveis,209453.0,0.67,1403.3,
+2025-12,pj_conta_garantida,produtivo - rotativo,44721.0,4.03,1802.3,
+2025-12,rural_pf,produtivo - rural PF,558348.0,6.58,36739.3,11.63
+2025-12,rural_pj,produtivo - rural PJ,109880.0,0.6,659.3,12.52
+2025-12,bndes_pj,produtivo - BNDES PJ (investimento),482112.0,0.74,3567.6,12.06
+2025-12,bndes_pf,produtivo - BNDES PF,94405.0,2.51,2369.6,9.53
+2026-01,pf_cartao_total,consumo,712094.0,9.19,65441.4,90.37
+2026-01,pf_pessoal_nc,consumo,395122.0,9.49,37497.1,118.02
+2026-01,pf_cheque,consumo,44136.0,16.22,7158.9,137.44
+2026-01,pf_consignado,consumo (com consignação),746898.0,2.75,20539.7,27.59
+2026-01,pf_veiculos,consumo/bem durável (alienação fiduciária),403296.0,5.69,22947.5,27.72
+2026-01,imob_pf,habitação (garantia real),1321809.0,1.34,17712.2,10.97
+2026-01,pj_giro,produtivo - giro (sem ativo vinculado),501046.0,4.79,24000.1,24.56
+2026-01,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),141853.0,4.3,6099.7,
+2026-01,pj_duplicatas,produtivo - recebíveis,174438.0,0.83,1447.8,
+2026-01,pj_conta_garantida,produtivo - rotativo,46722.0,3.97,1854.9,
+2026-01,rural_pf,produtivo - rural PF,568431.0,7.42,42177.6,10.91
+2026-01,rural_pj,produtivo - rural PJ,112042.0,0.66,739.5,12.14
+2026-01,bndes_pj,produtivo - BNDES PJ (investimento),480278.0,0.76,3650.1,13.46
+2026-01,bndes_pf,produtivo - BNDES PF,95045.0,2.7,2566.2,9.13
+2026-02,pf_cartao_total,consumo,700954.0,9.37,65679.4,96.8
+2026-02,pf_pessoal_nc,consumo,399866.0,10.11,40426.5,112.15
+2026-02,pf_cheque,consumo,44555.0,16.09,7168.9,146.3
+2026-02,pf_consignado,consumo (com consignação),757554.0,2.94,22272.1,28.17
+2026-02,pf_veiculos,consumo/bem durável (alienação fiduciária),408416.0,5.99,24464.1,27.28
+2026-02,imob_pf,habitação (garantia real),1332870.0,1.37,18260.3,10.68
+2026-02,pj_giro,produtivo - giro (sem ativo vinculado),500996.0,4.88,24448.6,24.07
+2026-02,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),141141.0,4.96,7000.6,
+2026-02,pj_duplicatas,produtivo - recebíveis,170835.0,0.91,1554.6,
+2026-02,pj_conta_garantida,produtivo - rotativo,48510.0,3.86,1872.5,
+2026-02,rural_pf,produtivo - rural PF,575506.0,7.72,44429.1,10.6
+2026-02,rural_pj,produtivo - rural PJ,114863.0,0.71,815.5,13.43
+2026-02,bndes_pj,produtivo - BNDES PJ (investimento),480157.0,0.77,3697.2,13.48
+2026-02,bndes_pf,produtivo - BNDES PF,96242.0,2.78,2675.5,9.45
+2026-03,pf_cartao_total,consumo,717746.0,9.05,64956.0,93.91
+2026-03,pf_pessoal_nc,consumo,399198.0,9.73,38842.0,117.05
+2026-03,pf_cheque,consumo,45377.0,16.12,7314.8,138.9
+2026-03,pf_consignado,consumo (com consignação),770378.0,2.94,22649.1,27.97
+2026-03,pf_veiculos,consumo/bem durável (alienação fiduciária),411626.0,6.11,25150.3,26.6
+2026-03,imob_pf,habitação (garantia real),1349026.0,1.36,18346.8,11.56
+2026-03,pj_giro,produtivo - giro (sem ativo vinculado),502426.0,5.08,25523.2,24.86
+2026-03,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),139349.0,5.1,7106.8,
+2026-03,pj_duplicatas,produtivo - recebíveis,185441.0,0.8,1483.5,
+2026-03,pj_conta_garantida,produtivo - rotativo,47730.0,4.09,1952.2,
+2026-03,rural_pf,produtivo - rural PF,575781.0,7.16,41225.9,10.43
+2026-03,rural_pj,produtivo - rural PJ,120377.0,0.67,806.5,12.38
+2026-03,bndes_pj,produtivo - BNDES PJ (investimento),485435.0,0.76,3689.3,15.05
+2026-03,bndes_pf,produtivo - BNDES PF,98184.0,2.67,2621.5,9.58
+2026-04,pf_cartao_total,consumo,723271.0,9.21,66613.3,94.23
+2026-04,pf_pessoal_nc,consumo,400741.0,10.09,40434.8,125.03
+2026-04,pf_cheque,consumo,44952.0,15.55,6990.0,140.93
+2026-04,pf_consignado,consumo (com consignação),771241.0,3.02,23291.5,28.15
+2026-04,pf_veiculos,consumo/bem durável (alienação fiduciária),414881.0,6.24,25888.6,26.64
+2026-04,imob_pf,habitação (garantia real),1362188.0,1.41,19206.9,11.12
+2026-04,pj_giro,produtivo - giro (sem ativo vinculado),500430.0,5.3,26522.8,23.18
+2026-04,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),138722.0,5.12,7102.6,
+2026-04,pj_duplicatas,produtivo - recebíveis,169830.0,0.93,1579.4,
+2026-04,pj_conta_garantida,produtivo - rotativo,50132.0,4.26,2135.6,
+2026-04,rural_pf,produtivo - rural PF,574193.0,7.51,43121.9,10.32
+2026-04,rural_pj,produtivo - rural PJ,122679.0,0.8,981.4,13.21
+2026-04,bndes_pj,produtivo - BNDES PJ (investimento),486177.0,0.79,3840.8,17.52
+2026-04,bndes_pf,produtivo - BNDES PF,98505.0,2.67,2630.1,9.44
+2026-05,pf_cartao_total,consumo,730896.0,9.44,68996.6,96.75
+2026-05,pf_pessoal_nc,consumo,402004.0,10.44,41969.2,116.04
+2026-05,pf_cheque,consumo,43816.0,15.92,6975.5,137.25
+2026-05,pf_consignado,consumo (com consignação),779029.0,3.1,24149.9,27.91
+2026-05,pf_veiculos,consumo/bem durável (alienação fiduciária),412443.0,6.47,26685.1,26.31
+2026-05,imob_pf,habitação (garantia real),1378100.0,1.44,19844.6,11.23
+2026-05,pj_giro,produtivo - giro (sem ativo vinculado),501708.0,5.53,27744.5,23.1
+2026-05,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),138006.0,5.32,7341.9,
+2026-05,pj_duplicatas,produtivo - recebíveis,172159.0,0.94,1618.3,
+2026-05,pj_conta_garantida,produtivo - rotativo,48828.0,4.54,2216.8,
+2026-05,rural_pf,produtivo - rural PF,569859.0,7.62,43423.3,10.45
+2026-05,rural_pj,produtivo - rural PJ,125701.0,0.78,980.5,12.39
+2026-05,bndes_pj,produtivo - BNDES PJ (investimento),486887.0,0.81,3943.8,16.18
+2026-05,bndes_pf,produtivo - BNDES PF,94323.0,2.65,2499.6,9.87
+2026-06,pf_cartao_total,consumo,728526.0,9.11,66368.7,98.06
+2026-06,pf_pessoal_nc,consumo,395330.0,9.89,39098.1,112.17
+2026-06,pf_cheque,consumo,44842.0,16.26,7291.3,139.95
+2026-06,pf_consignado,consumo (com consignação),785535.0,3.23,25372.8,28.26
+2026-06,pf_veiculos,consumo/bem durável (alienação fiduciária),405632.0,6.57,26650.0,26.44
+2026-06,imob_pf,habitação (garantia real),1395366.0,1.25,17442.1,11.22
+2026-06,pj_giro,produtivo - giro (sem ativo vinculado),505194.0,5.39,27230.0,22.93
+2026-06,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),135957.0,5.42,7368.9,
+2026-06,pj_duplicatas,produtivo - recebíveis,192137.0,0.84,1614.0,
+2026-06,pj_conta_garantida,produtivo - rotativo,48413.0,4.65,2251.2,
+2026-06,rural_pf,produtivo - rural PF,562807.0,7.48,42098.0,10.48
+2026-06,rural_pj,produtivo - rural PJ,126946.0,0.84,1066.3,12.55
+2026-06,bndes_pj,produtivo - BNDES PJ (investimento),490995.0,0.78,3829.8,14.93
+2026-06,bndes_pf,produtivo - BNDES PF,96707.0,2.62,2533.7,10.31
+2026-07,pf_cartao_total,consumo,735351.0,9.52,70005.4,93.14
+2026-07,pf_pessoal_nc,consumo,398072.0,10.65,42394.7,110.97
+2026-07,pf_cheque,consumo,44743.0,16.31,7297.6,137.62
+2026-07,pf_consignado,consumo (com consignação),786589.0,3.59,28238.5,28.42
+2026-07,pf_veiculos,consumo/bem durável (alienação fiduciária),409577.0,6.63,27155.0,26.52
+2026-07,imob_pf,habitação (garantia real),1414668.0,1.27,17966.3,11.3
+2026-07,pj_giro,produtivo - giro (sem ativo vinculado),489636.0,5.79,28349.9,24.49
+2026-07,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),133874.0,5.63,7537.1,
+2026-07,pj_duplicatas,produtivo - recebíveis,176190.0,0.95,1673.8,
+2026-07,pj_conta_garantida,produtivo - rotativo,47070.0,4.91,2311.1,
+2026-07,rural_pf,produtivo - rural PF,558285.0,8.79,49073.3,11.09
+2026-07,rural_pj,produtivo - rural PJ,127612.0,0.91,1161.3,12.04
+2026-07,bndes_pj,produtivo - BNDES PJ (investimento),494597.0,0.73,3610.6,13.24
+2026-07,bndes_pf,produtivo - BNDES PF,95848.0,2.62,2511.2,10.43
+2026-08,pf_cartao_total,consumo,743113.0,9.93,73791.1,97.77
+2026-08,pf_pessoal_nc,consumo,400387.0,11.07,44322.8,110.37
+2026-08,pf_cheque,consumo,45336.0,15.51,7031.6,136.27
+2026-08,pf_consignado,consumo (com consignação),792464.0,3.76,29796.6,28.93
+2026-08,pf_veiculos,consumo/bem durável (alienação fiduciária),415626.0,6.57,27306.6,26.42
+2026-08,imob_pf,habitação (garantia real),1430924.0,1.24,17743.5,11.28
+2026-08,pj_giro,produtivo - giro (sem ativo vinculado),484112.0,6.01,29095.1,22.78
+2026-08,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),132692.0,5.8,7696.1,
+2026-08,pj_duplicatas,produtivo - recebíveis,171832.0,1.0,1718.3,
+2026-08,pj_conta_garantida,produtivo - rotativo,47422.0,5.04,2390.1,
+2026-08,rural_pf,produtivo - rural PF,561298.0,9.67,54277.5,10.97
+2026-08,rural_pj,produtivo - rural PJ,127422.0,0.96,1223.3,11.63
+2026-08,bndes_pj,produtivo - BNDES PJ (investimento),496554.0,0.66,3277.3,11.73
+2026-08,bndes_pf,produtivo - BNDES PF,98345.0,3.16,3107.7,8.71
+2026-09,pf_cartao_total,consumo,740190.0,10.06,74463.1,100.27
+2026-09,pf_pessoal_nc,consumo,398606.0,11.05,44046.0,110.94
+2026-09,pf_cheque,consumo,46171.0,15.96,7368.9,138.65
+2026-09,pf_consignado,consumo (com consignação),798437.0,3.84,30660.0,28.64
+2026-09,pf_veiculos,consumo/bem durável (alienação fiduciária),417536.0,6.76,28225.4,26.18
+2026-09,imob_pf,habitação (garantia real),1443022.0,1.43,20635.2,11.31
+2026-09,pj_giro,produtivo - giro (sem ativo vinculado),483810.0,6.03,29173.7,24.3
+2026-09,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),131738.0,6.04,7957.0,
+2026-09,pj_duplicatas,produtivo - recebíveis,189801.0,0.8,1518.4,
+2026-09,pj_conta_garantida,produtivo - rotativo,47249.0,5.08,2400.2,
+2026-09,rural_pf,produtivo - rural PF,550873.0,8.64,47595.4,10.78
+2026-09,rural_pj,produtivo - rural PJ,129016.0,0.96,1238.6,12.06
+2026-09,bndes_pj,produtivo - BNDES PJ (investimento),496352.0,0.6,2978.1,9.36
+2026-09,bndes_pf,produtivo - BNDES PF,98648.0,2.87,2831.2,8.36
+2026-10,pf_cartao_total,consumo,740194.0,10.08,74611.6,100.38
+2026-10,pf_pessoal_nc,consumo,399060.0,11.48,45812.1,113.76
+2026-10,pf_cheque,consumo,46469.0,16.08,7472.2,136.14
+2026-10,pf_consignado,consumo (com consignação),803989.0,3.9,31355.6,28.28
+2026-10,pf_veiculos,consumo/bem durável (alienação fiduciária),421610.0,6.63,27952.7,26.32
+2026-10,imob_pf,habitação (garantia real),1459455.0,1.35,19702.6,10.69
+2026-10,pj_giro,produtivo - giro (sem ativo vinculado),480990.0,6.09,29292.3,24.41
+2026-10,pj_veiculos,produtivo - veículos PJ livres (alienação fiduciária),130517.0,6.12,7987.6,
+2026-10,pj_duplicatas,produtivo - recebíveis,176848.0,0.89,1573.9,
+2026-10,pj_conta_garantida,produtivo - rotativo,47735.0,5.13,2448.8,
+2026-10,rural_pf,produtivo - rural PF,550452.0,9.59,52788.3,10.7
+2026-10,rural_pj,produtivo - rural PJ,130609.0,0.91,1188.5,13.01
+2026-10,bndes_pj,produtivo - BNDES PJ (investimento),500449.0,0.6,3002.7,15.31
+2026-10,bndes_pf,produtivo - BNDES PF,100120.0,3.42,3424.1,8.65

@@ -1,0 +1,436 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+  /* Layout: leitura de cima para baixo. Sistema primeiro, depois modalidades, depois bancos. */
+  .ag { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .ag-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+  .ag-lead { font-size: var(--cds-font-size-body); max-width: 70ch; margin: var(--cds-gap-sm) 0 0; line-height: 1.5; }
+  .ag-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+  .ag-sub { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); margin: 4px 0 0; max-width: 80ch; line-height: 1.45; }
+  .ag-sec { display: flex; flex-direction: column; gap: var(--cds-gap-md); }
+  .ag-head { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: flex-end; justify-content: space-between; }
+  .ag-head > div { min-width: 0; flex: 1 1 280px; }
+  .ag-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--cds-gap-md); }
+  .ag-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .ag-card-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .ag-card-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; margin-top: 4px; }
+  .ag-card-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .ag-grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--cds-gap-lg); }
+  .ag-grid2 > * { min-width: 0; }
+  .ag-panel { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+  .ag-panel-title { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0; }
+  .ag-chart { position: relative; min-height: 300px; }
+  .ag-chart.ag-tall { min-height: 380px; }
+  .ag-chart svg { display: block; width: 100%; overflow: visible; }
+  .ag-chart svg text { font-family: var(--font-anthropic-sans); font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-variant-numeric: tabular-nums; }
+  .ag-chart svg text.ag-strong { fill: var(--color-fg); }
+  .ag-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 10px; font-size: var(--cds-font-size-caption); color: var(--color-fg); z-index: 5; max-width: 240px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+  .ag-tip b { font-weight: var(--cds-font-weight-medium); }
+  .ag-tip span { color: var(--cds-text-secondary); }
+  .ag-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: var(--cds-font-size-caption); color: var(--color-fg); }
+  .ag-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; }
+  .ag-err { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); padding: 24px 0; }
+  .ag-tablewrap { overflow-x: auto; }
+  .ag-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .ag-table th, .ag-table td { padding: 6px 8px; text-align: right; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .ag-table th:first-child, .ag-table td:first-child { text-align: left; }
+  .ag-table thead th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .ag-notes summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .ag-notes ul { margin: 8px 0 0; padding-left: 18px; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.55; max-width: 90ch; }
+  .ag-ctl { display: flex; flex-direction: column; gap: 4px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+</style>
+
+<div class="ag">
+  <header id="topo">
+    <h1 class="ag-title">Radiografia da inadimplência bancária no Brasil</h1>
+    <p class="ag-lead">A inadimplência acima de 90 dias do sistema financeiro passou de <b data-draw="lead-ini" data-source="sfn_mensal" data-field="inad90_total" data-row="0">—</b> em janeiro de 2022 para <b data-draw="lead-fim" data-source="resumo" data-field="valor" data-where="k=inad_total">—</b> em <span data-draw="lead-mes">—</span>. Quase toda a alta vem de piora dentro de cada modalidade de crédito: a mudança de composição da carteira explica apenas <b data-draw="lead-comp" data-source="decomposicao" data-field="efeito_composicao_pp" data-where="celula=TOTAL">—</b> ponto percentual.</p>
+  </header>
+
+  <section class="ag-cards" id="indicadores">
+    <div class="ag-card"><div class="ag-card-label">Inadimplência +90 dias, sistema</div><div class="ag-card-num dash-skeleton" data-draw="k-total" data-source="resumo" data-field="valor" data-where="k=inad_total">—</div><div class="ag-card-foot" data-draw="k-total-d" data-source="resumo" data-field="delta12" data-where="k=inad_total">—</div></div>
+    <div class="ag-card"><div class="ag-card-label">Saldo em atraso +90 dias, sistema</div><div class="ag-card-num dash-skeleton" data-draw="k-saldo" data-source="resumo" data-field="valor" data-where="k=saldo_inad">—</div><div class="ag-card-foot" data-draw="k-saldo-d" data-source="resumo" data-field="delta12" data-where="k=saldo_inad">—</div></div>
+    <div class="ag-card"><div class="ag-card-label">Crédito rural pessoa física</div><div class="ag-card-num dash-skeleton" data-draw="k-rural" data-source="resumo" data-field="valor" data-where="k=rural_pf">—</div><div class="ag-card-foot" data-draw="k-rural-d" data-source="resumo" data-field="delta12" data-where="k=rural_pf">—</div></div>
+    <div class="ag-card"><div class="ag-card-label">Cartão de crédito pessoa física</div><div class="ag-card-num dash-skeleton" data-draw="k-cartao" data-source="resumo" data-field="valor" data-where="k=cartao">—</div><div class="ag-card-foot" data-draw="k-cartao-d" data-source="resumo" data-field="delta12" data-where="k=cartao">—</div></div>
+    <div class="ag-card"><div class="ag-card-label">Recursos do BNDES, empresas</div><div class="ag-card-num dash-skeleton" data-draw="k-bndes" data-source="resumo" data-field="valor" data-where="k=bndes_pj">—</div><div class="ag-card-foot" data-draw="k-bndes-d" data-source="resumo" data-field="delta12" data-where="k=bndes_pj">—</div></div>
+  </section>
+
+  <section class="ag-sec" id="sistema">
+    <div class="ag-head">
+      <div>
+        <h2 class="ag-h2">A alta é generalizada, mas tem focos claros</h2>
+        <p class="ag-sub">Percentual do saldo com atraso acima de 90 dias, mensal, Banco Central. A linha vertical marca janeiro de 2025, quando a Resolução CMN 4.966 mudou as regras de baixa para prejuízo: créditos vencidos ficam mais tempo no balanço, o que eleva o indicador sem piora equivalente do tomador.</p>
+      </div>
+      <label class="ag-ctl" for="ag-grupo">Recorte
+        <select class="dash-select" id="ag-grupo">
+          <option value="geral">Total, pessoas físicas e empresas</option>
+          <option value="origem">Recursos livres e direcionados</option>
+          <option value="consumo">Crédito ao consumo</option>
+          <option value="produtivo">Crédito produtivo</option>
+          <option value="porte">Empresas por porte</option>
+          <option value="atraso">Atrasos de 15 a 90 dias</option>
+        </select>
+      </label>
+    </div>
+    <div class="ag-panel">
+      <div class="ag-legend" data-draw="linhas-legenda"></div>
+      <div class="ag-chart dash-skeleton" id="chart-linhas" data-draw="linhas" data-source="sfn_mensal"></div>
+    </div>
+  </section>
+
+  <section class="ag-sec" id="modalidades">
+    <div>
+      <h2 class="ag-h2">Juros altos andam com inadimplência alta, e o crédito com recursos do BNDES fica no canto oposto</h2>
+      <p class="ag-sub">Cada bolha é uma modalidade no último mês disponível. Eixo horizontal: taxa média de juros ao ano (escala logarítmica). Eixo vertical: inadimplência acima de 90 dias. Tamanho: saldo da carteira. A relação é uma correlação entre modalidades, sem controle de garantias, prazos e perfil do tomador.</p>
+    </div>
+    <div class="ag-grid2">
+      <div class="ag-panel">
+        <h3 class="ag-panel-title">Juros e inadimplência por modalidade</h3>
+        <div class="ag-legend" data-draw="bolhas-legenda"></div>
+        <div class="ag-chart ag-tall dash-skeleton" id="chart-bolhas" data-draw="bolhas" data-source="modalidades"></div>
+      </div>
+      <div class="ag-panel">
+        <h3 class="ag-panel-title">De onde veio a alta desde janeiro de 2022, em pontos percentuais</h3>
+        <p class="ag-sub">Contribuição de cada modalidade para a variação da inadimplência do sistema (efeito de taxa mais efeito de composição, decomposição simétrica).</p>
+        <div class="ag-chart ag-tall dash-skeleton" id="chart-decomp" data-draw="decomp" data-source="decomposicao"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ag-sec" id="bancos">
+    <div class="ag-head">
+      <div>
+        <h2 class="ag-h2">O ranking muda conforme a régua</h2>
+        <p class="ag-sub">Base regulatória uniforme do Banco Central (IF.data, conglomerado prudencial): carteira inadimplida acima de 90 dias pelo saldo integral dos contratos. Difere do número que cada banco divulga em seu balanço, porque o perímetro e os critérios são os do regulador.</p>
+      </div>
+      <label class="ag-ctl" for="ag-tri">Trimestre
+        <select class="dash-select" id="ag-tri">
+          <option value="2026T2">2º tri 2026</option>
+          <option value="2026T1">1º tri 2026</option>
+          <option value="2025T4">4º tri 2025</option>
+          <option value="2025T3">3º tri 2025</option>
+          <option value="2025T2">2º tri 2025</option>
+          <option value="2025T1">1º tri 2025</option>
+        </select>
+      </label>
+    </div>
+    <div class="ag-grid2">
+      <div class="ag-panel">
+        <h3 class="ag-panel-title">Ranking A: percentual da carteira inadimplida</h3>
+        <div class="ag-chart dash-skeleton" id="chart-ranka" data-draw="ranka" data-source="bancos"></div>
+      </div>
+      <div class="ag-panel">
+        <h3 class="ag-panel-title">Ranking B: saldo inadimplido, em R$ bilhões</h3>
+        <div class="ag-chart dash-skeleton" id="chart-rankb" data-draw="rankb" data-source="bancos"></div>
+      </div>
+    </div>
+    <div class="ag-panel">
+      <h3 class="ag-panel-title">Ranking C: parcelas vencidas há mais de 15 dias, observado e padronizado pela carteira média do sistema</h3>
+      <p class="ag-sub">O valor padronizado responde: qual seria o atraso do banco se ele tivesse a mesma composição de carteira do sistema? A diferença entre as duas barras é o efeito de composição. Métrica de parcelas vencidas, menor que a inadimplência por saldo integral. O Nubank opera modalidades que somam menos da metade da carteira do sistema, então o valor padronizado dele usa a taxa do sistema nas demais.</p>
+      <div class="ag-legend" data-draw="rankc-legenda"></div>
+      <div class="ag-chart ag-tall dash-skeleton" id="chart-rankc" data-draw="rankc" data-source="padronizado"></div>
+    </div>
+  </section>
+
+  <section class="ag-sec" id="mesma-modalidade">
+    <div>
+      <h2 class="ag-h2">Na mesma modalidade, a ordem dos bancos se inverte</h2>
+      <p class="ag-sub">Parcelas vencidas há mais de 15 dias como percentual do saldo de cada modalidade, no 2º trimestre de 2026. Células vazias: o banco não opera a modalidade ou tem menos de R$ 1 bilhão nela. Quanto mais intensa a cor, maior o atraso.</p>
+    </div>
+    <div class="ag-panel">
+      <div class="ag-tablewrap dash-skeleton" id="tabela-modalidades">
+        <table class="ag-table" data-source="matriz" data-row-key="modalidade">
+          <thead><tr>
+            <th data-field="modalidade">Modalidade</th>
+            <th data-field="Nubank">Nubank</th>
+            <th data-field="Banco do Brasil">BB</th>
+            <th data-field="Bradesco">Bradesco</th>
+            <th data-field="Itaú Unibanco">Itaú</th>
+            <th data-field="Santander">Santander</th>
+            <th data-field="Caixa">Caixa</th>
+            <th data-field="Inter">Inter</th>
+            <th data-field="SFN (soma IF.data)">Sistema</th>
+          </tr></thead>
+          <tbody data-draw="matriz"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="ag-notes" id="notas">
+    <summary>Definições, limites e o que os números não dizem</summary>
+    <ul>
+      <li>Inadimplência acima de 90 dias (sistema): saldo das operações com parcela em atraso superior a 90 dias dividido pelo saldo da carteira, séries do Banco Central.</li>
+      <li>Rankings A e B: carteira ativa inadimplida arrastada do IF.data, disponível por instituição só a partir de 2025. Entre 2022 e 2024 o IF.data publica apenas níveis de risco (AA a H) em outro perímetro, por isso o painel não mistura os dois períodos.</li>
+      <li>Ranking C e a matriz por modalidade usam parcelas vencidas há mais de 15 dias, que não equivalem ao saldo integral dos contratos em atraso.</li>
+      <li>BNDES: o percentual da instituição mede o que o BNDES tem a receber, em grande parte de bancos repassadores. A inadimplência do tomador final aparece na série de crédito com recursos do BNDES, que inclui operações diretas e indiretas e não separa o FINAME.</li>
+      <li>Sicoob e Sicredi ficam fora dos rankings: o IF.data consolida apenas o banco cooperativo, sem as cooperativas singulares.</li>
+      <li>Dados de 2026 vão até junho (bancos) e outubro (sistema). O ano não está completo.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+(() => {
+  const nf = (d) => new Intl.NumberFormat('pt-BR', {minimumFractionDigits: d, maximumFractionDigits: d});
+  const f0 = nf(0), f1 = nf(1), f2 = nf(2);
+  const pct = (v, d = 2) => (d === 1 ? f1 : f2).format(v) + '%';
+  const MES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  const mesTxt = (m) => MES[+m.slice(5) - 1] + '/' + m.slice(0, 4);
+  const mesLongo = (m) => ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'][+m.slice(5) - 1] + ' de ' + m.slice(0, 4);
+  const num = (v) => (v === null || v === undefined || v === '' ? null : +v);
+  const state = {grupo: 'geral', tri: '2026T2'};
+  const BANCOS = ['Nubank', 'Banco do Brasil', 'Bradesco', 'Itaú Unibanco', 'Santander', 'Caixa', 'Inter'];
+  const SFN = 'SFN (soma IF.data)';
+  const curto = (n) => ({'Banco do Brasil': 'BB', 'Itaú Unibanco': 'Itaú', [SFN]: 'Sistema'}[n] || n);
+
+  // Indicadores do topo: último mês e variação em 12 meses, a partir das séries mensais.
+  dash.calc('resumo', {
+    inputs: ['sfn_mensal'],
+    title: 'Indicadores do último mês',
+    description: 'Último valor de cada série e variação em 12 meses, em pontos percentuais (ou em R$ bilhões para o saldo em atraso).',
+    fn: (sfn_mensal) => {
+      const rows = sfn_mensal.filter((r) => r.inad90_total !== null && r.inad90_total !== '');
+      if (!rows.length) return [];
+      const last = rows[rows.length - 1], prev = rows[rows.length - 13] || rows[0];
+      const mk = (k, col) => ({k, mes: last.mes, valor: +last[col], delta12: +(+last[col] - +prev[col]).toFixed(2)});
+      const saldo = (r) => +r.saldo_total * +r.inad90_total / 100 / 1000;
+      return [mk('inad_total', 'inad90_total'), mk('rural_pf', 'inad90_rural_pf'), mk('cartao', 'inad90_pf_cartao_total'), mk('bndes_pj', 'inad90_bndes_pj'),
+        {k: 'saldo_inad', mes: last.mes, valor: +saldo(last).toFixed(1), delta12: +(saldo(last) - saldo(prev)).toFixed(1)}];
+    },
+  });
+
+  // Matriz modalidade x banco no último trimestre (parcelas vencidas > 15 dias, % do saldo).
+  dash.calc('matriz', {
+    inputs: ['carteira'],
+    title: 'Atraso por modalidade e banco, 2º tri 2026',
+    description: 'Percentual de parcelas vencidas há mais de 15 dias em cada modalidade, para bancos com pelo menos R$ 1 bilhão na modalidade. Ordenado pelo saldo do sistema.',
+    fn: (carteira) => {
+      const rows = carteira.filter((r) => r.trimestre === '2026T2');
+      const by = new Map();
+      for (const r of rows) {
+        if (!by.has(r.modalidade)) by.set(r.modalidade, {modalidade: r.modalidade, _saldo: 0});
+        const o = by.get(r.modalidade);
+        if (r.instituicao === 'SFN (soma IF.data)') o._saldo = +r.saldo_bi;
+        if (+r.saldo_bi >= 1) o[r.instituicao] = +(+r.vencido15_pct).toFixed(1);
+      }
+      return [...by.values()].sort((a, b) => b._saldo - a._saldo).map(({_saldo, ...o}) => o);
+    },
+  });
+
+  const ok = (id) => dash.data(id).status === 'ok';
+  const settle = (el, ...ids) => {
+    const st = ids.map((id) => dash.data(id).status);
+    const box = el.closest('.dash-skeleton') || el;
+    if (!st.includes('loading')) box.classList.remove('dash-skeleton');
+    if (st.every((s) => s === 'ok')) return true;
+    if (st.includes('error')) { const p = document.createElement('div'); p.className = 'ag-err'; p.textContent = 'Não foi possível carregar estes dados.'; el.replaceChildren(p); }
+    else el.replaceChildren('—');
+    return false;
+  };
+  const resumo = (k) => (ok('resumo') ? dash.data('resumo').data : []).find((r) => r.k === k);
+  const txt = (name, fn) => dash.draw(name, (el) => { const v = fn(); el.classList.remove('dash-skeleton'); el.textContent = v === null || v === undefined ? '—' : v; });
+  const sinal = (v, d, suf) => (v > 0 ? '+' : v < 0 ? '−' : '') + (d === 1 ? f1 : f2).format(Math.abs(v)) + suf;
+
+  txt('lead-ini', () => (ok('sfn_mensal') && dash.data('sfn_mensal').data[0] ? pct(+dash.data('sfn_mensal').data[0].inad90_total) : null));
+  txt('lead-fim', () => (resumo('inad_total') ? pct(resumo('inad_total').valor) : null));
+  txt('lead-mes', () => (resumo('inad_total') ? mesLongo(resumo('inad_total').mes) : null));
+  txt('lead-comp', () => { if (!ok('decomposicao')) return null; const t = dash.data('decomposicao').data.find((r) => r.celula === 'TOTAL'); return t ? f2.format(+t.efeito_composicao_pp) : null; });
+  for (const [n, k] of [['k-total', 'inad_total'], ['k-rural', 'rural_pf'], ['k-cartao', 'cartao'], ['k-bndes', 'bndes_pj']]) {
+    txt(n, () => (resumo(k) ? pct(resumo(k).valor) : null));
+    txt(n + '-d', () => (resumo(k) ? sinal(resumo(k).delta12, 2, ' p.p. em 12 meses, ' + mesTxt(resumo(k).mes)) : null));
+  }
+  txt('k-saldo', () => (resumo('saldo_inad') ? 'R$ ' + f0.format(resumo('saldo_inad').valor) + ' bi' : null));
+  txt('k-saldo-d', () => (resumo('saldo_inad') ? sinal(resumo('saldo_inad').delta12, 1, ' bi em 12 meses, ' + mesTxt(resumo('saldo_inad').mes)) : null));
+
+  // ---------- utilitários de desenho
+  const tipFor = (el) => {
+    const t = document.createElement('div'); t.className = 'ag-tip'; t.hidden = true; el.appendChild(t);
+    return {
+      show(ev, lines) {
+        t.replaceChildren(...lines.map(([a, b], i) => { const d = document.createElement('div'); const s = document.createElement(i ? 'span' : 'b'); s.textContent = a; d.appendChild(s); if (b !== undefined) { const v = document.createElement('b'); v.textContent = ' ' + b; d.appendChild(v); } return d; }));
+        t.hidden = false;
+        const r = el.getBoundingClientRect(), w = t.offsetWidth, h = t.offsetHeight;
+        let x = ev.clientX - r.left + 12, y = ev.clientY - r.top - h - 8;
+        if (x + w > r.width) x = Math.max(0, ev.clientX - r.left - w - 12);
+        if (y < 0) y = ev.clientY - r.top + 14;
+        t.style.left = x + 'px'; t.style.top = y + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  };
+  const legend = (el, items) => el.replaceChildren(...items.map(([label, color]) => { const s = document.createElement('span'); const i = document.createElement('i'); i.style.background = color; s.append(i, label); return s; }));
+  const maxText = (svg, labels) => { const t = svg.append('text').attr('opacity', 0); let m = 0; for (const l of labels) { t.text(l); m = Math.max(m, t.node().getComputedTextLength()); } t.remove(); return m; };
+
+  // Barras horizontais genéricas. rows: [{label, value, color?, tip}]
+  const hbars = (el, rows, opt) => {
+    el.replaceChildren();
+    const W = el.clientWidth || 320, bh = opt.bh || 22, gap = 8;
+    const svg = d3.select(el).append('svg').attr('role', 'img').attr('aria-label', opt.aria);
+    const ml = Math.min(W * 0.4, maxText(svg, rows.map((r) => r.label)) + 10);
+    const mr = maxText(svg, rows.map((r) => opt.fmt(r.value))) + 10;
+    const H = rows.length * (bh + gap) + 6;
+    svg.attr('viewBox', `0 0 ${W} ${H}`).attr('height', H);
+    const lo = Math.min(0, d3.min(rows, (r) => r.value)), hi = Math.max(0, d3.max(rows, (r) => r.value));
+    const neg = lo < 0 ? maxText(svg, rows.filter((r) => r.value < 0).map((r) => opt.fmt(r.value))) + 8 : 0;
+    const x = d3.scaleLinear([lo, hi || 1], [ml + neg, W - mr]);
+    const tip = tipFor(el);
+    const g = svg.selectAll('g.r').data(rows).join('g').attr('class', 'r').attr('transform', (d, i) => `translate(0,${i * (bh + gap) + 3})`);
+    g.append('text').attr('x', ml - 8).attr('y', bh / 2).attr('dy', '0.35em').attr('text-anchor', 'end').attr('class', 'ag-strong').text((d) => d.label);
+    g.append('rect').attr('x', (d) => Math.min(x(0), x(d.value))).attr('width', (d) => Math.max(1, Math.abs(x(d.value) - x(0)))).attr('height', bh).attr('rx', 3)
+      .style('fill', (d) => d.color || dash.colors[0]);
+    g.append('text').attr('x', (d) => (d.value >= 0 ? x(d.value) + 6 : x(d.value) - 6)).attr('text-anchor', (d) => (d.value >= 0 ? 'start' : 'end')).attr('y', bh / 2).attr('dy', '0.35em').text((d) => opt.fmt(d.value));
+    g.append('rect').attr('x', 0).attr('width', W).attr('height', bh + gap).attr('y', -gap / 2).style('fill', 'transparent')
+      .on('pointermove', (ev, d) => tip.show(ev, d.tip)).on('pointerleave', () => tip.hide());
+    if (lo < 0) svg.append('line').attr('x1', x(0)).attr('x2', x(0)).attr('y1', 0).attr('y2', H).style('stroke', 'var(--cds-chart-axis)');
+  };
+
+  // ---------- linhas do sistema
+  const GRUPOS = {
+    geral: [['inad90_total', 'Total'], ['inad90_pf', 'Pessoas físicas'], ['inad90_pj', 'Empresas']],
+    origem: [['inad90_livres_pf', 'Livres, pessoas físicas'], ['inad90_livres_pj', 'Livres, empresas'], ['inad90_direcionados', 'Direcionados']],
+    consumo: [['inad90_pf_cartao_total', 'Cartão de crédito'], ['inad90_pf_pessoal_nc', 'Pessoal não consignado'], ['inad90_pf_veiculos', 'Veículos'], ['inad90_pf_consignado', 'Consignado']],
+    produtivo: [['inad90_rural_pf', 'Rural, pessoa física'], ['inad90_pj_giro', 'Capital de giro'], ['inad90_pj_veiculos', 'Veículos, empresas'], ['inad90_bndes_pj_invest', 'BNDES, investimento']],
+    porte: [['inad90_porte_mpme', 'Micro, pequenas e médias'], ['inad90_porte_grande', 'Grandes empresas']],
+    atraso: [['atraso15_90_total', 'Total'], ['atraso15_90_pf', 'Pessoas físicas'], ['atraso15_90_pj', 'Empresas']],
+  };
+  const dt = (m) => new Date(Date.UTC(+m.slice(0, 4), +m.slice(5) - 1, 1));
+  dash.draw('linhas-legenda', (el) => legend(el, GRUPOS[state.grupo].map(([, l], i) => [l, dash.colors[i]])));
+  dash.draw('linhas', (el) => {
+    if (!settle(el, 'sfn_mensal')) return;
+    const ser = GRUPOS[state.grupo];
+    const rows = dash.data('sfn_mensal').data.filter((r) => num(r[ser[0][0]]) !== null);
+    el.replaceChildren();
+    const W = el.clientWidth || 320, H = 320;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Evolução mensal da inadimplência: ' + ser.map((s) => s[1]).join(', '));
+    const last = rows[rows.length - 1];
+    const mr = maxText(svg, ser.map(([c]) => pct(+last[c]))) + 14, ml = 38, mt = 12, mb = 26;
+    const x = d3.scaleUtc([dt(rows[0].mes), dt(last.mes)], [ml, W - mr]);
+    const y = d3.scaleLinear([0, d3.max(rows, (r) => d3.max(ser, ([c]) => num(r[c]) || 0)) * 1.08], [H - mb, mt]).nice();
+    svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('x', ml - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => f0.format(d) + '%');
+    const yrs = d3.utcYear.range(dt('2022-01'), dt(last.mes));
+    svg.append('g').selectAll('text').data(yrs).join('text').attr('x', x).attr('y', H - 8).attr('text-anchor', (d, i) => (i ? 'middle' : 'start')).text(d3.utcFormat('%Y'));
+    const ref = dt('2025-01');
+    svg.append('line').attr('x1', x(ref)).attr('x2', x(ref)).attr('y1', mt).attr('y2', H - mb).style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '3 3');
+    svg.append('text').attr('x', x(ref) - 5).attr('y', mt + 8).attr('text-anchor', 'end').text('Res. 4.966');
+    const ends = [];
+    ser.forEach(([c], i) => {
+      const pts = rows.filter((r) => num(r[c]) !== null);
+      svg.append('path').attr('d', d3.line().x((r) => x(dt(r.mes))).y((r) => y(+r[c]))(pts)).style('fill', 'none').style('stroke', dash.colors[i]).style('stroke-width', 2);
+      const e = pts[pts.length - 1];
+      svg.append('circle').attr('cx', x(dt(e.mes))).attr('cy', y(+e[c])).attr('r', 3.5).style('fill', dash.colors[i]).style('stroke', 'var(--color-panel)').style('stroke-width', 2);
+      ends.push({y: y(+e[c]), t: pct(+e[c])});
+    });
+    ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 13) ends[i].y = ends[i - 1].y + 13;
+    svg.append('g').selectAll('text').data(ends).join('text').attr('class', 'ag-strong').attr('x', W - mr + 8).attr('y', (d) => d.y).attr('dy', '0.32em').text((d) => d.t);
+    const cross = svg.append('line').attr('y1', mt).attr('y2', H - mb).style('stroke', 'var(--cds-chart-axis)').attr('opacity', 0);
+    const tip = tipFor(el);
+    svg.append('rect').attr('x', ml).attr('y', mt).attr('width', Math.max(0, W - mr - ml)).attr('height', H - mb - mt).style('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px] = d3.pointer(ev); const t = x.invert(px);
+        const r = rows[d3.leastIndex(rows, (a, b) => Math.abs(dt(a.mes) - t) - Math.abs(dt(b.mes) - t))];
+        cross.attr('x1', x(dt(r.mes))).attr('x2', x(dt(r.mes))).attr('opacity', 1);
+        tip.show(ev, [[mesTxt(r.mes)], ...ser.map(([c, l]) => [l, num(r[c]) === null ? 'sem dado' : pct(+r[c])])]);
+      }).on('pointerleave', () => { cross.attr('opacity', 0); tip.hide(); });
+  });
+
+  // ---------- bolhas: juros x inadimplência
+  const GC = {Consumo: 0, Produtivo: 1, 'Habitação': 2};
+  dash.draw('bolhas-legenda', (el) => legend(el, Object.keys(GC).map((g) => [g, dash.colors[GC[g]]])));
+  dash.draw('bolhas', (el) => {
+    if (!settle(el, 'modalidades')) return;
+    const all = dash.data('modalidades').data, mes = d3.max(all, (r) => r.mes);
+    const rows = all.filter((r) => r.mes === mes && num(r.juros_aa_pct) !== null).map((r) => ({...r, j: +r.juros_aa_pct, i: +r.inad90_pct, s: +r.saldo_bi}));
+    el.replaceChildren();
+    const W = el.clientWidth || 320, H = 380, ml = 38, mr = 16, mt = 12, mb = 40;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Dispersão de juros e inadimplência por modalidade em ' + mesTxt(mes));
+    const x = d3.scaleLog([6, 160], [ml, W - mr]), y = d3.scaleLinear([0, d3.max(rows, (r) => r.i) * 1.12], [H - mb, mt]).nice();
+    const rr = d3.scaleSqrt([0, d3.max(rows, (r) => r.s)], [3, Math.min(30, W / 16)]);
+    svg.append('g').selectAll('line').data(y.ticks(5)).join('line').attr('x1', ml).attr('x2', W - mr).attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
+    svg.append('g').selectAll('text').data(y.ticks(5)).join('text').attr('x', ml - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => f0.format(d) + '%');
+    svg.append('g').selectAll('text').data([10, 25, 50, 100]).join('text').attr('x', x).attr('y', H - mb + 16).attr('text-anchor', 'middle').text((d) => d + '%');
+    svg.append('text').attr('x', W - mr).attr('y', H - 6).attr('text-anchor', 'end').text('Juros ao ano, ' + mesTxt(mes));
+    const tip = tipFor(el);
+    const srt = rows.slice().sort((a, b) => b.s - a.s);
+    svg.append('g').selectAll('circle').data(srt).join('circle').attr('cx', (r) => x(r.j)).attr('cy', (r) => y(r.i)).attr('r', (r) => rr(r.s))
+      .style('fill', (r) => dash.colors[GC[r.grupo]]).style('fill-opacity', 0.75).style('stroke', 'var(--color-panel)').style('stroke-width', 2)
+      .on('pointermove', (ev, r) => tip.show(ev, [[r.modalidade], ['Inadimplência', pct(r.i)], ['Juros ao ano', pct(r.j, 1)], ['Saldo', 'R$ ' + f0.format(r.s) + ' bi'], ['Em atraso', 'R$ ' + f1.format(+r.saldo_inad_bi) + ' bi']]))
+      .on('pointerleave', () => tip.hide());
+    const placed = [];
+    for (const r of srt) {
+      const t = svg.append('text').attr('class', 'ag-strong').text(r.modalidade), w = t.node().getComputedTextLength();
+      let tx = x(r.j) + rr(r.s) + 4, anchor = 'start';
+      if (tx + w > W - mr) { tx = x(r.j) - rr(r.s) - 4; anchor = 'end'; }
+      const x0 = anchor === 'start' ? tx : tx - w, ty = y(r.i), box = [x0, ty - 7, x0 + w, ty + 7];
+      if (x0 < ml || placed.some((b) => !(box[2] < b[0] || box[0] > b[2] || box[3] < b[1] || box[1] > b[3]))) { t.remove(); continue; }
+      placed.push(box); t.attr('x', tx).attr('y', ty).attr('dy', '0.32em').attr('text-anchor', anchor).style('pointer-events', 'none');
+    }
+  });
+
+  // ---------- decomposição
+  dash.draw('decomp', (el) => {
+    if (!settle(el, 'decomposicao')) return;
+    const rows = dash.data('decomposicao').data.filter((r) => r.celula !== 'TOTAL').map((r) => ({...r, v: +r.total_pp})).sort((a, b) => b.v - a.v);
+    hbars(el, rows.map((r) => ({label: r.celula, value: r.v, color: r.v < 0 ? 'var(--cds-chart-muted)' : dash.colors[0],
+      tip: [[r.celula], ['Contribuição', sinal(r.v, 2, ' p.p.')], ['Efeito de taxa', sinal(+r.efeito_taxa_pp, 2, ' p.p.')], ['Efeito de composição', sinal(+r.efeito_composicao_pp, 2, ' p.p.')], ['Inadimplência', pct(+r.inad_ini_pct) + ' → ' + pct(+r.inad_fim_pct)]]})),
+      {fmt: (v) => sinal(v, 2, ''), bh: 14, aria: 'Contribuição de cada modalidade para a alta da inadimplência do sistema desde janeiro de 2022'});
+  });
+
+  // ---------- rankings por banco
+  const rank = (name, col, fmt, aria, tipLabel) => dash.draw(name, (el) => {
+    if (!settle(el, 'bancos')) return;
+    const keep = col === 'inad90_bi' ? [...BANCOS, 'BNDES'] : [...BANCOS, 'BNDES', SFN];
+    const rows = dash.data('bancos').data.filter((r) => r.trimestre === state.tri && keep.includes(r.instituicao)).sort((a, b) => +b[col] - +a[col]);
+    hbars(el, rows.map((r) => ({label: curto(r.instituicao), value: +r[col], color: r.instituicao === SFN ? 'var(--cds-chart-muted)' : dash.colors[0],
+      tip: [[r.instituicao + ', ' + r.trimestre], [tipLabel, fmt(+r[col])], ['Carteira', 'R$ ' + f0.format(+r.carteira_bi) + ' bi'], ['Inadimplida +90 dias', 'R$ ' + f1.format(+r.inad90_bi) + ' bi (' + pct(+r.inad90_pct) + ')'], ['Ativos problemáticos', pct(+r.ativos_problematicos_pct)]]})), {fmt, aria});
+  });
+  rank('ranka', 'inad90_pct', (v) => pct(v), 'Ranking percentual da carteira inadimplida por instituição', 'Inadimplência');
+  rank('rankb', 'inad90_bi', (v) => f1.format(v), 'Ranking do saldo inadimplido em bilhões de reais por instituição', 'Saldo inadimplido, R$ bi');
+
+  dash.draw('rankc-legenda', (el) => legend(el, [['Observado', dash.colors[0]], ['Padronizado pela carteira do sistema', dash.colors[1]]]));
+  dash.draw('rankc', (el) => {
+    if (!settle(el, 'padronizado')) return;
+    const rows = dash.data('padronizado').data.filter((r) => r.trimestre === state.tri && [...BANCOS, SFN].includes(r.instituicao)).sort((a, b) => +b.pct_vencido_15d_padronizado - +a.pct_vencido_15d_padronizado);
+    el.replaceChildren();
+    const W = el.clientWidth || 320, bh = 12, grp = 2 * bh + 2 + 12, H = rows.length * grp + 4;
+    const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Parcelas vencidas há mais de 15 dias, observado e padronizado, por banco');
+    const ml = maxText(svg, rows.map((r) => curto(r.instituicao))) + 10, mr = maxText(svg, ['00,00%']) + 10;
+    const x = d3.scaleLinear([0, d3.max(rows, (r) => Math.max(+r.pct_vencido_15d_bruto, +r.pct_vencido_15d_padronizado))], [ml, W - mr]);
+    const tip = tipFor(el);
+    const g = svg.selectAll('g.r').data(rows).join('g').attr('class', 'r').attr('transform', (d, i) => `translate(0,${i * grp + 4})`);
+    g.append('text').attr('class', 'ag-strong').attr('x', ml - 8).attr('y', bh + 1).attr('dy', '0.35em').attr('text-anchor', 'end').text((d) => curto(d.instituicao));
+    [['pct_vencido_15d_bruto', 0], ['pct_vencido_15d_padronizado', 1]].forEach(([c, i]) => {
+      g.append('rect').attr('x', ml).attr('y', i * (bh + 2)).attr('height', bh).attr('rx', 3).attr('width', (d) => Math.max(1, x(+d[c]) - ml)).style('fill', dash.colors[i]);
+      g.append('text').attr('x', (d) => x(+d[c]) + 6).attr('y', i * (bh + 2) + bh / 2).attr('dy', '0.35em').text((d) => pct(+d[c]));
+    });
+    g.append('rect').attr('x', 0).attr('width', W).attr('height', grp).attr('y', -6).style('fill', 'transparent')
+      .on('pointermove', (ev, d) => tip.show(ev, [[d.instituicao + ', ' + d.trimestre], ['Observado', pct(+d.pct_vencido_15d_bruto)], ['Padronizado', pct(+d.pct_vencido_15d_padronizado)], ['Diferença para o sistema', sinal(+d.diferenca_vs_sfn_pp, 2, ' p.p.')], ['Efeito de composição', sinal(+d.efeito_composicao_pp, 2, ' p.p.')], ['Efeito de taxa interna', sinal(+d.efeito_taxa_interna_pp, 2, ' p.p.')], ['Cobertura das modalidades', f0.format(+d.cobertura_pesos_sfn_pct) + '% da carteira do sistema']]))
+      .on('pointerleave', () => tip.hide());
+  });
+
+  // ---------- matriz por modalidade
+  const COLS = [...BANCOS, SFN];
+  dash.draw('matriz', (tb) => {
+    const box = tb.closest('.dash-skeleton'); const st = dash.data('matriz').status;
+    if (box && st !== 'loading') box.classList.remove('dash-skeleton');
+    if (st !== 'ok') { tb.replaceChildren(); return; }
+    const rows = dash.data('matriz').data.filter((r) => !/Outros|Exterior/.test(r.modalidade)).slice(0, 12);
+    const mx = d3.max(rows, (r) => d3.max(COLS, (c) => r[c] || 0));
+    tb.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr'); tr.dataset.key = encodeURIComponent(r.modalidade);
+      const th = document.createElement('td'); th.textContent = r.modalidade; tr.appendChild(th);
+      for (const c of COLS) {
+        const td = document.createElement('td'); const v = r[c];
+        if (v === undefined || v === null) td.textContent = '';
+        else { td.textContent = f1.format(v); td.style.background = `color-mix(in srgb, ${dash.colors[0]} ${Math.round(Math.sqrt(v / mx) * 55)}%, transparent)`; }
+        tr.appendChild(td);
+      }
+      return tr;
+    }));
+  });
+
+  // ---------- controles
+  document.querySelectorAll('#ag-grupo').forEach((s) => { s.value = state.grupo; s.addEventListener('change', () => { state.grupo = s.value; dash.draw('linhas-legenda'); dash.draw('linhas'); }); });
+  document.querySelectorAll('#ag-tri').forEach((s) => { s.value = state.tri; s.addEventListener('change', () => { state.tri = s.value; dash.draw('ranka'); dash.draw('rankb'); dash.draw('rankc'); }); });
+})();
+</script>

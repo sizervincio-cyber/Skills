@@ -1,0 +1,1783 @@
+instituicao,trimestre,setor_cnae,saldo_brl,vencido_15d_brl,pct_vencido_15d
+SFN (soma IF.data),2022T1,"Administração Pública, Defesa e Seguridade Social",160105851185.03,1849058.67,0.001
+SFN (soma IF.data),2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",34003385730.99,227729791.98,0.67
+SFN (soma IF.data),2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",476854267100.39,5554821023.7,1.165
+SFN (soma IF.data),2022T1,Construção,78340142382.09,1440057735.01,1.838
+SFN (soma IF.data),2022T1,Indústrias de Transformação,427303276499.81,2122678888.86,0.497
+SFN (soma IF.data),2022T1,Industrias Extrativas,12739320505.49,1202795035.56,9.442
+SFN (soma IF.data),2022T1,Outros,347892358989.83,3970958361.52,1.141
+SFN (soma IF.data),2022T1,Serviços Industriais de Utilidade Pública,198781147139.56,68379444.58,0.034
+SFN (soma IF.data),2022T1,"Transporte, Armazenagem e Correio",190795920980.21,2129995921.91,1.116
+Banco Sicredi,2022T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Banco Sicredi,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",173250059.13,2119.28,0.001
+Banco Sicredi,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",868722617.2,112944.84,0.013
+Banco Sicredi,2022T1,Construção,91864849.03,16041.51,0.017
+Banco Sicredi,2022T1,Indústrias de Transformação,541996011.48,20703.49,0.004
+Banco Sicredi,2022T1,Industrias Extrativas,14889153.92,0.0,0.0
+Banco Sicredi,2022T1,Outros,781684557.63,65536.79,0.008
+Banco Sicredi,2022T1,Serviços Industriais de Utilidade Pública,7602924.21,0.0,0.0
+Banco Sicredi,2022T1,"Transporte, Armazenagem e Correio",238908607.06,9155.59,0.004
+Nubank,2022T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",84665.41,0.0,0.0
+Nubank,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",17235769.23,0.0,0.0
+Nubank,2022T1,Construção,3346617.99,0.0,0.0
+Nubank,2022T1,Indústrias de Transformação,5358823.44,0.0,0.0
+Nubank,2022T1,Industrias Extrativas,10338.16,0.0,0.0
+Nubank,2022T1,Outros,28724674.37,0.0,0.0
+Nubank,2022T1,Serviços Industriais de Utilidade Pública,100781.12,0.0,0.0
+Nubank,2022T1,"Transporte, Armazenagem e Correio",1988836.75,0.0,0.0
+BNDES,2022T1,"Administração Pública, Defesa e Seguridade Social",43350707213.39,0.0,0.0
+BNDES,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",573501899.41,0.0,0.0
+BNDES,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",2433432421.52,377835.58,0.016
+BNDES,2022T1,Construção,485735080.72,0.0,0.0
+BNDES,2022T1,Indústrias de Transformação,23447607947.72,4184927.86,0.018
+BNDES,2022T1,Industrias Extrativas,2702572054.12,12143129.68,0.449
+BNDES,2022T1,Outros,18433159703.06,59112358.07,0.321
+BNDES,2022T1,Serviços Industriais de Utilidade Pública,124396019924.67,0.0,0.0
+BNDES,2022T1,"Transporte, Armazenagem e Correio",45877162612.71,828504876.78,1.806
+Bradesco,2022T1,"Administração Pública, Defesa e Seguridade Social",23703215.37,295747.43,1.248
+Bradesco,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2719956168.72,22345743.96,0.822
+Bradesco,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",83938280135.54,1112144085.2,1.325
+Bradesco,2022T1,Construção,12359777313.0,265734145.05,2.15
+Bradesco,2022T1,Indústrias de Transformação,64849147812.34,398286773.14,0.614
+Bradesco,2022T1,Industrias Extrativas,1716455853.57,216421648.39,12.609
+Bradesco,2022T1,Outros,54443010325.31,797052165.18,1.464
+Bradesco,2022T1,Serviços Industriais de Utilidade Pública,6304231650.05,7881780.23,0.125
+Bradesco,2022T1,"Transporte, Armazenagem e Correio",26605157918.75,212934445.36,0.8
+Itaú Unibanco,2022T1,"Administração Pública, Defesa e Seguridade Social",1607090372.01,12707.35,0.001
+Itaú Unibanco,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5383857408.05,17052671.03,0.317
+Itaú Unibanco,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",65846230699.49,987392870.16,1.5
+Itaú Unibanco,2022T1,Construção,9410004156.95,172806811.72,1.836
+Itaú Unibanco,2022T1,Indústrias de Transformação,58666963668.87,299143770.07,0.51
+Itaú Unibanco,2022T1,Industrias Extrativas,1628550332.53,487278806.1,29.921
+Itaú Unibanco,2022T1,Outros,50101112567.29,678115792.72,1.353
+Itaú Unibanco,2022T1,Serviços Industriais de Utilidade Pública,4723953578.47,5382002.86,0.114
+Itaú Unibanco,2022T1,"Transporte, Armazenagem e Correio",25215962855.92,98684606.5,0.391
+Santander,2022T1,"Administração Pública, Defesa e Seguridade Social",715669801.61,5693.93,0.001
+Santander,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1757922709.82,17983215.67,1.023
+Santander,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",39097127500.56,1028536414.5,2.631
+Santander,2022T1,Construção,4864760183.06,154387271.3,3.174
+Santander,2022T1,Indústrias de Transformação,34581413170.65,268307285.23,0.776
+Santander,2022T1,Industrias Extrativas,1757266710.13,362241048.35,20.614
+Santander,2022T1,Outros,34519757580.86,676723489.87,1.96
+Santander,2022T1,Serviços Industriais de Utilidade Pública,3151408745.43,6047117.53,0.192
+Santander,2022T1,"Transporte, Armazenagem e Correio",9323906603.87,119479852.87,1.281
+Banco do Brasil,2022T1,"Administração Pública, Defesa e Seguridade Social",52785129928.46,102943.05,0.0
+Banco do Brasil,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4801112403.49,16452783.59,0.343
+Banco do Brasil,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",69552108915.39,780492057.86,1.122
+Banco do Brasil,2022T1,Construção,6623610387.3,181498788.82,2.74
+Banco do Brasil,2022T1,Indústrias de Transformação,64194651252.01,352181739.23,0.549
+Banco do Brasil,2022T1,Industrias Extrativas,1550313989.34,2000247.89,0.129
+Banco do Brasil,2022T1,Outros,33861258126.1,441302570.56,1.303
+Banco do Brasil,2022T1,Serviços Industriais de Utilidade Pública,10535136767.95,18474190.56,0.175
+Banco do Brasil,2022T1,"Transporte, Armazenagem e Correio",13620237551.28,129045007.32,0.947
+Caixa,2022T1,"Administração Pública, Defesa e Seguridade Social",53494635244.35,1017499.57,0.002
+Caixa,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1542213073.05,7265727.09,0.471
+Caixa,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",33207990824.31,367839613.57,1.108
+Caixa,2022T1,Construção,16326671792.47,255324965.08,1.564
+Caixa,2022T1,Indústrias de Transformação,19926250558.16,163122194.62,0.819
+Caixa,2022T1,Industrias Extrativas,158635627.16,2555706.27,1.611
+Caixa,2022T1,Outros,27984882688.17,389643540.68,1.392
+Caixa,2022T1,Serviços Industriais de Utilidade Pública,31245664713.01,2725066.85,0.009
+Caixa,2022T1,"Transporte, Armazenagem e Correio",9914026133.28,85682174.16,0.864
+Banco Sicoob,2022T1,"Administração Pública, Defesa e Seguridade Social",14194.05,0.0,0.0
+Banco Sicoob,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",90628090.49,317199.7,0.35
+Banco Sicoob,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1566244189.31,16344250.76,1.044
+Banco Sicoob,2022T1,Construção,224234800.26,3114645.92,1.389
+Banco Sicoob,2022T1,Indústrias de Transformação,510787133.81,3988935.56,0.781
+Banco Sicoob,2022T1,Industrias Extrativas,10746890.74,49564.71,0.461
+Banco Sicoob,2022T1,Outros,2500304877.34,11607627.94,0.464
+Banco Sicoob,2022T1,Serviços Industriais de Utilidade Pública,13285347.4,132809.08,1.0
+Banco Sicoob,2022T1,"Transporte, Armazenagem e Correio",259529776.25,3073670.44,1.184
+Inter,2022T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2022T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",75142873.15,63178.21,0.084
+Inter,2022T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",646268261.34,14772298.88,2.286
+Inter,2022T1,Construção,804605234.38,3636938.79,0.452
+Inter,2022T1,Indústrias de Transformação,1037456202.14,2128589.27,0.205
+Inter,2022T1,Industrias Extrativas,243653760.06,33702.37,0.014
+Inter,2022T1,Outros,1413266936.83,19754012.04,1.398
+Inter,2022T1,Serviços Industriais de Utilidade Pública,13040270.24,8409.75,0.064
+Inter,2022T1,"Transporte, Armazenagem e Correio",76654457.89,2046613.7,2.67
+SFN (soma IF.data),2022T2,"Administração Pública, Defesa e Seguridade Social",165752502612.77,1669936.07,0.001
+SFN (soma IF.data),2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",36649097656.69,197903624.19,0.54
+SFN (soma IF.data),2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",490945113546.81,6242076160.14,1.271
+SFN (soma IF.data),2022T2,Construção,82922402900.88,1441166683.12,1.738
+SFN (soma IF.data),2022T2,Indústrias de Transformação,435838524064.58,2256216259.61,0.518
+SFN (soma IF.data),2022T2,Industrias Extrativas,12088735853.94,71947791.44,0.595
+SFN (soma IF.data),2022T2,Outros,356149801247.51,4191596715.2,1.177
+SFN (soma IF.data),2022T2,Serviços Industriais de Utilidade Pública,207391404575.89,79359615.44,0.038
+SFN (soma IF.data),2022T2,"Transporte, Armazenagem e Correio",197448571050.53,1446030277.28,0.732
+Banco Sicredi,2022T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Banco Sicredi,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",189597038.47,16389.09,0.009
+Banco Sicredi,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",971797061.18,143376.7,0.015
+Banco Sicredi,2022T2,Construção,112368243.08,13863.08,0.012
+Banco Sicredi,2022T2,Indústrias de Transformação,626086973.67,22038.42,0.004
+Banco Sicredi,2022T2,Industrias Extrativas,18267315.2,0.0,0.0
+Banco Sicredi,2022T2,Outros,746566718.61,77287.1,0.01
+Banco Sicredi,2022T2,Serviços Industriais de Utilidade Pública,8141430.45,0.0,0.0
+Banco Sicredi,2022T2,"Transporte, Armazenagem e Correio",259499653.22,22366.37,0.009
+Nubank,2022T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",124182.38,0.0,0.0
+Nubank,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",18555277.39,0.0,0.0
+Nubank,2022T2,Construção,3320186.12,0.0,0.0
+Nubank,2022T2,Indústrias de Transformação,5734628.36,0.0,0.0
+Nubank,2022T2,Industrias Extrativas,14193.94,0.0,0.0
+Nubank,2022T2,Outros,30480625.19,0.0,0.0
+Nubank,2022T2,Serviços Industriais de Utilidade Pública,92312.13,0.0,0.0
+Nubank,2022T2,"Transporte, Armazenagem e Correio",2093389.07,0.0,0.0
+BNDES,2022T2,"Administração Pública, Defesa e Seguridade Social",42680803382.13,0.0,0.0
+BNDES,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",577552321.98,0.0,0.0
+BNDES,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2549735167.39,35434.79,0.001
+BNDES,2022T2,Construção,455652458.11,0.0,0.0
+BNDES,2022T2,Indústrias de Transformação,26124849184.23,47987018.07,0.184
+BNDES,2022T2,Industrias Extrativas,2517280638.71,16063446.01,0.638
+BNDES,2022T2,Outros,16224386434.77,56296200.2,0.347
+BNDES,2022T2,Serviços Industriais de Utilidade Pública,130517544303.36,0.0,0.0
+BNDES,2022T2,"Transporte, Armazenagem e Correio",46211071797.86,32751398.31,0.071
+Bradesco,2022T2,"Administração Pública, Defesa e Seguridade Social",16283536.49,341748.15,2.099
+Bradesco,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2680640288.4,28668292.95,1.069
+Bradesco,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",82999246547.34,1381570363.84,1.665
+Bradesco,2022T2,Construção,12966972452.22,266830137.64,2.058
+Bradesco,2022T2,Indústrias de Transformação,66690763260.72,442213086.01,0.663
+Bradesco,2022T2,Industrias Extrativas,1479870302.25,5899385.63,0.399
+Bradesco,2022T2,Outros,56040036155.28,828834047.33,1.479
+Bradesco,2022T2,Serviços Industriais de Utilidade Pública,5297245540.66,12878444.47,0.243
+Bradesco,2022T2,"Transporte, Armazenagem e Correio",26959370265.02,270251620.84,1.002
+Itaú Unibanco,2022T2,"Administração Pública, Defesa e Seguridade Social",1607153871.23,9305.4,0.001
+Itaú Unibanco,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5955697939.72,10148655.17,0.17
+Itaú Unibanco,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",67266374126.15,1123530804.88,1.67
+Itaú Unibanco,2022T2,Construção,9556153999.11,203909957.89,2.134
+Itaú Unibanco,2022T2,Indústrias de Transformação,56553917393.25,366352045.52,0.648
+Itaú Unibanco,2022T2,Industrias Extrativas,1228051684.22,16675882.25,1.358
+Itaú Unibanco,2022T2,Outros,50509628268.85,672507258.25,1.331
+Itaú Unibanco,2022T2,Serviços Industriais de Utilidade Pública,5185116535.6,5698000.14,0.11
+Itaú Unibanco,2022T2,"Transporte, Armazenagem e Correio",26301640590.21,113390818.62,0.431
+Santander,2022T2,"Administração Pública, Defesa e Seguridade Social",680744296.98,46772.33,0.007
+Santander,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1805435472.66,12991353.71,0.72
+Santander,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",41457717566.2,1055833149.04,2.547
+Santander,2022T2,Construção,4852317756.06,238393244.15,4.913
+Santander,2022T2,Indústrias de Transformação,34259677530.66,262075480.23,0.765
+Santander,2022T2,Industrias Extrativas,742595474.56,4146251.12,0.558
+Santander,2022T2,Outros,36134716447.01,747850841.58,2.07
+Santander,2022T2,Serviços Industriais de Utilidade Pública,2474416039.94,6110513.09,0.247
+Santander,2022T2,"Transporte, Armazenagem e Correio",9800566590.26,128832945.76,1.315
+Banco do Brasil,2022T2,"Administração Pública, Defesa e Seguridade Social",55981405804.91,152111.18,0.0
+Banco do Brasil,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4814153972.13,25070527.9,0.521
+Banco do Brasil,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",71013477899.18,812839092.45,1.145
+Banco do Brasil,2022T2,Construção,7146294647.13,145285261.71,2.033
+Banco do Brasil,2022T2,Indústrias de Transformação,64934368185.51,378557030.9,0.583
+Banco do Brasil,2022T2,Industrias Extrativas,2048093671.93,5059321.62,0.247
+Banco do Brasil,2022T2,Outros,33377919042.64,479707770.19,1.437
+Banco do Brasil,2022T2,Serviços Industriais de Utilidade Pública,13386890040.65,19605563.9,0.146
+Banco do Brasil,2022T2,"Transporte, Armazenagem e Correio",14108845187.21,122319941.12,0.867
+Caixa,2022T2,"Administração Pública, Defesa e Seguridade Social",54494482427.46,729156.32,0.001
+Caixa,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2008504395.12,5485007.46,0.273
+Caixa,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",33721991714.01,369384794.84,1.095
+Caixa,2022T2,Construção,17407557782.8,166247909.4,0.955
+Caixa,2022T2,Indústrias de Transformação,20679633346.99,177392660.19,0.858
+Caixa,2022T2,Industrias Extrativas,155125543.6,951476.89,0.613
+Caixa,2022T2,Outros,28052574994.05,452687516.59,1.614
+Caixa,2022T2,Serviços Industriais de Utilidade Pública,31368720316.98,2889286.11,0.009
+Caixa,2022T2,"Transporte, Armazenagem e Correio",10403046941.45,71430462.36,0.687
+Banco Sicoob,2022T2,"Administração Pública, Defesa e Seguridade Social",16405.04,0.0,0.0
+Banco Sicoob,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",91769621.44,299414.32,0.326
+Banco Sicoob,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1685379959.52,19422687.85,1.152
+Banco Sicoob,2022T2,Construção,243492566.05,3856787.82,1.584
+Banco Sicoob,2022T2,Indústrias de Transformação,533549111.53,5230942.16,0.98
+Banco Sicoob,2022T2,Industrias Extrativas,10854740.68,64795.35,0.597
+Banco Sicoob,2022T2,Outros,2568328181.57,13784628.14,0.537
+Banco Sicoob,2022T2,Serviços Industriais de Utilidade Pública,13882273.36,116636.81,0.84
+Banco Sicoob,2022T2,"Transporte, Armazenagem e Correio",274139628.77,3134551.03,1.143
+Inter,2022T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2022T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",68146710.64,74542.03,0.109
+Inter,2022T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",560764179.15,13277716.02,2.368
+Inter,2022T2,Construção,931010501.61,3216270.21,0.345
+Inter,2022T2,Indústrias de Transformação,1031922122.12,2863440.72,0.277
+Inter,2022T2,Industrias Extrativas,218184318.12,43658.62,0.02
+Inter,2022T2,Outros,1430912111.71,19878793.89,1.389
+Inter,2022T2,Serviços Industriais de Utilidade Pública,11835319.97,23856.29,0.202
+Inter,2022T2,"Transporte, Armazenagem e Correio",74295753.37,1777688.0,2.393
+SFN (soma IF.data),2022T3,"Administração Pública, Defesa e Seguridade Social",169494709730.02,2678240.74,0.002
+SFN (soma IF.data),2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",38312632528.05,213823508.85,0.558
+SFN (soma IF.data),2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",514903636631.56,7404962346.59,1.438
+SFN (soma IF.data),2022T3,Construção,88347358110.95,1596296989.2,1.807
+SFN (soma IF.data),2022T3,Indústrias de Transformação,437385101867.48,2746374521.46,0.628
+SFN (soma IF.data),2022T3,Industrias Extrativas,15423640310.4,89092396.11,0.578
+SFN (soma IF.data),2022T3,Outros,366591809277.92,4888930967.44,1.334
+SFN (soma IF.data),2022T3,Serviços Industriais de Utilidade Pública,208461909137.15,65466015.54,0.031
+SFN (soma IF.data),2022T3,"Transporte, Armazenagem e Correio",206473122726.16,1904346732.75,0.922
+Banco Sicredi,2022T3,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Banco Sicredi,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",202982050.02,17766.96,0.009
+Banco Sicredi,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",1195683583.36,193446.93,0.016
+Banco Sicredi,2022T3,Construção,131963504.22,4478.13,0.003
+Banco Sicredi,2022T3,Indústrias de Transformação,685363501.45,28273.23,0.004
+Banco Sicredi,2022T3,Industrias Extrativas,17517840.3,0.0,0.0
+Banco Sicredi,2022T3,Outros,780880440.36,97771.92,0.013
+Banco Sicredi,2022T3,Serviços Industriais de Utilidade Pública,7828732.03,0.0,0.0
+Banco Sicredi,2022T3,"Transporte, Armazenagem e Correio",308105240.75,22776.18,0.007
+Nubank,2022T3,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",180630.72,0.0,0.0
+Nubank,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",23586566.4,0.0,0.0
+Nubank,2022T3,Construção,4016346.86,0.0,0.0
+Nubank,2022T3,Indústrias de Transformação,7012633.38,0.0,0.0
+Nubank,2022T3,Industrias Extrativas,24813.32,0.0,0.0
+Nubank,2022T3,Outros,39911914.86,0.0,0.0
+Nubank,2022T3,Serviços Industriais de Utilidade Pública,96854.53,0.0,0.0
+Nubank,2022T3,"Transporte, Armazenagem e Correio",2438785.43,0.0,0.0
+BNDES,2022T3,"Administração Pública, Defesa e Seguridade Social",42064181050.21,155277.3,0.0
+BNDES,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",315722433.9,0.0,0.0
+BNDES,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",2618470940.84,4235105.01,0.162
+BNDES,2022T3,Construção,438437188.52,0.0,0.0
+BNDES,2022T3,Indústrias de Transformação,26149474124.07,115905495.04,0.443
+BNDES,2022T3,Industrias Extrativas,2316905066.6,23035110.62,0.994
+BNDES,2022T3,Outros,15155103816.77,57179448.42,0.377
+BNDES,2022T3,Serviços Industriais de Utilidade Pública,130547415550.54,0.0,0.0
+BNDES,2022T3,"Transporte, Armazenagem e Correio",49168460931.02,1751727.78,0.004
+Bradesco,2022T3,"Administração Pública, Defesa e Seguridade Social",15853838.89,468571.49,2.956
+Bradesco,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2771981524.77,39113220.24,1.411
+Bradesco,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",84711518675.46,1614727516.31,1.906
+Bradesco,2022T3,Construção,13705263373.79,265678040.33,1.939
+Bradesco,2022T3,Indústrias de Transformação,63252276914.38,489769827.82,0.774
+Bradesco,2022T3,Industrias Extrativas,1551242949.47,17858190.56,1.151
+Bradesco,2022T3,Outros,55761560152.9,946593387.27,1.698
+Bradesco,2022T3,Serviços Industriais de Utilidade Pública,5076524238.72,16886325.04,0.333
+Bradesco,2022T3,"Transporte, Armazenagem e Correio",27120860237.06,290562456.79,1.071
+Itaú Unibanco,2022T3,"Administração Pública, Defesa e Seguridade Social",1888022797.63,0.0,0.0
+Itaú Unibanco,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5848495063.79,7750140.45,0.133
+Itaú Unibanco,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",66606884563.29,1297734117.57,1.948
+Itaú Unibanco,2022T3,Construção,9613484629.62,187594926.03,1.951
+Itaú Unibanco,2022T3,Indústrias de Transformação,55604373667.87,390596898.05,0.702
+Itaú Unibanco,2022T3,Industrias Extrativas,1027031927.43,7976649.01,0.777
+Itaú Unibanco,2022T3,Outros,50412893284.0,724842899.39,1.438
+Itaú Unibanco,2022T3,Serviços Industriais de Utilidade Pública,5146002011.69,7289615.81,0.142
+Itaú Unibanco,2022T3,"Transporte, Armazenagem e Correio",26905448230.37,124370093.49,0.462
+Santander,2022T3,"Administração Pública, Defesa e Seguridade Social",975056433.4,24486.66,0.003
+Santander,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2033723979.45,14596863.72,0.718
+Santander,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",46505475511.82,1073974493.92,2.309
+Santander,2022T3,Construção,4852353533.95,242101175.49,4.989
+Santander,2022T3,Indústrias de Transformação,36476487020.32,398579155.89,1.093
+Santander,2022T3,Industrias Extrativas,1157457238.5,2421447.22,0.209
+Santander,2022T3,Outros,34438007277.13,749333607.37,2.176
+Santander,2022T3,Serviços Industriais de Utilidade Pública,2555222943.14,7166177.3,0.28
+Santander,2022T3,"Transporte, Armazenagem e Correio",9424010532.98,118351445.89,1.256
+Banco do Brasil,2022T3,"Administração Pública, Defesa e Seguridade Social",57462566853.11,154433.7,0.0
+Banco do Brasil,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4624708425.27,27421547.2,0.593
+Banco do Brasil,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",76756268150.93,1003210433.39,1.307
+Banco do Brasil,2022T3,Construção,7996578647.87,200636998.95,2.509
+Banco do Brasil,2022T3,Indústrias de Transformação,66038722810.58,486893122.22,0.737
+Banco do Brasil,2022T3,Industrias Extrativas,5129067987.79,27704289.53,0.54
+Banco do Brasil,2022T3,Outros,33736998381.85,565026896.08,1.675
+Banco do Brasil,2022T3,Serviços Industriais de Utilidade Pública,14009683852.28,7207966.11,0.051
+Banco do Brasil,2022T3,"Transporte, Armazenagem e Correio",14585427673.34,139171711.03,0.954
+Caixa,2022T3,"Administração Pública, Defesa e Seguridade Social",55445926120.55,1404154.16,0.003
+Caixa,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2263327842.0,15597047.13,0.689
+Caixa,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",37602967121.12,654919220.72,1.742
+Caixa,2022T3,Construção,18916013105.75,257071953.55,1.359
+Caixa,2022T3,Indústrias de Transformação,21791936308.87,218021771.32,1.0
+Caixa,2022T3,Industrias Extrativas,192917314.86,1355677.67,0.703
+Caixa,2022T3,Outros,30621869433.16,697699671.73,2.278
+Caixa,2022T3,Serviços Industriais de Utilidade Pública,31569483073.75,5189956.43,0.016
+Caixa,2022T3,"Transporte, Armazenagem e Correio",10900148999.61,482028457.63,4.422
+Banco Sicoob,2022T3,"Administração Pública, Defesa e Seguridade Social",18335.21,0.0,0.0
+Banco Sicoob,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",97327469.83,376768.94,0.387
+Banco Sicoob,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",1775773424.63,20054246.27,1.129
+Banco Sicoob,2022T3,Construção,264325555.85,3441006.94,1.302
+Banco Sicoob,2022T3,Indústrias de Transformação,567253745.85,4990003.37,0.88
+Banco Sicoob,2022T3,Industrias Extrativas,11059926.12,161820.11,1.463
+Banco Sicoob,2022T3,Outros,2459400728.58,14242076.99,0.579
+Banco Sicoob,2022T3,Serviços Industriais de Utilidade Pública,16068628.3,209455.83,1.304
+Banco Sicoob,2022T3,"Transporte, Armazenagem e Correio",330098645.71,2996702.41,0.908
+Inter,2022T3,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2022T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",85702121.38,182313.15,0.213
+Inter,2022T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",718753761.78,11438942.91,1.591
+Inter,2022T3,Construção,1028845041.35,3285678.41,0.319
+Inter,2022T3,Indústrias de Transformação,827211944.55,2734171.51,0.331
+Inter,2022T3,Industrias Extrativas,203009329.65,87556.61,0.043
+Inter,2022T3,Outros,1704977905.36,18968397.54,1.113
+Inter,2022T3,Serviços Industriais de Utilidade Pública,14205602.68,25071.03,0.176
+Inter,2022T3,"Transporte, Armazenagem e Correio",146820157.94,1921665.5,1.309
+SFN (soma IF.data),2022T4,"Administração Pública, Defesa e Seguridade Social",167344970216.37,2660340.82,0.002
+SFN (soma IF.data),2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",41037654765.59,247908661.1,0.604
+SFN (soma IF.data),2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",525134000639.54,8252202973.14,1.571
+SFN (soma IF.data),2022T4,Construção,93981443802.75,1935147752.2,2.059
+SFN (soma IF.data),2022T4,Indústrias de Transformação,438196992004.31,2905729883.23,0.663
+SFN (soma IF.data),2022T4,Industrias Extrativas,17679053424.16,191304725.66,1.082
+SFN (soma IF.data),2022T4,Outros,380545840058.05,5679672292.71,1.493
+SFN (soma IF.data),2022T4,Serviços Industriais de Utilidade Pública,214995445479.51,72055102.92,0.034
+SFN (soma IF.data),2022T4,"Transporte, Armazenagem e Correio",209488922141.94,1531142308.05,0.731
+Banco Sicredi,2022T4,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Banco Sicredi,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",226041462.91,15925.45,0.007
+Banco Sicredi,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",1324669499.9,274688.36,0.021
+Banco Sicredi,2022T4,Construção,158336230.67,13046.78,0.008
+Banco Sicredi,2022T4,Indústrias de Transformação,813609816.59,44107.01,0.005
+Banco Sicredi,2022T4,Industrias Extrativas,20195619.2,0.0,0.0
+Banco Sicredi,2022T4,Outros,830866916.52,128968.73,0.016
+Banco Sicredi,2022T4,Serviços Industriais de Utilidade Pública,12806225.58,0.0,0.0
+Banco Sicredi,2022T4,"Transporte, Armazenagem e Correio",344519064.12,34205.07,0.01
+Nubank,2022T4,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",372720.33,0.0,0.0
+Nubank,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",44271877.36,0.0,0.0
+Nubank,2022T4,Construção,7423198.49,0.0,0.0
+Nubank,2022T4,Indústrias de Transformação,11408121.67,0.0,0.0
+Nubank,2022T4,Industrias Extrativas,39170.91,0.0,0.0
+Nubank,2022T4,Outros,75771837.94,0.0,0.0
+Nubank,2022T4,Serviços Industriais de Utilidade Pública,177420.93,0.0,0.0
+Nubank,2022T4,"Transporte, Armazenagem e Correio",5305850.29,0.0,0.0
+BNDES,2022T4,"Administração Pública, Defesa e Seguridade Social",42261332358.74,0.0,0.0
+BNDES,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",522922299.62,0.0,0.0
+BNDES,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",2713262200.77,4235105.01,0.156
+BNDES,2022T4,Construção,436637157.44,0.0,0.0
+BNDES,2022T4,Indústrias de Transformação,27002708354.28,70507131.69,0.261
+BNDES,2022T4,Industrias Extrativas,2266477426.92,25870173.49,1.141
+BNDES,2022T4,Outros,14328719276.33,58576750.01,0.409
+BNDES,2022T4,Serviços Industriais de Utilidade Pública,134682695549.6,5624.0,0.0
+BNDES,2022T4,"Transporte, Armazenagem e Correio",48431023519.36,2689408.51,0.006
+Bradesco,2022T4,"Administração Pública, Defesa e Seguridade Social",13862842.73,235666.5,1.7
+Bradesco,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2814395992.21,46533051.08,1.653
+Bradesco,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",88611868164.38,1883292537.71,2.125
+Bradesco,2022T4,Construção,14414415440.44,347183491.35,2.409
+Bradesco,2022T4,Indústrias de Transformação,60348102243.13,554866014.07,0.919
+Bradesco,2022T4,Industrias Extrativas,1581107519.18,48793193.48,3.086
+Bradesco,2022T4,Outros,56844409704.28,1155047089.35,2.032
+Bradesco,2022T4,Serviços Industriais de Utilidade Pública,5206328254.89,21142319.48,0.406
+Bradesco,2022T4,"Transporte, Armazenagem e Correio",27109023662.7,331490450.24,1.223
+Itaú Unibanco,2022T4,"Administração Pública, Defesa e Seguridade Social",1823102312.05,0.0,0.0
+Itaú Unibanco,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5716763605.97,11347000.06,0.198
+Itaú Unibanco,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",66969802833.85,1347771543.98,2.013
+Itaú Unibanco,2022T4,Construção,9738134176.58,194202581.99,1.994
+Itaú Unibanco,2022T4,Indústrias de Transformação,56832650766.41,376094997.62,0.662
+Itaú Unibanco,2022T4,Industrias Extrativas,1219677463.42,7384871.44,0.605
+Itaú Unibanco,2022T4,Outros,52518194639.72,793054208.6,1.51
+Itaú Unibanco,2022T4,Serviços Industriais de Utilidade Pública,5455700547.85,8826813.91,0.162
+Itaú Unibanco,2022T4,"Transporte, Armazenagem e Correio",26921578244.69,131387382.67,0.488
+Santander,2022T4,"Administração Pública, Defesa e Seguridade Social",933249914.22,641597.85,0.069
+Santander,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2121091696.33,15637231.43,0.737
+Santander,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",41228565113.19,1146848010.31,2.782
+Santander,2022T4,Construção,5208313757.0,209686308.34,4.026
+Santander,2022T4,Indústrias de Transformação,36343972082.27,451768595.38,1.243
+Santander,2022T4,Industrias Extrativas,2773126786.17,1797558.44,0.065
+Santander,2022T4,Outros,35107630508.47,746393206.54,2.126
+Santander,2022T4,Serviços Industriais de Utilidade Pública,2347907805.48,8405489.74,0.358
+Santander,2022T4,"Transporte, Armazenagem e Correio",9322926228.84,129327584.67,1.387
+Banco do Brasil,2022T4,"Administração Pública, Defesa e Seguridade Social",52617816372.17,171177.63,0.0
+Banco do Brasil,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5091995524.17,36164475.54,0.71
+Banco do Brasil,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",77689816635.73,1271995671.83,1.637
+Banco do Brasil,2022T4,Construção,8716783531.37,478741632.94,5.492
+Banco do Brasil,2022T4,Indústrias de Transformação,70538253459.55,487397689.43,0.691
+Banco do Brasil,2022T4,Industrias Extrativas,4758033081.92,63522945.38,1.335
+Banco do Brasil,2022T4,Outros,35189619581.46,667219757.64,1.896
+Banco do Brasil,2022T4,Serviços Industriais de Utilidade Pública,14259705612.08,9143793.49,0.064
+Banco do Brasil,2022T4,"Transporte, Armazenagem e Correio",14227545277.29,168342179.3,1.183
+Caixa,2022T4,"Administração Pública, Defesa e Seguridade Social",57341026703.31,1252639.24,0.002
+Caixa,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2430230937.95,13167282.68,0.542
+Caixa,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",37843420382.6,563765710.13,1.49
+Caixa,2022T4,Construção,20164632067.69,277577285.22,1.377
+Caixa,2022T4,Indústrias de Transformação,20287593145.53,237102986.16,1.169
+Caixa,2022T4,Industrias Extrativas,195434213.66,1720821.16,0.881
+Caixa,2022T4,Outros,32595104965.62,807881317.7,2.479
+Caixa,2022T4,Serviços Industriais de Utilidade Pública,30982018619.0,5372255.53,0.017
+Caixa,2022T4,"Transporte, Armazenagem e Correio",10632307140.51,104558008.49,0.983
+Banco Sicoob,2022T4,"Administração Pública, Defesa e Seguridade Social",6001.03,0.0,0.0
+Banco Sicoob,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",99910471.17,749209.58,0.75
+Banco Sicoob,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",1873038747.22,20895196.41,1.116
+Banco Sicoob,2022T4,Construção,280868568.5,4096515.44,1.459
+Banco Sicoob,2022T4,Indústrias de Transformação,610781582.91,5273474.97,0.863
+Banco Sicoob,2022T4,Industrias Extrativas,14164597.25,123507.37,0.872
+Banco Sicoob,2022T4,Outros,2484485101.11,14678140.39,0.591
+Banco Sicoob,2022T4,Serviços Industriais de Utilidade Pública,15789710.27,203858.45,1.291
+Banco Sicoob,2022T4,"Transporte, Armazenagem e Correio",455274212.84,3265974.34,0.717
+Inter,2022T4,"Administração Pública, Defesa e Seguridade Social",892.07,0.0,0.0
+Inter,2022T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",93639899.96,162639.5,0.174
+Inter,2022T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",821876489.54,11915907.57,1.45
+Inter,2022T4,Construção,1273108344.91,3984528.17,0.313
+Inter,2022T4,Indústrias de Transformação,1206331107.69,2837655.99,0.235
+Inter,2022T4,Industrias Extrativas,390964620.83,14428.08,0.004
+Inter,2022T4,Outros,1650914181.87,28392448.57,1.72
+Inter,2022T4,Serviços Industriais de Utilidade Pública,8708857.89,38696.34,0.444
+Inter,2022T4,"Transporte, Armazenagem e Correio",84500088.0,2401394.41,2.842
+SFN (soma IF.data),2023T1,"Administração Pública, Defesa e Seguridade Social",166627733361.85,1915258.34,0.001
+SFN (soma IF.data),2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",41182999387.36,277338279.72,0.673
+SFN (soma IF.data),2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",516162533550.52,14259584857.7,2.763
+SFN (soma IF.data),2023T1,Construção,96936483582.61,1868051907.59,1.927
+SFN (soma IF.data),2023T1,Indústrias de Transformação,418420134840.59,3134767699.44,0.749
+SFN (soma IF.data),2023T1,Industrias Extrativas,20191213434.08,301551030.61,1.493
+SFN (soma IF.data),2023T1,Outros,370997106002.65,9583026848.23,2.583
+SFN (soma IF.data),2023T1,Serviços Industriais de Utilidade Pública,216001991671.96,100028783.56,0.046
+SFN (soma IF.data),2023T1,"Transporte, Armazenagem e Correio",208681393945.29,1605769904.15,0.769
+Banco Sicredi,2023T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Banco Sicredi,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",237215428.39,10464.68,0.004
+Banco Sicredi,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1344571696.68,216418.12,0.016
+Banco Sicredi,2023T1,Construção,201663879.72,16700.56,0.008
+Banco Sicredi,2023T1,Indústrias de Transformação,871654726.41,48463.97,0.006
+Banco Sicredi,2023T1,Industrias Extrativas,18911099.67,527.33,0.003
+Banco Sicredi,2023T1,Outros,866470914.77,114039.43,0.013
+Banco Sicredi,2023T1,Serviços Industriais de Utilidade Pública,16701640.11,0.0,0.0
+Banco Sicredi,2023T1,"Transporte, Armazenagem e Correio",385040829.43,46518.88,0.012
+Nubank,2023T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",517278.45,0.0,0.0
+Nubank,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",65645129.93,0.0,0.0
+Nubank,2023T1,Construção,10990973.02,0.0,0.0
+Nubank,2023T1,Indústrias de Transformação,17165646.79,0.0,0.0
+Nubank,2023T1,Industrias Extrativas,60876.97,0.0,0.0
+Nubank,2023T1,Outros,116040568.35,0.0,0.0
+Nubank,2023T1,Serviços Industriais de Utilidade Pública,240852.42,0.0,0.0
+Nubank,2023T1,"Transporte, Armazenagem e Correio",8090721.13,0.0,0.0
+BNDES,2023T1,"Administração Pública, Defesa e Seguridade Social",41778441838.42,0.0,0.0
+BNDES,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",611839523.16,0.0,0.0
+BNDES,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",2377106316.57,0.0,0.0
+BNDES,2023T1,Construção,425208981.72,0.0,0.0
+BNDES,2023T1,Indústrias de Transformação,23346500766.26,70728234.08,0.303
+BNDES,2023T1,Industrias Extrativas,2151302074.5,0.0,0.0
+BNDES,2023T1,Outros,12833394065.18,41350327.29,0.322
+BNDES,2023T1,Serviços Industriais de Utilidade Pública,135618174484.33,0.0,0.0
+BNDES,2023T1,"Transporte, Armazenagem e Correio",47807798245.07,0.0,0.0
+Bradesco,2023T1,"Administração Pública, Defesa e Seguridade Social",13236275.84,484133.48,3.658
+Bradesco,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2797641686.27,44799135.08,1.601
+Bradesco,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",81259023145.64,2634429430.91,3.242
+Bradesco,2023T1,Construção,14682407616.92,384969763.16,2.622
+Bradesco,2023T1,Indústrias de Transformação,55761117686.05,663899396.56,1.191
+Bradesco,2023T1,Industrias Extrativas,1532547356.28,50750928.48,3.312
+Bradesco,2023T1,Outros,54555560445.08,1388192248.26,2.545
+Bradesco,2023T1,Serviços Industriais de Utilidade Pública,4909726231.44,41451871.64,0.844
+Bradesco,2023T1,"Transporte, Armazenagem e Correio",25840799743.02,377791676.82,1.462
+Itaú Unibanco,2023T1,"Administração Pública, Defesa e Seguridade Social",1779212008.79,0.0,0.0
+Itaú Unibanco,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5658319582.37,16520197.67,0.292
+Itaú Unibanco,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",67111035215.92,1302453722.14,1.941
+Itaú Unibanco,2023T1,Construção,10112788855.19,190787003.5,1.887
+Itaú Unibanco,2023T1,Indústrias de Transformação,54591451621.23,372614533.5,0.683
+Itaú Unibanco,2023T1,Industrias Extrativas,1267765431.03,40483318.77,3.193
+Itaú Unibanco,2023T1,Outros,52391898244.34,696861082.31,1.33
+Itaú Unibanco,2023T1,Serviços Industriais de Utilidade Pública,5747547388.96,9337452.91,0.162
+Itaú Unibanco,2023T1,"Transporte, Armazenagem e Correio",26338821435.44,117659789.9,0.447
+Santander,2023T1,"Administração Pública, Defesa e Seguridade Social",930148920.17,653645.49,0.07
+Santander,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2013042738.3,16359552.38,0.813
+Santander,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",43960463268.34,1164002396.91,2.648
+Santander,2023T1,Construção,5284612398.11,132893251.75,2.515
+Santander,2023T1,Indústrias de Transformação,35914358634.52,364374160.94,1.015
+Santander,2023T1,Industrias Extrativas,4010314646.39,4592568.35,0.115
+Santander,2023T1,Outros,35127973086.68,705798173.64,2.009
+Santander,2023T1,Serviços Industriais de Utilidade Pública,2541718593.99,6991730.22,0.275
+Santander,2023T1,"Transporte, Armazenagem e Correio",9464509217.16,117578160.63,1.242
+Banco do Brasil,2023T1,"Administração Pública, Defesa e Seguridade Social",51406235839.4,268516.27,0.001
+Banco do Brasil,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5036983662.26,44021335.52,0.874
+Banco do Brasil,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",78708573975.61,2047412705.47,2.601
+Banco do Brasil,2023T1,Construção,9356778946.25,381919802.68,4.082
+Banco do Brasil,2023T1,Indústrias de Transformação,68733667124.47,494306987.14,0.719
+Banco do Brasil,2023T1,Industrias Extrativas,5591642304.16,107856505.11,1.929
+Banco do Brasil,2023T1,Outros,35354878828.04,778634467.72,2.202
+Banco do Brasil,2023T1,Serviços Industriais de Utilidade Pública,14750512986.41,12538750.62,0.085
+Banco do Brasil,2023T1,"Transporte, Armazenagem e Correio",14373402405.41,163893389.57,1.14
+Caixa,2023T1,"Administração Pública, Defesa e Seguridade Social",57486142948.29,320023.87,0.001
+Caixa,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2625374544.42,13600559.44,0.518
+Caixa,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",38227180176.19,1408451806.55,3.684
+Caixa,2023T1,Construção,20972471798.69,303801285.56,1.449
+Caixa,2023T1,Indústrias de Transformação,19939169543.42,260851701.76,1.308
+Caixa,2023T1,Industrias Extrativas,192238155.9,2309575.93,1.201
+Caixa,2023T1,Outros,32877025773.98,4243161400.42,12.906
+Caixa,2023T1,Serviços Industriais de Utilidade Pública,30985531643.46,5607183.41,0.018
+Caixa,2023T1,"Transporte, Armazenagem e Correio",10727686917.71,110174620.89,1.027
+Banco Sicoob,2023T1,"Administração Pública, Defesa e Seguridade Social",19316.82,0.0,0.0
+Banco Sicoob,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",105739793.97,669819.3,0.633
+Banco Sicoob,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1949773270.16,21934502.23,1.125
+Banco Sicoob,2023T1,Construção,311094465.79,5129215.52,1.649
+Banco Sicoob,2023T1,Indústrias de Transformação,657584637.57,5868583.96,0.892
+Banco Sicoob,2023T1,Industrias Extrativas,16233993.82,74709.27,0.46
+Banco Sicoob,2023T1,Outros,2477857436.52,15036232.93,0.607
+Banco Sicoob,2023T1,Serviços Industriais de Utilidade Pública,16860769.34,300617.82,1.783
+Banco Sicoob,2023T1,"Transporte, Armazenagem e Correio",516301720.7,3293306.31,0.638
+Inter,2023T1,"Administração Pública, Defesa e Seguridade Social",232.75,0.0,0.0
+Inter,2023T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",101972471.5,239439.32,0.235
+Inter,2023T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",939822303.81,14019379.78,1.492
+Inter,2023T1,Construção,1303570484.61,4540407.24,0.348
+Inter,2023T1,Indústrias de Transformação,907705431.78,3493657.51,0.385
+Inter,2023T1,Industrias Extrativas,298749600.73,16548.37,0.006
+Inter,2023T1,Outros,1850155062.61,26098647.88,1.411
+Inter,2023T1,Serviços Industriais de Utilidade Pública,7155176.35,79217.46,1.107
+Inter,2023T1,"Transporte, Armazenagem e Correio",80148210.11,2526822.11,3.153
+SFN (soma IF.data),2023T2,"Administração Pública, Defesa e Seguridade Social",169255922488.8,2001461.11,0.001
+SFN (soma IF.data),2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",40663386717.02,229460543.39,0.564
+SFN (soma IF.data),2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",514981204677.3,16929136994.19,3.287
+SFN (soma IF.data),2023T2,Construção,103309639429.96,1763233140.32,1.707
+SFN (soma IF.data),2023T2,Indústrias de Transformação,419120805046.16,3708906930.2,0.885
+SFN (soma IF.data),2023T2,Industrias Extrativas,20578447522.45,205565405.85,0.999
+SFN (soma IF.data),2023T2,Outros,373104302027.94,9673235353.36,2.593
+SFN (soma IF.data),2023T2,Serviços Industriais de Utilidade Pública,218677902824.87,352219310.5,0.161
+SFN (soma IF.data),2023T2,"Transporte, Armazenagem e Correio",209633737620.47,1618186051.37,0.772
+Banco Sicredi,2023T2,"Administração Pública, Defesa e Seguridade Social",10124.72,0.0,0.0
+Banco Sicredi,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",251130209.6,21308.76,0.008
+Banco Sicredi,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1501839034.47,272390.22,0.018
+Banco Sicredi,2023T2,Construção,269036196.97,36023.89,0.013
+Banco Sicredi,2023T2,Indústrias de Transformação,897286946.39,77666.49,0.009
+Banco Sicredi,2023T2,Industrias Extrativas,21997783.89,284.95,0.001
+Banco Sicredi,2023T2,Outros,868361939.41,147429.44,0.017
+Banco Sicredi,2023T2,Serviços Industriais de Utilidade Pública,14322770.34,43.93,0.0
+Banco Sicredi,2023T2,"Transporte, Armazenagem e Correio",444742947.91,60223.45,0.014
+Nubank,2023T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",815113.58,0.0,0.0
+Nubank,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",99149056.89,0.0,0.0
+Nubank,2023T2,Construção,16334016.31,0.0,0.0
+Nubank,2023T2,Indústrias de Transformação,25194655.97,0.0,0.0
+Nubank,2023T2,Industrias Extrativas,43729.94,0.0,0.0
+Nubank,2023T2,Outros,177388334.43,0.0,0.0
+Nubank,2023T2,Serviços Industriais de Utilidade Pública,395011.84,0.0,0.0
+Nubank,2023T2,"Transporte, Armazenagem e Correio",13128487.03,0.0,0.0
+BNDES,2023T2,"Administração Pública, Defesa e Seguridade Social",41417072768.94,0.0,0.0
+BNDES,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",704625993.33,0.0,0.0
+BNDES,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2430744664.8,0.0,0.0
+BNDES,2023T2,Construção,393589439.43,0.0,0.0
+BNDES,2023T2,Indústrias de Transformação,23291050663.23,1055866.31,0.005
+BNDES,2023T2,Industrias Extrativas,2071073372.82,0.0,0.0
+BNDES,2023T2,Outros,12620939670.7,42242210.88,0.335
+BNDES,2023T2,Serviços Industriais de Utilidade Pública,137726786709.07,0.0,0.0
+BNDES,2023T2,"Transporte, Armazenagem e Correio",47472061091.95,0.0,0.0
+Bradesco,2023T2,"Administração Pública, Defesa e Seguridade Social",17739478.11,133972.12,0.755
+Bradesco,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2757461791.36,45390298.39,1.646
+Bradesco,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",77752454667.82,4443280985.39,5.715
+Bradesco,2023T2,Construção,15514117989.82,384580663.64,2.479
+Bradesco,2023T2,Indústrias de Transformação,53793374607.43,583810159.71,1.085
+Bradesco,2023T2,Industrias Extrativas,1603607410.38,51081221.54,3.185
+Bradesco,2023T2,Outros,52825285865.91,1276871438.63,2.417
+Bradesco,2023T2,Serviços Industriais de Utilidade Pública,4815930388.1,43529657.95,0.904
+Bradesco,2023T2,"Transporte, Armazenagem e Correio",25494342620.11,374370733.94,1.468
+Itaú Unibanco,2023T2,"Administração Pública, Defesa e Seguridade Social",2021664616.56,246.0,0.0
+Itaú Unibanco,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6223357532.24,17336145.11,0.279
+Itaú Unibanco,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",67629604343.71,1378383654.76,2.038
+Itaú Unibanco,2023T2,Construção,11065918317.33,149813599.33,1.354
+Itaú Unibanco,2023T2,Indústrias de Transformação,54676505120.6,465345087.32,0.851
+Itaú Unibanco,2023T2,Industrias Extrativas,1061560045.86,41789620.11,3.937
+Itaú Unibanco,2023T2,Outros,51984409791.6,759222191.68,1.46
+Itaú Unibanco,2023T2,Serviços Industriais de Utilidade Pública,4993365158.16,7744802.39,0.155
+Itaú Unibanco,2023T2,"Transporte, Armazenagem e Correio",25898325608.42,118822577.53,0.459
+Santander,2023T2,"Administração Pública, Defesa e Seguridade Social",891664864.76,649146.92,0.073
+Santander,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1784935507.21,19728359.95,1.105
+Santander,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",42453968079.78,1144043629.57,2.695
+Santander,2023T2,Construção,5282059669.43,117434472.85,2.223
+Santander,2023T2,Indústrias de Transformação,35238238427.8,372601876.37,1.057
+Santander,2023T2,Industrias Extrativas,5314333841.77,6574081.88,0.124
+Santander,2023T2,Outros,34479390541.24,593901730.49,1.722
+Santander,2023T2,Serviços Industriais de Utilidade Pública,2693403563.15,7930582.12,0.294
+Santander,2023T2,"Transporte, Armazenagem e Correio",9254113690.89,119800569.79,1.295
+Banco do Brasil,2023T2,"Administração Pública, Defesa e Seguridade Social",53141066361.67,235670.31,0.0
+Banco do Brasil,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5122522942.21,26657710.87,0.52
+Banco do Brasil,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",82682441109.18,2269049589.5,2.744
+Banco do Brasil,2023T2,Construção,10142732127.71,328842598.46,3.242
+Banco do Brasil,2023T2,Indústrias de Transformação,70840103913.45,732688583.02,1.034
+Banco do Brasil,2023T2,Industrias Extrativas,4106873124.74,88483211.59,2.155
+Banco do Brasil,2023T2,Outros,37741185897.34,803926083.96,2.13
+Banco do Brasil,2023T2,Serviços Industriais de Utilidade Pública,15575567351.08,16247314.03,0.104
+Banco do Brasil,2023T2,"Transporte, Armazenagem e Correio",14193561454.94,150927736.25,1.063
+Caixa,2023T2,"Administração Pública, Defesa e Seguridade Social",58434036876.11,251311.2,0.0
+Caixa,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2574231744.83,18806772.27,0.731
+Caixa,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",37977544695.05,1307880668.76,3.444
+Caixa,2023T2,Construção,22368782093.01,294584964.88,1.317
+Caixa,2023T2,Indústrias de Transformação,19854881477.05,399906813.25,2.014
+Caixa,2023T2,Industrias Extrativas,257322678.04,2089613.87,0.812
+Caixa,2023T2,Outros,33259110054.51,4304625013.88,12.943
+Caixa,2023T2,Serviços Industriais de Utilidade Pública,31099257114.02,6646627.99,0.021
+Caixa,2023T2,"Transporte, Armazenagem e Correio",10895994292.29,101742194.08,0.934
+Banco Sicoob,2023T2,"Administração Pública, Defesa e Seguridade Social",70632.11,0.0,0.0
+Banco Sicoob,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",111194777.5,744688.26,0.67
+Banco Sicoob,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2039832449.82,23632690.18,1.159
+Banco Sicoob,2023T2,Construção,328566359.25,4867696.31,1.481
+Banco Sicoob,2023T2,Indústrias de Transformação,671987235.47,6429843.63,0.957
+Banco Sicoob,2023T2,Industrias Extrativas,17326100.17,78309.67,0.452
+Banco Sicoob,2023T2,Outros,2317055051.01,16474684.31,0.711
+Banco Sicoob,2023T2,Serviços Industriais de Utilidade Pública,18769172.67,250696.91,1.336
+Banco Sicoob,2023T2,"Transporte, Armazenagem e Correio",534934748.29,3576462.78,0.669
+Inter,2023T2,"Administração Pública, Defesa e Seguridade Social",717.77,0.0,0.0
+Inter,2023T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",92687137.31,264882.96,0.286
+Inter,2023T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1023781328.32,18988721.08,1.855
+Inter,2023T2,Construção,1478461783.92,4774336.5,0.323
+Inter,2023T2,Indústrias de Transformação,645013911.08,5698552.83,0.883
+Inter,2023T2,Industrias Extrativas,277947519.49,30541.33,0.011
+Inter,2023T2,Outros,2101656107.31,29509783.87,1.404
+Inter,2023T2,Serviços Industriais de Utilidade Pública,4798242.41,131321.59,2.737
+Inter,2023T2,"Transporte, Armazenagem e Correio",86613824.14,2942973.17,3.398
+SFN (soma IF.data),2023T3,"Administração Pública, Defesa e Seguridade Social",176446249294.68,4725145.57,0.003
+SFN (soma IF.data),2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",45413418955.58,310124463.26,0.683
+SFN (soma IF.data),2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",516756775561.86,19150180172.47,3.706
+SFN (soma IF.data),2023T3,Construção,109297396528.11,1833664105.23,1.678
+SFN (soma IF.data),2023T3,Indústrias de Transformação,418177188701.75,4125805325.07,0.987
+SFN (soma IF.data),2023T3,Industrias Extrativas,24304641604.57,207527028.13,0.854
+SFN (soma IF.data),2023T3,Outros,386975983982.46,9509260451.42,2.457
+SFN (soma IF.data),2023T3,Serviços Industriais de Utilidade Pública,221506092244.84,120689037.29,0.054
+SFN (soma IF.data),2023T3,"Transporte, Armazenagem e Correio",214764112979.28,1388819828.54,0.647
+Banco Sicredi,2023T3,"Administração Pública, Defesa e Seguridade Social",9763.6,0.0,0.0
+Banco Sicredi,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",264058116.54,19287.06,0.007
+Banco Sicredi,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",1741993098.85,230733.22,0.013
+Banco Sicredi,2023T3,Construção,336930007.06,46964.77,0.014
+Banco Sicredi,2023T3,Indústrias de Transformação,1073012156.96,88863.68,0.008
+Banco Sicredi,2023T3,Industrias Extrativas,21440269.59,0.0,0.0
+Banco Sicredi,2023T3,Outros,1005538064.94,153889.55,0.015
+Banco Sicredi,2023T3,Serviços Industriais de Utilidade Pública,28198086.88,760.65,0.003
+Banco Sicredi,2023T3,"Transporte, Armazenagem e Correio",529100804.03,77912.03,0.015
+Nubank,2023T3,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1145029.25,0.0,0.0
+Nubank,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",129661590.2,0.0,0.0
+Nubank,2023T3,Construção,22447211.6,0.0,0.0
+Nubank,2023T3,Indústrias de Transformação,33798552.46,0.0,0.0
+Nubank,2023T3,Industrias Extrativas,36371.28,0.0,0.0
+Nubank,2023T3,Outros,238083262.56,0.0,0.0
+Nubank,2023T3,Serviços Industriais de Utilidade Pública,570699.94,0.0,0.0
+Nubank,2023T3,"Transporte, Armazenagem e Correio",19007577.06,0.0,0.0
+BNDES,2023T3,"Administração Pública, Defesa e Seguridade Social",40721881713.44,0.0,0.0
+BNDES,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",684388919.74,0.0,0.0
+BNDES,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",2367301433.36,0.0,0.0
+BNDES,2023T3,Construção,377467021.49,0.0,0.0
+BNDES,2023T3,Indústrias de Transformação,24410869973.85,1734465.44,0.007
+BNDES,2023T3,Industrias Extrativas,1998417917.81,0.0,0.0
+BNDES,2023T3,Outros,12881671947.7,42316453.84,0.329
+BNDES,2023T3,Serviços Industriais de Utilidade Pública,139295625102.59,0.0,0.0
+BNDES,2023T3,"Transporte, Armazenagem e Correio",47688241283.77,0.0,0.0
+Bradesco,2023T3,"Administração Pública, Defesa e Seguridade Social",10623341.99,160697.25,1.513
+Bradesco,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4337089044.53,44007262.65,1.015
+Bradesco,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",75829609323.81,5284714817.44,6.969
+Bradesco,2023T3,Construção,15678413866.89,367113586.39,2.342
+Bradesco,2023T3,Indústrias de Transformação,51344919840.36,615211349.51,1.198
+Bradesco,2023T3,Industrias Extrativas,2056565610.2,17824628.86,0.867
+Bradesco,2023T3,Outros,53219628744.63,1260299057.86,2.368
+Bradesco,2023T3,Serviços Industriais de Utilidade Pública,5530813525.69,41496618.92,0.75
+Bradesco,2023T3,"Transporte, Armazenagem e Correio",25246718412.13,367884577.81,1.457
+Itaú Unibanco,2023T3,"Administração Pública, Defesa e Seguridade Social",1834474814.86,258.38,0.0
+Itaú Unibanco,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7303369817.76,41764371.53,0.572
+Itaú Unibanco,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",68195226235.85,1464538118.9,2.148
+Itaú Unibanco,2023T3,Construção,12153429323.13,150638136.72,1.239
+Itaú Unibanco,2023T3,Indústrias de Transformação,55548425099.21,489570949.78,0.881
+Itaú Unibanco,2023T3,Industrias Extrativas,1426873362.76,41332728.63,2.897
+Itaú Unibanco,2023T3,Outros,50766234773.56,745598795.4,1.469
+Itaú Unibanco,2023T3,Serviços Industriais de Utilidade Pública,5097997185.66,12591455.71,0.247
+Itaú Unibanco,2023T3,"Transporte, Armazenagem e Correio",26566219112.78,124496611.85,0.469
+Santander,2023T3,"Administração Pública, Defesa e Seguridade Social",881219924.68,618775.25,0.07
+Santander,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1992563089.65,22600476.24,1.134
+Santander,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",43241353210.25,1167027134.97,2.699
+Santander,2023T3,Construção,5445812899.78,118958704.57,2.184
+Santander,2023T3,Indústrias de Transformação,34908491080.59,392322727.64,1.124
+Santander,2023T3,Industrias Extrativas,6279964323.7,6438184.98,0.103
+Santander,2023T3,Outros,35525473400.35,573025475.32,1.613
+Santander,2023T3,Serviços Industriais de Utilidade Pública,2771986970.09,5992589.21,0.216
+Santander,2023T3,"Transporte, Armazenagem e Correio",9412764473.15,122204677.95,1.298
+Banco do Brasil,2023T3,"Administração Pública, Defesa e Seguridade Social",57988944700.04,252388.92,0.0
+Banco do Brasil,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5092037083.65,63239458.97,1.242
+Banco do Brasil,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",82241428700.26,2482928965.52,3.019
+Banco do Brasil,2023T3,Construção,11008371960.51,343900008.25,3.124
+Banco do Brasil,2023T3,Indústrias de Transformação,68981972919.33,842124403.01,1.221
+Banco do Brasil,2023T3,Industrias Extrativas,5291272827.92,115945418.57,2.191
+Banco do Brasil,2023T3,Outros,38794176506.43,797149525.48,2.055
+Banco do Brasil,2023T3,Serviços Industriais de Utilidade Pública,15788184025.27,20963464.48,0.133
+Banco do Brasil,2023T3,"Transporte, Armazenagem e Correio",14622480883.32,146752810.93,1.004
+Caixa,2023T3,"Administração Pública, Defesa e Seguridade Social",60414098172.51,3007310.58,0.005
+Caixa,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2824193021.03,34223984.07,1.212
+Caixa,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",38133885789.49,1376154343.23,3.609
+Caixa,2023T3,Construção,23701609809.37,306430758.66,1.293
+Caixa,2023T3,Indústrias de Transformação,19358730702.85,380752499.83,1.967
+Caixa,2023T3,Industrias Extrativas,350251789.64,3055714.2,0.872
+Caixa,2023T3,Outros,33395965709.81,4257101867.13,12.747
+Caixa,2023T3,Serviços Industriais de Utilidade Pública,31080237521.94,6716693.67,0.022
+Caixa,2023T3,"Transporte, Armazenagem e Correio",11118874422.15,104926128.95,0.944
+Banco Sicoob,2023T3,"Administração Pública, Defesa e Seguridade Social",94302.68,0.0,0.0
+Banco Sicoob,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",120634172.29,720869.2,0.598
+Banco Sicoob,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",2256810077.11,24177765.78,1.071
+Banco Sicoob,2023T3,Construção,361681372.59,4862954.94,1.345
+Banco Sicoob,2023T3,Indústrias de Transformação,743211988.83,6293883.46,0.847
+Banco Sicoob,2023T3,Industrias Extrativas,19966301.05,129906.9,0.651
+Banco Sicoob,2023T3,Outros,2332174904.06,16774128.13,0.719
+Banco Sicoob,2023T3,Serviços Industriais de Utilidade Pública,20327367.41,202309.74,0.995
+Banco Sicoob,2023T3,"Transporte, Armazenagem e Correio",591154322.35,3624057.82,0.613
+Inter,2023T3,"Administração Pública, Defesa e Seguridade Social",526.86,0.0,0.0
+Inter,2023T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",108142337.69,143995.91,0.133
+Inter,2023T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",1129566808.86,19146896.99,1.695
+Inter,2023T3,Construção,1599523508.62,13959081.19,0.873
+Inter,2023T3,Indústrias de Transformação,787253945.82,6280064.51,0.798
+Inter,2023T3,Industrias Extrativas,248708416.99,10993.19,0.004
+Inter,2023T3,Outros,1977566074.47,28503710.98,1.441
+Inter,2023T3,Serviços Industriais de Utilidade Pública,6839688.4,106418.48,1.556
+Inter,2023T3,"Transporte, Armazenagem e Correio",108326291.37,2645403.46,2.442
+SFN (soma IF.data),2023T4,"Administração Pública, Defesa e Seguridade Social",182099202804.59,2391615.27,0.001
+SFN (soma IF.data),2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",46735702245.74,418775376.85,0.896
+SFN (soma IF.data),2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",522928374515.42,16207051577.78,3.099
+SFN (soma IF.data),2023T4,Construção,114911569980.16,1817955030.29,1.582
+SFN (soma IF.data),2023T4,Indústrias de Transformação,433359006254.65,3869667871.15,0.893
+SFN (soma IF.data),2023T4,Industrias Extrativas,23857785653.21,166534564.17,0.698
+SFN (soma IF.data),2023T4,Outros,415335146362.94,6142440795.26,1.479
+SFN (soma IF.data),2023T4,Serviços Industriais de Utilidade Pública,212208230662.79,133255396.5,0.063
+SFN (soma IF.data),2023T4,"Transporte, Armazenagem e Correio",221144211629.81,1486907259.59,0.672
+Banco Sicredi,2023T4,"Administração Pública, Defesa e Seguridade Social",9187.99,0.0,0.0
+Banco Sicredi,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",308939883.16,13396.18,0.004
+Banco Sicredi,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",1960867308.68,260996.33,0.013
+Banco Sicredi,2023T4,Construção,393622686.63,50993.66,0.013
+Banco Sicredi,2023T4,Indústrias de Transformação,1166140078.44,107935.07,0.009
+Banco Sicredi,2023T4,Industrias Extrativas,22498867.21,0.0,0.0
+Banco Sicredi,2023T4,Outros,1108702806.69,195599.65,0.018
+Banco Sicredi,2023T4,Serviços Industriais de Utilidade Pública,30192145.67,665.3,0.002
+Banco Sicredi,2023T4,"Transporte, Armazenagem e Correio",654070283.31,64152.04,0.01
+Nubank,2023T4,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",1546453.71,0.0,0.0
+Nubank,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",170068539.4,0.0,0.0
+Nubank,2023T4,Construção,31005537.28,0.0,0.0
+Nubank,2023T4,Indústrias de Transformação,45055951.13,0.0,0.0
+Nubank,2023T4,Industrias Extrativas,27970.07,0.0,0.0
+Nubank,2023T4,Outros,314004320.45,0.0,0.0
+Nubank,2023T4,Serviços Industriais de Utilidade Pública,674103.65,0.0,0.0
+Nubank,2023T4,"Transporte, Armazenagem e Correio",27102382.86,0.0,0.0
+BNDES,2023T4,"Administração Pública, Defesa e Seguridade Social",40510621736.52,0.0,0.0
+BNDES,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",647834983.85,185.91,0.0
+BNDES,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",2372838285.53,0.0,0.0
+BNDES,2023T4,Construção,358455903.44,0.0,0.0
+BNDES,2023T4,Indústrias de Transformação,26159639535.02,35600.24,0.0
+BNDES,2023T4,Industrias Extrativas,1237763847.25,0.0,0.0
+BNDES,2023T4,Outros,19187444288.4,78666896.27,0.41
+BNDES,2023T4,Serviços Industriais de Utilidade Pública,135408119729.04,160840.12,0.0
+BNDES,2023T4,"Transporte, Armazenagem e Correio",47797837827.75,0.0,0.0
+Bradesco,2023T4,"Administração Pública, Defesa e Seguridade Social",10868846.34,82255.95,0.757
+Bradesco,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4393421795.02,53846736.0,1.226
+Bradesco,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",70997121864.21,3628463267.77,5.111
+Bradesco,2023T4,Construção,16257961030.12,310164171.38,1.908
+Bradesco,2023T4,Indústrias de Transformação,49706749950.35,603848198.38,1.215
+Bradesco,2023T4,Industrias Extrativas,2139706094.95,12689243.85,0.593
+Bradesco,2023T4,Outros,58177422170.11,1202628070.76,2.067
+Bradesco,2023T4,Serviços Industriais de Utilidade Pública,5686706258.48,38382378.11,0.675
+Bradesco,2023T4,"Transporte, Armazenagem e Correio",25701029073.73,363962568.94,1.416
+Itaú Unibanco,2023T4,"Administração Pública, Defesa e Seguridade Social",2403009556.66,258.38,0.0
+Itaú Unibanco,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7010192827.81,40556922.27,0.579
+Itaú Unibanco,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",66634507470.0,1402394627.18,2.105
+Itaú Unibanco,2023T4,Construção,12626142081.94,154241658.48,1.222
+Itaú Unibanco,2023T4,Indústrias de Transformação,58313394107.34,390420589.34,0.67
+Itaú Unibanco,2023T4,Industrias Extrativas,1333406888.31,38692610.69,2.902
+Itaú Unibanco,2023T4,Outros,52810108421.11,769803983.57,1.458
+Itaú Unibanco,2023T4,Serviços Industriais de Utilidade Pública,4411517180.21,13348002.02,0.303
+Itaú Unibanco,2023T4,"Transporte, Armazenagem e Correio",25990055213.83,119250181.37,0.459
+Santander,2023T4,"Administração Pública, Defesa e Seguridade Social",1709836167.52,24318.26,0.001
+Santander,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2652744054.79,22774169.82,0.859
+Santander,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",47588588017.48,1325548959.07,2.785
+Santander,2023T4,Construção,5671350174.82,116579137.67,2.056
+Santander,2023T4,Indústrias de Transformação,33740898913.47,347181333.84,1.029
+Santander,2023T4,Industrias Extrativas,6358425766.81,6360846.65,0.1
+Santander,2023T4,Outros,34564136901.39,601196851.32,1.739
+Santander,2023T4,Serviços Industriais de Utilidade Pública,1464917012.25,6611499.81,0.451
+Santander,2023T4,"Transporte, Armazenagem e Correio",9670454191.65,119725781.99,1.238
+Banco do Brasil,2023T4,"Administração Pública, Defesa e Seguridade Social",59020631530.43,222934.23,0.0
+Banco do Brasil,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5288442119.55,107759761.58,2.038
+Banco do Brasil,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",85040348399.86,2798281565.65,3.291
+Banco do Brasil,2023T4,Construção,11315700443.73,314453586.2,2.779
+Banco do Brasil,2023T4,Indústrias de Transformação,74895713202.78,878715627.38,1.173
+Banco do Brasil,2023T4,Industrias Extrativas,4284999222.47,80517637.06,1.879
+Banco do Brasil,2023T4,Outros,41430814436.42,859700127.95,2.075
+Banco do Brasil,2023T4,Serviços Industriais de Utilidade Pública,14447898508.96,31798982.79,0.22
+Banco do Brasil,2023T4,"Transporte, Armazenagem e Correio",14942918425.81,161395646.26,1.08
+Caixa,2023T4,"Administração Pública, Defesa e Seguridade Social",62656122590.17,1091258.02,0.002
+Caixa,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2781422003.14,67037521.19,2.41
+Caixa,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",39008150238.56,1486387391.67,3.81
+Caixa,2023T4,Construção,25417429607.3,354805303.72,1.396
+Caixa,2023T4,Indústrias de Transformação,19113671560.86,370280429.9,1.937
+Caixa,2023T4,Industrias Extrativas,349269830.24,7167292.62,2.052
+Caixa,2023T4,Outros,32216513374.35,677693028.07,2.104
+Caixa,2023T4,Serviços Industriais de Utilidade Pública,28553427723.28,8418573.79,0.029
+Caixa,2023T4,"Transporte, Armazenagem e Correio",11414033431.14,106850231.94,0.936
+Banco Sicoob,2023T4,"Administração Pública, Defesa e Seguridade Social",136868.67,0.0,0.0
+Banco Sicoob,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",139615180.53,930219.79,0.666
+Banco Sicoob,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",2582364948.23,24892037.36,0.964
+Banco Sicoob,2023T4,Construção,410785887.36,5192625.96,1.264
+Banco Sicoob,2023T4,Indústrias de Transformação,821079953.52,6451563.91,0.786
+Banco Sicoob,2023T4,Industrias Extrativas,23559819.42,191851.48,0.814
+Banco Sicoob,2023T4,Outros,2503001886.62,17554575.68,0.701
+Banco Sicoob,2023T4,Serviços Industriais de Utilidade Pública,30145931.66,215826.16,0.716
+Banco Sicoob,2023T4,"Transporte, Armazenagem e Correio",657296038.54,4793129.6,0.729
+Inter,2023T4,"Administração Pública, Defesa e Seguridade Social",1730.77,0.0,0.0
+Inter,2023T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",87578443.53,187035.88,0.214
+Inter,2023T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",1428788264.78,19877786.13,1.391
+Inter,2023T4,Construção,1737721646.97,5517549.57,0.318
+Inter,2023T4,Indústrias de Transformação,794523690.94,6640899.4,0.836
+Inter,2023T4,Industrias Extrativas,367940263.75,44662.25,0.012
+Inter,2023T4,Outros,2151958417.81,30914209.29,1.437
+Inter,2023T4,Serviços Industriais de Utilidade Pública,9408880.34,120410.69,1.28
+Inter,2023T4,"Transporte, Armazenagem e Correio",105539975.65,2853020.99,2.703
+SFN (soma IF.data),2024T1,"Administração Pública, Defesa e Seguridade Social",185531785678.54,3043239.94,0.002
+SFN (soma IF.data),2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",48411169182.43,534720735.19,1.105
+SFN (soma IF.data),2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",514743817345.03,15309299417.08,2.974
+SFN (soma IF.data),2024T1,Construção,118965621204.14,2100724901.01,1.766
+SFN (soma IF.data),2024T1,Indústrias de Transformação,425561948645.52,4755409271.38,1.117
+SFN (soma IF.data),2024T1,Industrias Extrativas,29408937229.63,89306691.68,0.304
+SFN (soma IF.data),2024T1,Outros,412997933250.42,7062465221.2,1.71
+SFN (soma IF.data),2024T1,Serviços Industriais de Utilidade Pública,217754236610.35,140376730.29,0.064
+SFN (soma IF.data),2024T1,"Transporte, Armazenagem e Correio",222429084314.97,1790149089.37,0.805
+Banco Sicredi,2024T1,"Administração Pública, Defesa e Seguridade Social",8614.02,0.0,0.0
+Banco Sicredi,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",329739931.47,8121.66,0.002
+Banco Sicredi,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",2228631338.67,398382.33,0.018
+Banco Sicredi,2024T1,Construção,415073618.28,78893.54,0.019
+Banco Sicredi,2024T1,Indústrias de Transformação,1316063432.2,139631.89,0.011
+Banco Sicredi,2024T1,Industrias Extrativas,24933038.38,0.0,0.0
+Banco Sicredi,2024T1,Outros,1191189542.83,234698.24,0.02
+Banco Sicredi,2024T1,Serviços Industriais de Utilidade Pública,37949325.17,1964.57,0.005
+Banco Sicredi,2024T1,"Transporte, Armazenagem e Correio",736480229.79,80060.35,0.011
+Nubank,2024T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2197876.56,0.0,0.0
+Nubank,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",236800960.84,0.0,0.0
+Nubank,2024T1,Construção,44994489.13,0.0,0.0
+Nubank,2024T1,Indústrias de Transformação,64472602.55,0.0,0.0
+Nubank,2024T1,Industrias Extrativas,57514.85,0.0,0.0
+Nubank,2024T1,Outros,435582310.96,0.0,0.0
+Nubank,2024T1,Serviços Industriais de Utilidade Pública,1105239.96,0.0,0.0
+Nubank,2024T1,"Transporte, Armazenagem e Correio",41364749.12,0.0,0.0
+BNDES,2024T1,"Administração Pública, Defesa e Seguridade Social",39886941639.4,0.0,0.0
+BNDES,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",641035633.0,185.91,0.0
+BNDES,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",2480033938.84,177529.59,0.007
+BNDES,2024T1,Construção,342556705.23,0.0,0.0
+BNDES,2024T1,Indústrias de Transformação,26021286280.34,120700.09,0.0
+BNDES,2024T1,Industrias Extrativas,1196292909.3,0.0,0.0
+BNDES,2024T1,Outros,18619539945.6,91668198.26,0.492
+BNDES,2024T1,Serviços Industriais de Utilidade Pública,140169029345.69,0.0,0.0
+BNDES,2024T1,"Transporte, Armazenagem e Correio",47834700228.83,0.0,0.0
+Bradesco,2024T1,"Administração Pública, Defesa e Seguridade Social",12186878.21,61655.36,0.506
+Bradesco,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4461852134.34,72165017.25,1.617
+Bradesco,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",72057325754.75,2918861912.6,4.051
+Bradesco,2024T1,Construção,16798901468.01,292306494.84,1.74
+Bradesco,2024T1,Indústrias de Transformação,51319295735.46,598899610.66,1.167
+Bradesco,2024T1,Industrias Extrativas,3155275363.54,8880454.48,0.281
+Bradesco,2024T1,Outros,56606361721.66,1227435973.1,2.168
+Bradesco,2024T1,Serviços Industriais de Utilidade Pública,5090079591.19,22616056.51,0.444
+Bradesco,2024T1,"Transporte, Armazenagem e Correio",23839752247.75,355342423.93,1.491
+Itaú Unibanco,2024T1,"Administração Pública, Defesa e Seguridade Social",2582850024.14,0.0,0.0
+Itaú Unibanco,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",8191781197.44,44247609.49,0.54
+Itaú Unibanco,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",66825045904.62,1424878106.8,2.132
+Itaú Unibanco,2024T1,Construção,13058598539.0,166080074.99,1.272
+Itaú Unibanco,2024T1,Indústrias de Transformação,56747164843.77,406578851.25,0.716
+Itaú Unibanco,2024T1,Industrias Extrativas,1460486031.41,40710263.73,2.787
+Itaú Unibanco,2024T1,Outros,50526319980.12,824203263.86,1.631
+Itaú Unibanco,2024T1,Serviços Industriais de Utilidade Pública,4827457271.87,14599382.36,0.302
+Itaú Unibanco,2024T1,"Transporte, Armazenagem e Correio",26132354155.67,117024365.19,0.448
+Santander,2024T1,"Administração Pública, Defesa e Seguridade Social",2249064272.08,55409.65,0.002
+Santander,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2746171206.25,26136834.8,0.952
+Santander,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",44765150659.41,1434290609.71,3.204
+Santander,2024T1,Construção,5768990968.97,151033793.88,2.618
+Santander,2024T1,Indústrias de Transformação,33650086430.63,368068755.83,1.094
+Santander,2024T1,Industrias Extrativas,6472383503.9,7048126.95,0.109
+Santander,2024T1,Outros,34971272260.93,710040943.39,2.03
+Santander,2024T1,Serviços Industriais de Utilidade Pública,1706408224.0,7448099.99,0.436
+Santander,2024T1,"Transporte, Armazenagem e Correio",8722552214.57,189640563.44,2.174
+Banco do Brasil,2024T1,"Administração Pública, Defesa e Seguridade Social",61080503168.44,285571.25,0.0
+Banco do Brasil,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5246346487.9,131369637.33,2.504
+Banco do Brasil,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",84525986029.26,2079831855.58,2.461
+Banco do Brasil,2024T1,Construção,11760186268.38,352356537.89,2.996
+Banco do Brasil,2024T1,Indústrias de Transformação,74607142987.42,1278236786.6,1.713
+Banco do Brasil,2024T1,Industrias Extrativas,6639494240.47,10067197.42,0.152
+Banco do Brasil,2024T1,Outros,42358542513.19,944458604.52,2.23
+Banco do Brasil,2024T1,Serviços Industriais de Utilidade Pública,14337388633.69,33403672.85,0.233
+Banco do Brasil,2024T1,"Transporte, Armazenagem e Correio",15413565917.75,233312839.23,1.514
+Caixa,2024T1,"Administração Pública, Defesa e Seguridade Social",64610326106.12,1607648.44,0.002
+Caixa,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2815724481.21,110923354.44,3.939
+Caixa,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",38731939106.0,1652335365.69,4.266
+Caixa,2024T1,Construção,26632124770.14,535904673.76,2.012
+Caixa,2024T1,Indústrias de Transformação,18335484418.41,595950964.86,3.25
+Caixa,2024T1,Industrias Extrativas,372539882.4,10005543.03,2.686
+Caixa,2024T1,Outros,32647966286.74,1191020463.02,3.648
+Caixa,2024T1,Serviços Industriais de Utilidade Pública,28345895441.55,15933833.65,0.056
+Caixa,2024T1,"Transporte, Armazenagem e Correio",11613600110.36,197139153.69,1.697
+Banco Sicoob,2024T1,"Administração Pública, Defesa e Seguridade Social",96733.04,0.0,0.0
+Banco Sicoob,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",151087380.43,896369.59,0.593
+Banco Sicoob,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",2587618111.68,33002903.55,1.275
+Banco Sicoob,2024T1,Construção,462092487.07,7697263.66,1.666
+Banco Sicoob,2024T1,Indústrias de Transformação,860151727.63,9293935.89,1.08
+Banco Sicoob,2024T1,Industrias Extrativas,21831996.87,219216.1,1.004
+Banco Sicoob,2024T1,Outros,2626465718.11,22381627.36,0.852
+Banco Sicoob,2024T1,Serviços Industriais de Utilidade Pública,32038920.08,239517.65,0.748
+Banco Sicoob,2024T1,"Transporte, Armazenagem e Correio",768511729.53,6191362.68,0.806
+Inter,2024T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2024T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",102827349.58,172633.26,0.168
+Inter,2024T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1337744819.7,19449488.74,1.454
+Inter,2024T1,Construção,1736801158.51,6326787.1,0.364
+Inter,2024T1,Indústrias de Transformação,920451954.03,5826208.57,0.633
+Inter,2024T1,Industrias Extrativas,305766514.93,94756.59,0.031
+Inter,2024T1,Outros,1825102077.42,32137306.56,1.761
+Inter,2024T1,Serviços Industriais de Utilidade Pública,11830389.16,120355.87,1.017
+Inter,2024T1,"Transporte, Armazenagem e Correio",120067277.82,3185817.61,2.653
+SFN (soma IF.data),2024T2,"Administração Pública, Defesa e Seguridade Social",193530367821.14,28231310.25,0.015
+SFN (soma IF.data),2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",49648481412.73,667466566.94,1.344
+SFN (soma IF.data),2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",522569955187.51,15323952573.61,2.932
+SFN (soma IF.data),2024T2,Construção,123926430565.26,2518159707.39,2.032
+SFN (soma IF.data),2024T2,Indústrias de Transformação,445774216527.61,5195645704.16,1.166
+SFN (soma IF.data),2024T2,Industrias Extrativas,26111128737.45,91439003.32,0.35
+SFN (soma IF.data),2024T2,Outros,422308682006.13,8137061438.96,1.927
+SFN (soma IF.data),2024T2,Serviços Industriais de Utilidade Pública,220933202337.3,187996083.56,0.085
+SFN (soma IF.data),2024T2,"Transporte, Armazenagem e Correio",229925358201.68,2055036216.66,0.894
+Banco Sicredi,2024T2,"Administração Pública, Defesa e Seguridade Social",8035.65,0.0,0.0
+Banco Sicredi,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",342084337.87,12515.5,0.004
+Banco Sicredi,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2492289486.92,599025.15,0.024
+Banco Sicredi,2024T2,Construção,437234657.27,93772.45,0.021
+Banco Sicredi,2024T2,Indústrias de Transformação,1445778485.72,505616.49,0.035
+Banco Sicredi,2024T2,Industrias Extrativas,24088200.77,1214.57,0.005
+Banco Sicredi,2024T2,Outros,1247103024.6,289237.14,0.023
+Banco Sicredi,2024T2,Serviços Industriais de Utilidade Pública,43031436.78,2027.21,0.005
+Banco Sicredi,2024T2,"Transporte, Armazenagem e Correio",841861587.88,106133.7,0.013
+Nubank,2024T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Nubank,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3050225.54,0.0,0.0
+Nubank,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",324886305.04,0.0,0.0
+Nubank,2024T2,Construção,62714516.27,0.0,0.0
+Nubank,2024T2,Indústrias de Transformação,87106371.91,0.0,0.0
+Nubank,2024T2,Industrias Extrativas,62071.18,0.0,0.0
+Nubank,2024T2,Outros,589730139.03,0.0,0.0
+Nubank,2024T2,Serviços Industriais de Utilidade Pública,1612443.43,0.0,0.0
+Nubank,2024T2,"Transporte, Armazenagem e Correio",58444174.88,0.0,0.0
+BNDES,2024T2,"Administração Pública, Defesa e Seguridade Social",40015711625.54,0.0,0.0
+BNDES,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",629709396.21,0.0,0.0
+BNDES,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2700904044.64,127328.64,0.005
+BNDES,2024T2,Construção,272135765.19,0.0,0.0
+BNDES,2024T2,Indústrias de Transformação,27619602315.4,767090.58,0.003
+BNDES,2024T2,Industrias Extrativas,1151926552.88,0.0,0.0
+BNDES,2024T2,Outros,18172287518.49,92622998.5,0.51
+BNDES,2024T2,Serviços Industriais de Utilidade Pública,142048034680.63,0.0,0.0
+BNDES,2024T2,"Transporte, Armazenagem e Correio",48970166688.95,0.0,0.0
+Bradesco,2024T2,"Administração Pública, Defesa e Seguridade Social",11948344.04,98488.15,0.824
+Bradesco,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4626700316.16,72751561.88,1.572
+Bradesco,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",69403219261.74,1609343083.96,2.319
+Bradesco,2024T2,Construção,17932115419.01,264431447.34,1.475
+Bradesco,2024T2,Indústrias de Transformação,52538480212.0,565165278.2,1.076
+Bradesco,2024T2,Industrias Extrativas,3360807974.36,6864578.19,0.204
+Bradesco,2024T2,Outros,57789899302.81,946018067.55,1.637
+Bradesco,2024T2,Serviços Industriais de Utilidade Pública,5142877411.91,18164657.43,0.353
+Bradesco,2024T2,"Transporte, Armazenagem e Correio",24746642323.28,334077175.37,1.35
+Itaú Unibanco,2024T2,"Administração Pública, Defesa e Seguridade Social",2521834545.95,0.0,0.0
+Itaú Unibanco,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7911475534.76,50308332.93,0.636
+Itaú Unibanco,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",70344321840.59,1455818634.12,2.07
+Itaú Unibanco,2024T2,Construção,13917619177.85,195019261.23,1.401
+Itaú Unibanco,2024T2,Indústrias de Transformação,60999786142.59,400124383.42,0.656
+Itaú Unibanco,2024T2,Industrias Extrativas,1779146891.89,37971272.57,2.134
+Itaú Unibanco,2024T2,Outros,50797541636.1,756045296.74,1.488
+Itaú Unibanco,2024T2,Serviços Industriais de Utilidade Pública,3888318958.97,15744718.34,0.405
+Itaú Unibanco,2024T2,"Transporte, Armazenagem e Correio",26781470487.41,114279457.44,0.427
+Santander,2024T2,"Administração Pública, Defesa e Seguridade Social",2205233070.4,329991.59,0.015
+Santander,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2937571854.28,23837124.57,0.811
+Santander,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",44894724783.07,1583370634.94,3.527
+Santander,2024T2,Construção,6083642954.16,168781067.03,2.774
+Santander,2024T2,Indústrias de Transformação,34166756368.77,370190687.35,1.083
+Santander,2024T2,Industrias Extrativas,6909952113.27,2485737.59,0.036
+Santander,2024T2,Outros,33460980414.34,728687496.8,2.178
+Santander,2024T2,Serviços Industriais de Utilidade Pública,2062286087.4,13202817.47,0.64
+Santander,2024T2,"Transporte, Armazenagem e Correio",8878337588.74,171285008.92,1.929
+Banco do Brasil,2024T2,"Administração Pública, Defesa e Seguridade Social",66246800414.06,393509.24,0.001
+Banco do Brasil,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5404881803.92,158506223.0,2.933
+Banco do Brasil,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",87975085573.97,2193740505.36,2.494
+Banco do Brasil,2024T2,Construção,12389646391.63,340855015.26,2.751
+Banco do Brasil,2024T2,Indústrias de Transformação,81037878264.64,1382757428.47,1.706
+Banco do Brasil,2024T2,Industrias Extrativas,2941754957.8,7926122.21,0.269
+Banco do Brasil,2024T2,Outros,42181330003.42,1022675226.57,2.424
+Banco do Brasil,2024T2,Serviços Industriais de Utilidade Pública,13963819984.49,33683030.77,0.241
+Banco do Brasil,2024T2,"Transporte, Armazenagem e Correio",16482354466.36,248765944.2,1.509
+Caixa,2024T2,"Administração Pública, Defesa e Seguridade Social",66065135136.88,25955460.36,0.039
+Caixa,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2948603417.02,139592330.61,4.734
+Caixa,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",38705244155.2,3174588923.81,8.202
+Caixa,2024T2,Construção,27731381678.73,926936676.86,3.343
+Caixa,2024T2,Indústrias de Transformação,18573063935.55,1021628204.43,5.501
+Caixa,2024T2,Industrias Extrativas,360312755.42,10841716.22,3.009
+Caixa,2024T2,Outros,32792442505.77,2392939168.87,7.297
+Caixa,2024T2,Serviços Industriais de Utilidade Pública,28446799750.03,38712748.46,0.136
+Caixa,2024T2,"Transporte, Armazenagem e Correio",11753727484.87,394806766.81,3.359
+Banco Sicoob,2024T2,"Administração Pública, Defesa e Seguridade Social",109463.81,0.0,0.0
+Banco Sicoob,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",223422344.61,1060934.44,0.475
+Banco Sicoob,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2881834839.62,32276378.25,1.12
+Banco Sicoob,2024T2,Construção,511679151.07,7059402.38,1.38
+Banco Sicoob,2024T2,Indústrias de Transformação,1003489893.25,9079355.58,0.905
+Banco Sicoob,2024T2,Industrias Extrativas,22988268.56,257501.99,1.12
+Banco Sicoob,2024T2,Outros,2787039290.6,20697968.31,0.743
+Banco Sicoob,2024T2,Serviços Industriais de Utilidade Pública,34291241.79,262982.45,0.767
+Banco Sicoob,2024T2,"Transporte, Armazenagem e Correio",872695836.52,6150968.93,0.705
+Inter,2024T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2024T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",104967435.0,140412.92,0.134
+Inter,2024T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1415383065.74,20082327.75,1.419
+Inter,2024T2,Construção,1508797690.97,7229411.47,0.479
+Inter,2024T2,Indústrias de Transformação,1411069199.35,5359225.77,0.38
+Inter,2024T2,Industrias Extrativas,353606218.55,101497.66,0.029
+Inter,2024T2,Outros,2325871266.39,33996569.06,1.462
+Inter,2024T2,Serviços Industriais de Utilidade Pública,11374821.37,88406.09,0.777
+Inter,2024T2,"Transporte, Armazenagem e Correio",136173715.26,3611406.62,2.652
+SFN (soma IF.data),2024T3,"Administração Pública, Defesa e Seguridade Social",202171416196.51,4446765.77,0.002
+SFN (soma IF.data),2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",48471387983.29,523410163.87,1.08
+SFN (soma IF.data),2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",523845116078.09,11639686021.32,2.222
+SFN (soma IF.data),2024T3,Construção,127048171316.54,2006947284.12,1.58
+SFN (soma IF.data),2024T3,Indústrias de Transformação,447104309215.47,4537687100.02,1.015
+SFN (soma IF.data),2024T3,Industrias Extrativas,31483913725.97,98230899.06,0.312
+SFN (soma IF.data),2024T3,Outros,445882550915.08,6777879132.81,1.52
+SFN (soma IF.data),2024T3,Serviços Industriais de Utilidade Pública,222347574044.43,394102639.26,0.177
+SFN (soma IF.data),2024T3,"Transporte, Armazenagem e Correio",235136314849.39,1917943927.1,0.816
+Banco Sicredi,2024T3,"Administração Pública, Defesa e Seguridade Social",28223.54,0.0,0.0
+Banco Sicredi,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",366018979.08,30884.92,0.008
+Banco Sicredi,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",3049345911.75,584564.93,0.019
+Banco Sicredi,2024T3,Construção,519659404.09,98023.33,0.019
+Banco Sicredi,2024T3,Indústrias de Transformação,1667703209.06,220817.04,0.013
+Banco Sicredi,2024T3,Industrias Extrativas,25968915.23,250.26,0.001
+Banco Sicredi,2024T3,Outros,1455879823.2,284220.18,0.02
+Banco Sicredi,2024T3,Serviços Industriais de Utilidade Pública,76886729.98,3254.97,0.004
+Banco Sicredi,2024T3,"Transporte, Armazenagem e Correio",1044535316.03,110605.45,0.011
+Nubank,2024T3,"Administração Pública, Defesa e Seguridade Social",433.85,0.0,0.0
+Nubank,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3932419.33,0.0,0.0
+Nubank,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",428642660.9,0.0,0.0
+Nubank,2024T3,Construção,86624978.36,0.0,0.0
+Nubank,2024T3,Indústrias de Transformação,116905381.68,0.0,0.0
+Nubank,2024T3,Industrias Extrativas,109636.12,0.0,0.0
+Nubank,2024T3,Outros,769295718.37,0.0,0.0
+Nubank,2024T3,Serviços Industriais de Utilidade Pública,2168427.71,0.0,0.0
+Nubank,2024T3,"Transporte, Armazenagem e Correio",80396405.39,0.0,0.0
+BNDES,2024T3,"Administração Pública, Defesa e Seguridade Social",39606160844.98,0.0,0.0
+BNDES,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",616578105.9,0.0,0.0
+BNDES,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",2682305549.82,0.0,0.0
+BNDES,2024T3,Construção,267716853.05,0.0,0.0
+BNDES,2024T3,Indústrias de Transformação,28955845765.08,483687.59,0.002
+BNDES,2024T3,Industrias Extrativas,1099044760.72,0.0,0.0
+BNDES,2024T3,Outros,17580346790.32,118265174.05,0.673
+BNDES,2024T3,Serviços Industriais de Utilidade Pública,142472635377.51,0.0,0.0
+BNDES,2024T3,"Transporte, Armazenagem e Correio",49121867158.43,0.0,0.0
+Bradesco,2024T3,"Administração Pública, Defesa e Seguridade Social",12652935.73,182402.95,1.442
+Bradesco,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4088688658.22,53639824.83,1.312
+Bradesco,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",73689423036.5,1558583744.49,2.115
+Bradesco,2024T3,Construção,19294093178.17,244673163.28,1.268
+Bradesco,2024T3,Indústrias de Transformação,56052393345.29,459947027.66,0.821
+Bradesco,2024T3,Industrias Extrativas,3480877522.67,6605862.02,0.19
+Bradesco,2024T3,Outros,58945657104.87,954963721.79,1.62
+Bradesco,2024T3,Serviços Industriais de Utilidade Pública,7517632588.29,15766661.83,0.21
+Bradesco,2024T3,"Transporte, Armazenagem e Correio",25600307821.87,340735010.93,1.331
+Itaú Unibanco,2024T3,"Administração Pública, Defesa e Seguridade Social",2873152997.36,0.0,0.0
+Itaú Unibanco,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7687507607.96,17309416.47,0.225
+Itaú Unibanco,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",68044908668.37,1408031984.7,2.069
+Itaú Unibanco,2024T3,Construção,14520573532.96,139615408.14,0.962
+Itaú Unibanco,2024T3,Indústrias de Transformação,61425689262.62,358272238.34,0.583
+Itaú Unibanco,2024T3,Industrias Extrativas,1835096216.26,38216200.62,2.083
+Itaú Unibanco,2024T3,Outros,53047550880.97,722151701.98,1.361
+Itaú Unibanco,2024T3,Serviços Industriais de Utilidade Pública,3194604910.83,7165139.56,0.224
+Itaú Unibanco,2024T3,"Transporte, Armazenagem e Correio",26159579648.67,112855104.62,0.431
+Santander,2024T3,"Administração Pública, Defesa e Seguridade Social",2586359194.17,349859.12,0.014
+Santander,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2684547901.52,15082759.82,0.562
+Santander,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",40916804011.4,1679539511.88,4.105
+Santander,2024T3,Construção,6187342792.73,170541958.57,2.756
+Santander,2024T3,Indústrias de Transformação,32602599967.16,370406867.23,1.136
+Santander,2024T3,Industrias Extrativas,6916128929.46,3526988.7,0.051
+Santander,2024T3,Outros,33453881352.09,775042325.62,2.317
+Santander,2024T3,Serviços Industriais de Utilidade Pública,2050968278.99,15086335.09,0.736
+Santander,2024T3,"Transporte, Armazenagem e Correio",8737482435.29,215900913.27,2.471
+Banco do Brasil,2024T3,"Administração Pública, Defesa e Seguridade Social",71387705468.89,448534.46,0.001
+Banco do Brasil,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5357437288.15,113686739.55,2.122
+Banco do Brasil,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",87063772606.4,2445572300.53,2.809
+Banco do Brasil,2024T3,Construção,12860797770.45,344319297.59,2.677
+Banco do Brasil,2024T3,Indústrias de Transformação,77829625718.93,1214564323.51,1.561
+Banco do Brasil,2024T3,Industrias Extrativas,2679530129.93,8631754.45,0.322
+Banco do Brasil,2024T3,Outros,47278997292.53,971096730.58,2.054
+Banco do Brasil,2024T3,Serviços Industriais de Utilidade Pública,12260087145.37,19953770.13,0.163
+Banco do Brasil,2024T3,"Transporte, Armazenagem e Correio",16803746860.59,272068129.99,1.619
+Caixa,2024T3,"Administração Pública, Defesa e Seguridade Social",68591716365.12,2754744.0,0.004
+Caixa,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3032466997.16,98459424.48,3.247
+Caixa,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",39158644835.83,1317929132.56,3.366
+Caixa,2024T3,Construção,25777007110.72,476250174.99,1.848
+Caixa,2024T3,Indústrias de Transformação,19193525894.13,505794808.2,2.635
+Caixa,2024T3,Industrias Extrativas,399473030.19,3321992.59,0.832
+Caixa,2024T3,Outros,35204300659.64,953387908.63,2.708
+Caixa,2024T3,Serviços Industriais de Utilidade Pública,28552350704.88,23983595.55,0.084
+Caixa,2024T3,"Transporte, Armazenagem e Correio",12050751243.99,190393822.6,1.58
+Banco Sicoob,2024T3,"Administração Pública, Defesa e Seguridade Social",124793.17,0.0,0.0
+Banco Sicoob,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",234744511.8,1138531.61,0.485
+Banco Sicoob,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",3109685326.78,30997718.77,0.997
+Banco Sicoob,2024T3,Construção,532457904.11,6846009.71,1.286
+Banco Sicoob,2024T3,Indústrias de Transformação,1166652037.98,8444301.83,0.724
+Banco Sicoob,2024T3,Industrias Extrativas,31651592.78,146026.03,0.461
+Banco Sicoob,2024T3,Outros,3062261835.68,20076503.08,0.656
+Banco Sicoob,2024T3,Serviços Industriais de Utilidade Pública,40295412.87,178873.13,0.444
+Banco Sicoob,2024T3,"Transporte, Armazenagem e Correio",965780032.43,5332734.44,0.552
+Inter,2024T3,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2024T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",56273873.93,154182.99,0.274
+Inter,2024T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",1267524286.08,21299271.1,1.68
+Inter,2024T3,Construção,1515784176.71,11778866.85,0.777
+Inter,2024T3,Indústrias de Transformação,931139066.57,11774421.54,1.265
+Inter,2024T3,Industrias Extrativas,415811228.91,97953.55,0.024
+Inter,2024T3,Outros,2798198172.92,41738068.81,1.492
+Inter,2024T3,Serviços Industriais de Utilidade Pública,15141173.56,115426.96,0.762
+Inter,2024T3,"Transporte, Armazenagem e Correio",156917477.56,2949415.57,1.88
+SFN (soma IF.data),2024T4,"Administração Pública, Defesa e Seguridade Social",213954282899.52,10401599.32,0.005
+SFN (soma IF.data),2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",55591794619.19,648346643.14,1.166
+SFN (soma IF.data),2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",574559760589.93,13970835790.8,2.432
+SFN (soma IF.data),2024T4,Construção,135278343235.87,2196723860.18,1.624
+SFN (soma IF.data),2024T4,Indústrias de Transformação,512325021004.37,4556791804.82,0.889
+SFN (soma IF.data),2024T4,Industrias Extrativas,57320248651.89,72244942.55,0.126
+SFN (soma IF.data),2024T4,Outros,560506075269.6,7954852562.01,1.419
+SFN (soma IF.data),2024T4,Serviços Industriais de Utilidade Pública,239691753117.88,421551559.22,0.176
+SFN (soma IF.data),2024T4,"Transporte, Armazenagem e Correio",260931148216.95,2207751061.75,0.846
+Banco Sicredi,2024T4,"Administração Pública, Defesa e Seguridade Social",3687.4,0.0,0.0
+Banco Sicredi,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",412670194.89,34415.81,0.008
+Banco Sicredi,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",3272721625.46,593228.15,0.018
+Banco Sicredi,2024T4,Construção,556337180.86,111679.8,0.02
+Banco Sicredi,2024T4,Indústrias de Transformação,2029806032.31,209357.9,0.01
+Banco Sicredi,2024T4,Industrias Extrativas,26494641.81,544.85,0.002
+Banco Sicredi,2024T4,Outros,1487144288.04,342108.87,0.023
+Banco Sicredi,2024T4,Serviços Industriais de Utilidade Pública,83486133.57,2068.12,0.002
+Banco Sicredi,2024T4,"Transporte, Armazenagem e Correio",1128723841.65,136224.09,0.012
+Nubank,2024T4,"Administração Pública, Defesa e Seguridade Social",666.31,0.0,0.0
+Nubank,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5076852.18,0.0,0.0
+Nubank,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",534479660.2,0.0,0.0
+Nubank,2024T4,Construção,109220419.44,0.0,0.0
+Nubank,2024T4,Indústrias de Transformação,145534291.93,0.0,0.0
+Nubank,2024T4,Industrias Extrativas,201992.93,0.0,0.0
+Nubank,2024T4,Outros,969227918.45,0.0,0.0
+Nubank,2024T4,Serviços Industriais de Utilidade Pública,2811080.69,0.0,0.0
+Nubank,2024T4,"Transporte, Armazenagem e Correio",104283382.08,0.0,0.0
+BNDES,2024T4,"Administração Pública, Defesa e Seguridade Social",40338548971.08,0.0,0.0
+BNDES,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2181483474.47,11831.9,0.001
+BNDES,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",5435717679.35,239081.05,0.004
+BNDES,2024T4,Construção,330412961.12,0.0,0.0
+BNDES,2024T4,Indústrias de Transformação,38015020649.66,665334.09,0.002
+BNDES,2024T4,Industrias Extrativas,1033441379.41,0.0,0.0
+BNDES,2024T4,Outros,22304926669.9,42579474.02,0.191
+BNDES,2024T4,Serviços Industriais de Utilidade Pública,148301304879.89,0.0,0.0
+BNDES,2024T4,"Transporte, Armazenagem e Correio",56534624830.97,0.0,0.0
+Bradesco,2024T4,"Administração Pública, Defesa e Seguridade Social",12476449.32,278137.98,2.229
+Bradesco,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4528091891.85,73534384.16,1.624
+Bradesco,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",76381578609.86,1518857194.88,1.989
+Bradesco,2024T4,Construção,20675391761.34,262625660.64,1.27
+Bradesco,2024T4,Indústrias de Transformação,65051345042.16,434146766.18,0.667
+Bradesco,2024T4,Industrias Extrativas,9595920118.73,6242307.44,0.065
+Bradesco,2024T4,Outros,83351503987.42,908383081.05,1.09
+Bradesco,2024T4,Serviços Industriais de Utilidade Pública,9045194952.91,15257804.61,0.169
+Bradesco,2024T4,"Transporte, Armazenagem e Correio",29399713550.88,373143593.44,1.269
+Itaú Unibanco,2024T4,"Administração Pública, Defesa e Seguridade Social",2802836505.36,568651.21,0.02
+Itaú Unibanco,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7922468640.2,21017854.76,0.265
+Itaú Unibanco,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",77052299613.48,1966205401.78,2.552
+Itaú Unibanco,2024T4,Construção,15785735350.75,159336959.1,1.009
+Itaú Unibanco,2024T4,Indústrias de Transformação,73875165204.33,525736026.22,0.712
+Itaú Unibanco,2024T4,Industrias Extrativas,3867075135.3,4423778.48,0.114
+Itaú Unibanco,2024T4,Outros,75636093877.89,879221599.86,1.162
+Itaú Unibanco,2024T4,Serviços Industriais de Utilidade Pública,4906251269.13,11038738.27,0.225
+Itaú Unibanco,2024T4,"Transporte, Armazenagem e Correio",27652345897.51,153470581.29,0.555
+Santander,2024T4,"Administração Pública, Defesa e Seguridade Social",2514108702.79,6373.48,0.0
+Santander,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4153350678.19,43282375.39,1.042
+Santander,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",56447256705.17,1778982188.56,3.152
+Santander,2024T4,Construção,7215628396.01,177439617.36,2.459
+Santander,2024T4,Indústrias de Transformação,52762211410.55,403542793.06,0.765
+Santander,2024T4,Industrias Extrativas,10944548002.61,18322056.53,0.167
+Santander,2024T4,Outros,58019754444.3,857544174.52,1.478
+Santander,2024T4,Serviços Industriais de Utilidade Pública,5253961526.92,13981372.24,0.266
+Santander,2024T4,"Transporte, Armazenagem e Correio",12605856681.55,219604478.85,1.742
+Banco do Brasil,2024T4,"Administração Pública, Defesa e Seguridade Social",77670970627.28,673680.95,0.001
+Banco do Brasil,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7025632050.1,137864015.23,1.962
+Banco do Brasil,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",92525835458.14,2931454129.53,3.168
+Banco do Brasil,2024T4,Construção,13190346959.1,315524809.45,2.392
+Banco do Brasil,2024T4,Indústrias de Transformação,74595289100.63,1198075433.1,1.606
+Banco do Brasil,2024T4,Industrias Extrativas,15341307880.33,8489980.8,0.055
+Banco do Brasil,2024T4,Outros,50273897345.38,947285985.22,1.884
+Banco do Brasil,2024T4,Serviços Industriais de Utilidade Pública,14090786002.86,16352467.57,0.116
+Banco do Brasil,2024T4,"Transporte, Armazenagem e Correio",19307666012.97,266767369.58,1.382
+Caixa,2024T4,"Administração Pública, Defesa e Seguridade Social",71386971790.17,8308233.49,0.012
+Caixa,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3108307428.45,140170389.57,4.51
+Caixa,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",39070610140.92,2284313074.04,5.847
+Caixa,2024T4,Construção,27431590559.43,637649790.5,2.325
+Caixa,2024T4,Indústrias de Transformação,19591913861.33,610897129.72,3.118
+Caixa,2024T4,Industrias Extrativas,376341341.52,5613044.61,1.491
+Caixa,2024T4,Outros,35759779916.92,1666255449.26,4.66
+Caixa,2024T4,Serviços Industriais de Utilidade Pública,28538011983.21,23171604.01,0.081
+Caixa,2024T4,"Transporte, Armazenagem e Correio",12355575015.67,290582018.14,2.352
+Banco Sicoob,2024T4,"Administração Pública, Defesa e Seguridade Social",27298.41,0.0,0.0
+Banco Sicoob,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",295556036.73,1295462.98,0.438
+Banco Sicoob,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",3387764198.84,32440618.8,0.958
+Banco Sicoob,2024T4,Construção,553190925.21,6748335.35,1.22
+Banco Sicoob,2024T4,Indústrias de Transformação,1385107693.54,8691820.56,0.628
+Banco Sicoob,2024T4,Industrias Extrativas,32915018.92,98912.98,0.301
+Banco Sicoob,2024T4,Outros,4151315024.72,22018097.56,0.53
+Banco Sicoob,2024T4,Serviços Industriais de Utilidade Pública,65274307.21,255247.06,0.391
+Banco Sicoob,2024T4,"Transporte, Armazenagem e Correio",1081560528.73,6454823.73,0.597
+Inter,2024T4,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2024T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",23977332.41,151292.12,0.631
+Inter,2024T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",1321628565.42,22631554.42,1.712
+Inter,2024T4,Construção,1609481751.59,7169303.53,0.445
+Inter,2024T4,Indústrias de Transformação,895931964.13,5210490.28,0.582
+Inter,2024T4,Industrias Extrativas,243867079.12,8186954.85,3.357
+Inter,2024T4,Outros,2379829941.12,38523894.87,1.619
+Inter,2024T4,Serviços Industriais de Utilidade Pública,19971148.5,112868.19,0.565
+Inter,2024T4,"Transporte, Armazenagem e Correio",187148688.37,3229666.32,1.726
+SFN (soma IF.data),2025T1,"Administração Pública, Defesa e Seguridade Social",213402023162.41,23818741.34,0.011
+SFN (soma IF.data),2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",50662871878.05,743302468.09,1.467
+SFN (soma IF.data),2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",548270088876.55,16063400330.17,2.93
+SFN (soma IF.data),2025T1,Construção,138853667091.66,2756446006.32,1.985
+SFN (soma IF.data),2025T1,Indústrias de Transformação,454565618372.46,5065616296.74,1.114
+SFN (soma IF.data),2025T1,Industrias Extrativas,53794015454.05,515000453.44,0.957
+SFN (soma IF.data),2025T1,Outros,486195091149.92,9237346383.01,1.9
+SFN (soma IF.data),2025T1,Serviços Industriais de Utilidade Pública,237215414996.78,452042940.27,0.191
+SFN (soma IF.data),2025T1,"Transporte, Armazenagem e Correio",250694630078.27,2876114236.88,1.147
+Bradesco,2025T1,"Administração Pública, Defesa e Seguridade Social",12948292.12,320224.78,2.473
+Bradesco,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4959172266.78,67869516.3,1.369
+Bradesco,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",81512976379.45,1661529621.97,2.038
+Bradesco,2025T1,Construção,21920917186.42,371649322.39,1.695
+Bradesco,2025T1,Indústrias de Transformação,55831228796.2,449052755.42,0.804
+Bradesco,2025T1,Industrias Extrativas,5954614117.76,7446827.54,0.125
+Bradesco,2025T1,Outros,60203734214.55,1022499367.87,1.698
+Bradesco,2025T1,Serviços Industriais de Utilidade Pública,9062797781.41,11191536.27,0.123
+Bradesco,2025T1,"Transporte, Armazenagem e Correio",27578173212.42,418808726.69,1.519
+Itaú Unibanco,2025T1,"Administração Pública, Defesa e Seguridade Social",3384582348.83,2790250.9,0.082
+Itaú Unibanco,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",7743747542.09,23280426.18,0.301
+Itaú Unibanco,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",75493662895.92,1969403744.24,2.609
+Itaú Unibanco,2025T1,Construção,16075073060.61,157133381.39,0.977
+Itaú Unibanco,2025T1,Indústrias de Transformação,65191754225.54,536586275.35,0.823
+Itaú Unibanco,2025T1,Industrias Extrativas,2920416234.95,436646843.65,14.952
+Itaú Unibanco,2025T1,Outros,52720078031.23,901209730.63,1.709
+Itaú Unibanco,2025T1,Serviços Industriais de Utilidade Pública,4832297743.45,12377449.44,0.256
+Itaú Unibanco,2025T1,"Transporte, Armazenagem e Correio",26239453158.43,154075019.95,0.587
+Santander,2025T1,"Administração Pública, Defesa e Seguridade Social",3101041765.81,6063.5,0.0
+Santander,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2578794574.71,48779612.64,1.892
+Santander,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",42639002086.88,1958817769.06,4.594
+Santander,2025T1,Construção,6456030128.58,206204584.55,3.194
+Santander,2025T1,Indústrias de Transformação,32682532157.13,412154377.8,1.261
+Santander,2025T1,Industrias Extrativas,7576749690.07,3216064.17,0.042
+Santander,2025T1,Outros,31339008700.34,950503472.38,3.033
+Santander,2025T1,Serviços Industriais de Utilidade Pública,1860697680.75,10097115.6,0.543
+Santander,2025T1,"Transporte, Armazenagem e Correio",8132258213.03,238698138.4,2.935
+Banco do Brasil,2025T1,"Administração Pública, Defesa e Seguridade Social",74388223470.18,1001561.43,0.001
+Banco do Brasil,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5977226581.48,178739857.28,2.99
+Banco do Brasil,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",87078470348.2,4011231867.15,4.606
+Banco do Brasil,2025T1,Construção,13178123229.96,429871317.1,3.262
+Banco do Brasil,2025T1,Indústrias de Transformação,66542948037.54,1303191413.08,1.958
+Banco do Brasil,2025T1,Industrias Extrativas,18089214068.76,12351906.14,0.068
+Banco do Brasil,2025T1,Outros,45268000743.79,1238688057.66,2.736
+Banco do Brasil,2025T1,Serviços Industriais de Utilidade Pública,14837553249.95,25285314.29,0.17
+Banco do Brasil,2025T1,"Transporte, Armazenagem e Correio",17669068468.61,460232278.71,2.605
+Caixa,2025T1,"Administração Pública, Defesa e Seguridade Social",71897758309.19,8906670.83,0.012
+Caixa,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3174637967.25,87232574.82,2.748
+Caixa,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",39911899119.13,1980814724.44,4.963
+Caixa,2025T1,Construção,29026639570.89,637099066.79,2.195
+Caixa,2025T1,Indústrias de Transformação,20267065601.62,572604061.83,2.825
+Caixa,2025T1,Industrias Extrativas,384742697.83,8768481.93,2.279
+Caixa,2025T1,Outros,39194873448.14,1345719986.67,3.433
+Caixa,2025T1,Serviços Industriais de Utilidade Pública,28385899789.65,22411840.28,0.079
+Caixa,2025T1,"Transporte, Armazenagem e Correio",12675231591.35,288627920.81,2.277
+Banco Sicredi,2025T1,"Administração Pública, Defesa e Seguridade Social",3434.77,0.0,0.0
+Banco Sicredi,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",442748744.83,31174.58,0.007
+Banco Sicredi,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",3448956281.71,666490.03,0.019
+Banco Sicredi,2025T1,Construção,569890322.86,135124.47,0.024
+Banco Sicredi,2025T1,Indústrias de Transformação,2143509639.35,222458.33,0.01
+Banco Sicredi,2025T1,Industrias Extrativas,30244070.08,1393.94,0.005
+Banco Sicredi,2025T1,Outros,1536876024.78,410808.49,0.027
+Banco Sicredi,2025T1,Serviços Industriais de Utilidade Pública,94103444.05,2329.72,0.002
+Banco Sicredi,2025T1,"Transporte, Armazenagem e Correio",1135879044.62,163538.86,0.014
+Banco Sicoob,2025T1,"Administração Pública, Defesa e Seguridade Social",119852.0,29603.13,24.7
+Banco Sicoob,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",319623102.01,1596976.86,0.5
+Banco Sicoob,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",3560459738.03,40838904.49,1.147
+Banco Sicoob,2025T1,Construção,588330670.95,8812204.6,1.498
+Banco Sicoob,2025T1,Indústrias de Transformação,1934202201.21,11320066.73,0.585
+Banco Sicoob,2025T1,Industrias Extrativas,51061320.01,122151.08,0.239
+Banco Sicoob,2025T1,Outros,4366806302.05,27163089.54,0.622
+Banco Sicoob,2025T1,Serviços Industriais de Utilidade Pública,68120209.29,462718.24,0.679
+Banco Sicoob,2025T1,"Transporte, Armazenagem e Correio",1145846431.16,7827489.21,0.683
+Inter,2025T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",31410129.57,140052.56,0.446
+Inter,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1293119097.88,34769332.77,2.689
+Inter,2025T1,Construção,1655355764.99,9297234.09,0.562
+Inter,2025T1,Indústrias de Transformação,871010318.83,9525409.51,1.094
+Inter,2025T1,Industrias Extrativas,309117132.87,8185849.98,2.648
+Inter,2025T1,Outros,2458921996.91,41044429.19,1.669
+Inter,2025T1,Serviços Industriais de Utilidade Pública,33987162.35,124677.91,0.367
+Inter,2025T1,"Transporte, Armazenagem e Correio",222707963.9,3540045.76,1.59
+BNDES,2025T1,"Administração Pública, Defesa e Seguridade Social",41692824360.15,0.0,0.0
+BNDES,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2065910518.58,222.4,0.0
+BNDES,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",5676188943.61,118629.18,0.002
+BNDES,2025T1,Construção,361067770.59,0.0,0.0
+BNDES,2025T1,Indústrias de Transformação,36488507755.91,5071340.47,0.014
+BNDES,2025T1,Industrias Extrativas,967514155.57,0.0,0.0
+BNDES,2025T1,Outros,23180050456.66,42086094.23,0.182
+BNDES,2025T1,Serviços Industriais de Utilidade Pública,148841358650.71,0.0,0.0
+BNDES,2025T1,"Transporte, Armazenagem e Correio",55695499269.71,2894618.0,0.005
+Nubank,2025T1,"Administração Pública, Defesa e Seguridade Social",9622.21,0.0,0.0
+Nubank,2025T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",16656436.98,2080989.81,12.494
+Nubank,2025T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1523547470.53,150214894.0,9.86
+Nubank,2025T1,Construção,333423746.12,33441890.86,10.03
+Nubank,2025T1,Indústrias de Transformação,401957466.18,34978644.41,8.702
+Nubank,2025T1,Industrias Extrativas,934149.4,77540.37,8.301
+Nubank,2025T1,Outros,2677338856.8,214907906.54,8.027
+Nubank,2025T1,Serviços Industriais de Utilidade Pública,9440339.1,1121377.07,11.879
+Nubank,2025T1,"Transporte, Armazenagem e Correio",331916679.73,32869607.16,9.903
+SFN (soma IF.data),2025T2,"Administração Pública, Defesa e Seguridade Social",216347587892.9,18444993.47,0.009
+SFN (soma IF.data),2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",50687546645.78,841151585.38,1.659
+SFN (soma IF.data),2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",549061517020.29,17409161865.9,3.171
+SFN (soma IF.data),2025T2,Construção,144685573157.92,3327550615.53,2.3
+SFN (soma IF.data),2025T2,Indústrias de Transformação,459463550690.94,5811039551.95,1.265
+SFN (soma IF.data),2025T2,Industrias Extrativas,59355022162.73,204975321.74,0.345
+SFN (soma IF.data),2025T2,Outros,505389847413.47,9885364836.98,1.956
+SFN (soma IF.data),2025T2,Serviços Industriais de Utilidade Pública,239124546889.72,758008732.55,0.317
+SFN (soma IF.data),2025T2,"Transporte, Armazenagem e Correio",251423018095.45,3306893673.39,1.315
+Bradesco,2025T2,"Administração Pública, Defesa e Seguridade Social",889502941.93,314959.81,0.035
+Bradesco,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5126294496.51,78429908.11,1.53
+Bradesco,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",76337351729.33,1770737589.73,2.32
+Bradesco,2025T2,Construção,23623199740.22,373872390.29,1.583
+Bradesco,2025T2,Indústrias de Transformação,56896047270.97,505598583.73,0.889
+Bradesco,2025T2,Industrias Extrativas,5910313160.75,9594356.36,0.162
+Bradesco,2025T2,Outros,63268533578.35,1024302010.52,1.619
+Bradesco,2025T2,Serviços Industriais de Utilidade Pública,8748189329.86,15739499.52,0.18
+Bradesco,2025T2,"Transporte, Armazenagem e Correio",28456582981.02,454733137.89,1.598
+Itaú Unibanco,2025T2,"Administração Pública, Defesa e Seguridade Social",3449692919.47,2902905.96,0.084
+Itaú Unibanco,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6761295988.85,26263241.98,0.388
+Itaú Unibanco,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",79809495121.7,2054737385.93,2.575
+Itaú Unibanco,2025T2,Construção,16895322118.4,221974038.84,1.314
+Itaú Unibanco,2025T2,Indústrias de Transformação,74279766545.1,602584991.05,0.811
+Itaú Unibanco,2025T2,Industrias Extrativas,2303346177.63,7901924.1,0.343
+Itaú Unibanco,2025T2,Outros,54266327843.24,835187263.63,1.539
+Itaú Unibanco,2025T2,Serviços Industriais de Utilidade Pública,4223591983.81,9959473.7,0.236
+Itaú Unibanco,2025T2,"Transporte, Armazenagem e Correio",25820181517.62,163132456.66,0.632
+Santander,2025T2,"Administração Pública, Defesa e Seguridade Social",3192172143.68,123922.67,0.004
+Santander,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3343175169.76,101014054.1,3.022
+Santander,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",41721829762.13,2018648784.7,4.838
+Santander,2025T2,Construção,6627494972.76,231184657.17,3.488
+Santander,2025T2,Indústrias de Transformação,29766158455.52,408015269.59,1.371
+Santander,2025T2,Industrias Extrativas,7305117428.38,3309680.35,0.045
+Santander,2025T2,Outros,31323812745.7,1039157629.66,3.317
+Santander,2025T2,Serviços Industriais de Utilidade Pública,2039989194.02,8441371.89,0.414
+Santander,2025T2,"Transporte, Armazenagem e Correio",8467768415.83,258237844.95,3.05
+Banco do Brasil,2025T2,"Administração Pública, Defesa e Seguridade Social",74762927860.07,1553187.47,0.002
+Banco do Brasil,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6135249516.7,124119806.54,2.023
+Banco do Brasil,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",88105986389.3,3598491176.28,4.084
+Banco do Brasil,2025T2,Construção,13317131261.04,475639492.39,3.572
+Banco do Brasil,2025T2,Indústrias de Transformação,68463671181.99,1420766578.99,2.075
+Banco do Brasil,2025T2,Industrias Extrativas,23246340192.52,15782263.23,0.068
+Banco do Brasil,2025T2,Outros,48108571442.78,1149207514.16,2.389
+Banco do Brasil,2025T2,Serviços Industriais de Utilidade Pública,14751065107.85,28017235.34,0.19
+Banco do Brasil,2025T2,"Transporte, Armazenagem e Correio",15412864728.21,361032901.32,2.342
+Caixa,2025T2,"Administração Pública, Defesa e Seguridade Social",72042184693.27,12583988.05,0.017
+Caixa,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3182762360.04,115845522.6,3.64
+Caixa,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",39205055856.02,2591029122.04,6.609
+Caixa,2025T2,Construção,30207968472.41,835939141.09,2.767
+Caixa,2025T2,Indústrias de Transformação,19825798002.13,749600747.4,3.781
+Caixa,2025T2,Industrias Extrativas,385287604.1,12517429.48,3.249
+Caixa,2025T2,Outros,39096770456.29,1712579017.47,4.38
+Caixa,2025T2,Serviços Industriais de Utilidade Pública,28354829438.71,28711257.11,0.101
+Caixa,2025T2,"Transporte, Armazenagem e Correio",13003918077.8,373822264.66,2.875
+Banco Sicredi,2025T2,"Administração Pública, Defesa e Seguridade Social",3183.46,0.0,0.0
+Banco Sicredi,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",461988747.76,45020.47,0.01
+Banco Sicredi,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",3450538624.56,671102.52,0.019
+Banco Sicredi,2025T2,Construção,564777402.91,178718.98,0.032
+Banco Sicredi,2025T2,Indústrias de Transformação,2142493801.92,215711.61,0.01
+Banco Sicredi,2025T2,Industrias Extrativas,28145658.39,813.84,0.003
+Banco Sicredi,2025T2,Outros,1464065183.36,444934.09,0.03
+Banco Sicredi,2025T2,Serviços Industriais de Utilidade Pública,96354637.53,3725.1,0.004
+Banco Sicredi,2025T2,"Transporte, Armazenagem e Correio",1124794640.21,189964.92,0.017
+Banco Sicoob,2025T2,"Administração Pública, Defesa e Seguridade Social",175750.65,11186.31,6.365
+Banco Sicoob,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",332839938.54,1659319.15,0.499
+Banco Sicoob,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",3669667933.22,36941871.68,1.007
+Banco Sicoob,2025T2,Construção,594050925.91,9627441.83,1.621
+Banco Sicoob,2025T2,Indústrias de Transformação,2012959523.15,10757596.08,0.534
+Banco Sicoob,2025T2,Industrias Extrativas,69334872.61,442621.81,0.638
+Banco Sicoob,2025T2,Outros,4370007918.9,24517691.9,0.561
+Banco Sicoob,2025T2,Serviços Industriais de Utilidade Pública,69729913.31,278724.19,0.4
+Banco Sicoob,2025T2,"Transporte, Armazenagem e Correio",1165162937.32,8396531.34,0.721
+Inter,2025T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",37300520.85,225660.72,0.605
+Inter,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1466526693.05,34675236.98,2.364
+Inter,2025T2,Construção,1747443961.25,10495203.32,0.601
+Inter,2025T2,Indústrias de Transformação,814903421.73,14267516.53,1.751
+Inter,2025T2,Industrias Extrativas,212422744.08,11228819.74,5.286
+Inter,2025T2,Outros,2369907316.75,45287384.25,1.911
+Inter,2025T2,Serviços Industriais de Utilidade Pública,37137909.5,122049.4,0.329
+Inter,2025T2,"Transporte, Armazenagem e Correio",257100224.98,4954293.17,1.927
+BNDES,2025T2,"Administração Pública, Defesa e Seguridade Social",42611100945.35,0.0,0.0
+BNDES,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2096747687.66,76649.96,0.004
+BNDES,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",6342208525.73,461933.45,0.007
+BNDES,2025T2,Construção,362213621.3,0.0,0.0
+BNDES,2025T2,Indústrias de Transformação,37777111112.26,1992189.04,0.005
+BNDES,2025T2,Industrias Extrativas,902348002.05,0.0,0.0
+BNDES,2025T2,Outros,23917429592.64,43037976.37,0.18
+BNDES,2025T2,Serviços Industriais de Utilidade Pública,151222932522.22,0.0,0.0
+BNDES,2025T2,"Transporte, Armazenagem e Correio",55269082027.35,0.0,0.0
+Nubank,2025T2,"Administração Pública, Defesa e Seguridade Social",11143.43,0.0,0.0
+Nubank,2025T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",21074317.35,2725195.91,12.931
+Nubank,2025T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1888467518.98,222456084.29,11.78
+Nubank,2025T2,Construção,418092984.26,50673475.69,12.12
+Nubank,2025T2,Indústrias de Transformação,492575491.18,52922463.32,10.744
+Nubank,2025T2,Industrias Extrativas,967297.51,162831.53,16.834
+Nubank,2025T2,Outros,3222607670.08,326406644.43,10.129
+Nubank,2025T2,Serviços Industriais de Utilidade Pública,11881663.28,1700225.53,14.31
+Nubank,2025T2,"Transporte, Armazenagem e Correio",424995991.5,53177217.7,12.512
+SFN (soma IF.data),2025T3,"Administração Pública, Defesa e Seguridade Social",208229918170.29,22957557.03,0.011
+SFN (soma IF.data),2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",51159814096.38,970644947.88,1.897
+SFN (soma IF.data),2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",556500820592.35,18204364131.66,3.271
+SFN (soma IF.data),2025T3,Construção,148885713122.41,3486095143.85,2.341
+SFN (soma IF.data),2025T3,Indústrias de Transformação,471223788621.0,5851462063.99,1.242
+SFN (soma IF.data),2025T3,Industrias Extrativas,60182212805.17,138191005.48,0.23
+SFN (soma IF.data),2025T3,Outros,516441115245.38,11135686832.74,2.156
+SFN (soma IF.data),2025T3,Serviços Industriais de Utilidade Pública,243630368887.46,843221532.03,0.346
+SFN (soma IF.data),2025T3,"Transporte, Armazenagem e Correio",254077882298.48,4088066528.32,1.609
+Bradesco,2025T3,"Administração Pública, Defesa e Seguridade Social",895021088.6,358224.87,0.04
+Bradesco,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",4877298039.92,81329195.33,1.668
+Bradesco,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",80364436806.53,1774654390.84,2.208
+Bradesco,2025T3,Construção,25368416258.86,405381257.21,1.598
+Bradesco,2025T3,Indústrias de Transformação,58256116994.04,472642860.2,0.811
+Bradesco,2025T3,Industrias Extrativas,6170631359.0,11610419.68,0.188
+Bradesco,2025T3,Outros,64616821370.94,1298414123.28,2.009
+Bradesco,2025T3,Serviços Industriais de Utilidade Pública,9353090530.42,17651359.54,0.189
+Bradesco,2025T3,"Transporte, Armazenagem e Correio",29466655650.51,465448566.43,1.58
+Itaú Unibanco,2025T3,"Administração Pública, Defesa e Seguridade Social",3374162845.26,195390.95,0.006
+Itaú Unibanco,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6464817431.12,18887760.26,0.292
+Itaú Unibanco,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",80028857602.63,2210069510.24,2.762
+Itaú Unibanco,2025T3,Construção,17344677883.6,168020870.32,0.969
+Itaú Unibanco,2025T3,Indústrias de Transformação,81197499289.92,641271929.85,0.79
+Itaú Unibanco,2025T3,Industrias Extrativas,3779693707.64,8175871.08,0.216
+Itaú Unibanco,2025T3,Outros,59556014085.49,903208132.4,1.517
+Itaú Unibanco,2025T3,Serviços Industriais de Utilidade Pública,4501351593.87,9921539.56,0.22
+Itaú Unibanco,2025T3,"Transporte, Armazenagem e Correio",25144258092.67,188797727.49,0.751
+Santander,2025T3,"Administração Pública, Defesa e Seguridade Social",3141008277.9,166150.37,0.005
+Santander,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3344535032.88,86843129.61,2.597
+Santander,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",43897657210.2,2147368243.55,4.892
+Santander,2025T3,Construção,6964052776.9,263924038.65,3.79
+Santander,2025T3,Indústrias de Transformação,32389998966.29,446796308.82,1.379
+Santander,2025T3,Industrias Extrativas,7044885027.87,3839838.54,0.055
+Santander,2025T3,Outros,31850196108.92,1092187195.64,3.429
+Santander,2025T3,Serviços Industriais de Utilidade Pública,1933194031.2,10403252.13,0.538
+Santander,2025T3,"Transporte, Armazenagem e Correio",8988619860.48,519203258.79,5.776
+Banco do Brasil,2025T3,"Administração Pública, Defesa e Seguridade Social",75408964282.75,765733.04,0.001
+Banco do Brasil,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6373482225.04,203337149.66,3.19
+Banco do Brasil,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",85461866437.9,3305716066.09,3.868
+Banco do Brasil,2025T3,Construção,13138844608.2,468802976.88,3.568
+Banco do Brasil,2025T3,Indústrias de Transformação,65278080661.15,1314563852.38,2.014
+Banco do Brasil,2025T3,Industrias Extrativas,23354203141.42,14238250.44,0.061
+Banco do Brasil,2025T3,Outros,47136872532.33,1020732108.84,2.165
+Banco do Brasil,2025T3,Serviços Industriais de Utilidade Pública,14596451030.29,26092751.28,0.179
+Banco do Brasil,2025T3,"Transporte, Armazenagem e Correio",14955359339.43,382846010.51,2.56
+Caixa,2025T3,"Administração Pública, Defesa e Seguridade Social",72745258723.95,11624033.49,0.016
+Caixa,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3547613402.33,136939051.42,3.86
+Caixa,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",40728398906.0,3076046428.28,7.553
+Caixa,2025T3,Construção,31796487762.13,978316142.49,3.077
+Caixa,2025T3,Indústrias de Transformação,20779248771.2,864917027.68,4.162
+Caixa,2025T3,Industrias Extrativas,359354814.55,11982546.96,3.334
+Caixa,2025T3,Outros,38201932913.26,1957243301.6,5.123
+Caixa,2025T3,Serviços Industriais de Utilidade Pública,29237849273.48,34657578.54,0.119
+Caixa,2025T3,"Transporte, Armazenagem e Correio",13439017121.27,446235937.09,3.32
+Banco Sicredi,2025T3,"Administração Pública, Defesa e Seguridade Social",2933.2,0.0,0.0
+Banco Sicredi,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",481348564.23,47180.8,0.01
+Banco Sicredi,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",3443586152.72,640536.67,0.019
+Banco Sicredi,2025T3,Construção,544218624.83,150962.03,0.028
+Banco Sicredi,2025T3,Indústrias de Transformação,2203279254.22,205914.72,0.009
+Banco Sicredi,2025T3,Industrias Extrativas,25704904.07,0.0,0.0
+Banco Sicredi,2025T3,Outros,1462597892.47,359482.49,0.025
+Banco Sicredi,2025T3,Serviços Industriais de Utilidade Pública,94791590.26,4263.36,0.004
+Banco Sicredi,2025T3,"Transporte, Armazenagem e Correio",1118649204.7,163167.39,0.015
+Banco Sicoob,2025T3,"Administração Pública, Defesa e Seguridade Social",65965.25,0.0,0.0
+Banco Sicoob,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",360088107.47,1263924.85,0.351
+Banco Sicoob,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",3921384571.64,40771551.15,1.04
+Banco Sicoob,2025T3,Construção,606946704.9,8117704.62,1.337
+Banco Sicoob,2025T3,Indústrias de Transformação,2084283997.25,10710816.95,0.514
+Banco Sicoob,2025T3,Industrias Extrativas,70292821.71,70785.21,0.101
+Banco Sicoob,2025T3,Outros,4131493092.22,23929259.66,0.579
+Banco Sicoob,2025T3,Serviços Industriais de Utilidade Pública,72007636.28,477023.58,0.662
+Banco Sicoob,2025T3,"Transporte, Armazenagem e Correio",1206357681.79,6836333.06,0.567
+Inter,2025T3,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",34645799.39,171462.99,0.495
+Inter,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",1581111346.55,34827506.64,2.203
+Inter,2025T3,Construção,1798571239.37,11957504.43,0.665
+Inter,2025T3,Indústrias de Transformação,895902926.18,10226929.1,1.142
+Inter,2025T3,Industrias Extrativas,202951535.83,3075602.89,1.515
+Inter,2025T3,Outros,2506028284.89,51900592.26,2.071
+Inter,2025T3,Serviços Industriais de Utilidade Pública,50591369.53,81447.56,0.161
+Inter,2025T3,"Transporte, Armazenagem e Correio",233658199.35,4298193.93,1.84
+BNDES,2025T3,"Administração Pública, Defesa e Seguridade Social",42292148474.84,2183611.29,0.005
+BNDES,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2035196603.46,1171416.95,0.058
+BNDES,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",6618690916.56,911780.58,0.014
+BNDES,2025T3,Construção,360331331.0,0.0,0.0
+BNDES,2025T3,Indústrias de Transformação,39497593222.46,26757824.59,0.068
+BNDES,2025T3,Industrias Extrativas,840728901.06,0.0,0.0
+BNDES,2025T3,Outros,24141706403.34,45051929.15,0.187
+BNDES,2025T3,Serviços Industriais de Utilidade Pública,153937859187.26,0.0,0.0
+BNDES,2025T3,"Transporte, Armazenagem e Correio",56144982193.96,133473.88,0.0
+Nubank,2025T3,"Administração Pública, Defesa e Seguridade Social",10549.19,0.0,0.0
+Nubank,2025T3,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",24895212.36,2982447.18,11.98
+Nubank,2025T3,"Comércio, Reparação de Veículos Automotores e Motocicletas",2234782666.15,279630520.7,12.513
+Nubank,2025T3,Construção,499882003.12,64930937.59,12.989
+Nubank,2025T3,Indústrias de Transformação,587299769.65,67100587.64,11.425
+Nubank,2025T3,Industrias Extrativas,1044538.96,194121.64,18.584
+Nubank,2025T3,Outros,3803528344.28,431275639.72,11.339
+Nubank,2025T3,Serviços Industriais de Utilidade Pública,14540930.6,2181430.94,15.002
+Nubank,2025T3,"Transporte, Armazenagem e Correio",522969904.94,72869235.57,13.934
+SFN (soma IF.data),2025T4,"Administração Pública, Defesa e Seguridade Social",215229596804.63,48297078.37,0.022
+SFN (soma IF.data),2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",55374856639.19,1064898634.86,1.923
+SFN (soma IF.data),2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",570032707070.72,18761760120.52,3.291
+SFN (soma IF.data),2025T4,Construção,155826359174.46,3769482706.85,2.419
+SFN (soma IF.data),2025T4,Indústrias de Transformação,503075764406.92,6989669335.6,1.389
+SFN (soma IF.data),2025T4,Industrias Extrativas,59321503036.07,177713183.54,0.3
+SFN (soma IF.data),2025T4,Outros,540629969812.91,11523544790.79,2.132
+SFN (soma IF.data),2025T4,Serviços Industriais de Utilidade Pública,248890781332.52,871497655.66,0.35
+SFN (soma IF.data),2025T4,"Transporte, Armazenagem e Correio",269451749560.88,4138290018.49,1.536
+Bradesco,2025T4,"Administração Pública, Defesa e Seguridade Social",1140302670.83,525279.49,0.046
+Bradesco,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5230150863.23,107020516.55,2.046
+Bradesco,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",83499031698.0,2056939628.11,2.463
+Bradesco,2025T4,Construção,27071698904.27,372733920.14,1.377
+Bradesco,2025T4,Indústrias de Transformação,61046069948.54,576926677.08,0.945
+Bradesco,2025T4,Industrias Extrativas,6078071412.96,11051113.15,0.182
+Bradesco,2025T4,Outros,70061121328.27,1228152892.22,1.753
+Bradesco,2025T4,Serviços Industriais de Utilidade Pública,9266235256.94,22546089.6,0.243
+Bradesco,2025T4,"Transporte, Armazenagem e Correio",32927374956.71,534481960.25,1.623
+Itaú Unibanco,2025T4,"Administração Pública, Defesa e Seguridade Social",3497943219.27,71599.77,0.002
+Itaú Unibanco,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6545803642.45,21786894.39,0.333
+Itaú Unibanco,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",81468181412.36,2314148344.39,2.841
+Itaú Unibanco,2025T4,Construção,18107533411.54,261961376.64,1.447
+Itaú Unibanco,2025T4,Indústrias de Transformação,88473998342.05,711283432.2,0.804
+Itaú Unibanco,2025T4,Industrias Extrativas,4015944684.17,6437933.86,0.16
+Itaú Unibanco,2025T4,Outros,63558106557.85,964914998.86,1.518
+Itaú Unibanco,2025T4,Serviços Industriais de Utilidade Pública,4475794672.8,13034331.04,0.291
+Itaú Unibanco,2025T4,"Transporte, Armazenagem e Correio",27758140990.29,197932321.04,0.713
+Santander,2025T4,"Administração Pública, Defesa e Seguridade Social",3288949444.86,158756.75,0.005
+Santander,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3403473130.46,108252945.91,3.181
+Santander,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",43719279500.33,2643276469.98,6.046
+Santander,2025T4,Construção,7059354030.01,300979952.7,4.264
+Santander,2025T4,Indústrias de Transformação,33738445865.84,715049418.48,2.119
+Santander,2025T4,Industrias Extrativas,7085398901.8,2816184.82,0.04
+Santander,2025T4,Outros,33509246725.24,1185742700.51,3.539
+Santander,2025T4,Serviços Industriais de Utilidade Pública,1830710273.08,16051858.9,0.877
+Santander,2025T4,"Transporte, Armazenagem e Correio",10334517809.12,264895608.12,2.563
+Banco do Brasil,2025T4,"Administração Pública, Defesa e Seguridade Social",79392341446.87,494314.64,0.001
+Banco do Brasil,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",8124107733.74,197717657.16,2.434
+Banco do Brasil,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",82366303478.96,2718585961.95,3.301
+Banco do Brasil,2025T4,Construção,13000628103.11,422849399.16,3.253
+Banco do Brasil,2025T4,Indústrias de Transformação,67216504882.11,2052641683.14,3.054
+Banco do Brasil,2025T4,Industrias Extrativas,19607725482.74,68184962.77,0.348
+Banco do Brasil,2025T4,Outros,46846983005.33,1060939589.29,2.265
+Banco do Brasil,2025T4,Serviços Industriais de Utilidade Pública,15352424852.18,25048085.53,0.163
+Banco do Brasil,2025T4,"Transporte, Armazenagem e Correio",17147453822.07,342441271.88,1.997
+Caixa,2025T4,"Administração Pública, Defesa e Seguridade Social",72994456507.92,32786265.5,0.045
+Caixa,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3813312441.67,209256259.14,5.488
+Caixa,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",42134357507.9,3293263508.47,7.816
+Caixa,2025T4,Construção,33833697154.08,1142096136.52,3.376
+Caixa,2025T4,Indústrias de Transformação,21704635027.52,843170297.17,3.885
+Caixa,2025T4,Industrias Extrativas,381621556.78,13066857.11,3.424
+Caixa,2025T4,Outros,39964987647.07,2157701910.69,5.399
+Caixa,2025T4,Serviços Industriais de Utilidade Pública,29226302111.81,40671079.05,0.139
+Caixa,2025T4,"Transporte, Armazenagem e Correio",15595507277.36,458437401.08,2.94
+Banco Sicredi,2025T4,"Administração Pública, Defesa e Seguridade Social",2682.76,0.0,0.0
+Banco Sicredi,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",509029870.74,52476.18,0.01
+Banco Sicredi,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",3649393038.05,601261.02,0.016
+Banco Sicredi,2025T4,Construção,550856287.68,146948.41,0.027
+Banco Sicredi,2025T4,Indústrias de Transformação,2494510156.12,190986.9,0.008
+Banco Sicredi,2025T4,Industrias Extrativas,42026683.96,0.0,0.0
+Banco Sicredi,2025T4,Outros,1422810652.71,341477.39,0.024
+Banco Sicredi,2025T4,Serviços Industriais de Utilidade Pública,95197954.1,5866.41,0.006
+Banco Sicredi,2025T4,"Transporte, Armazenagem e Correio",1173119031.9,157074.03,0.013
+Banco Sicoob,2025T4,"Administração Pública, Defesa e Seguridade Social",46202.61,0.0,0.0
+Banco Sicoob,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",346795623.06,1596639.62,0.46
+Banco Sicoob,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",4044658176.09,38582428.81,0.954
+Banco Sicoob,2025T4,Construção,639195866.55,8107549.72,1.268
+Banco Sicoob,2025T4,Indústrias de Transformação,2298311788.33,11159203.58,0.486
+Banco Sicoob,2025T4,Industrias Extrativas,72710936.84,345103.57,0.475
+Banco Sicoob,2025T4,Outros,4217690223.97,24795126.86,0.588
+Banco Sicoob,2025T4,Serviços Industriais de Utilidade Pública,84828786.41,581108.69,0.685
+Banco Sicoob,2025T4,"Transporte, Armazenagem e Correio",1247602855.22,8297602.52,0.665
+Inter,2025T4,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",39926595.56,133324.17,0.334
+Inter,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",1679611033.46,30469567.26,1.814
+Inter,2025T4,Construção,2078142003.51,14062944.08,0.677
+Inter,2025T4,Indústrias de Transformação,1165015448.53,15084078.63,1.295
+Inter,2025T4,Industrias Extrativas,190980439.16,3083748.39,1.615
+Inter,2025T4,Outros,2422412972.74,54071498.37,2.232
+Inter,2025T4,Serviços Industriais de Utilidade Pública,30279233.4,108727.5,0.359
+Inter,2025T4,"Transporte, Armazenagem e Correio",250763987.56,4370057.09,1.743
+BNDES,2025T4,"Administração Pública, Defesa e Seguridade Social",43839669460.13,10733050.7,0.024
+BNDES,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2180671909.44,6403498.67,0.294
+BNDES,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",6937849990.11,1305919.39,0.019
+BNDES,2025T4,Construção,371364218.13,0.0,0.0
+BNDES,2025T4,Indústrias de Transformação,44218338819.57,35671358.2,0.081
+BNDES,2025T4,Industrias Extrativas,781229481.93,0.0,0.0
+BNDES,2025T4,Outros,25724455181.05,46629724.63,0.181
+BNDES,2025T4,Serviços Industriais de Utilidade Pública,155239924357.51,0.0,0.0
+BNDES,2025T4,"Transporte, Armazenagem e Correio",58711683384.2,128388.11,0.0
+Nubank,2025T4,"Administração Pública, Defesa e Seguridade Social",19600.07,0.0,0.0
+Nubank,2025T4,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",29786426.23,3988756.2,13.391
+Nubank,2025T4,"Comércio, Reparação de Veículos Automotores e Motocicletas",2602337070.05,350547904.19,13.471
+Nubank,2025T4,Construção,593538488.39,83970353.39,14.147
+Nubank,2025T4,Indústrias de Transformação,693283102.84,88114544.35,12.71
+Nubank,2025T4,Industrias Extrativas,1370592.46,225817.52,16.476
+Nubank,2025T4,Outros,4448440249.54,543034753.98,12.207
+Nubank,2025T4,Serviços Industriais de Utilidade Pública,17499370.23,2262963.52,12.932
+Nubank,2025T4,"Transporte, Armazenagem e Correio",629680088.98,97621544.86,15.503
+SFN (soma IF.data),2026T1,"Administração Pública, Defesa e Seguridade Social",215358579068.27,19858709.57,0.009
+SFN (soma IF.data),2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",54395314585.44,1302442378.89,2.394
+SFN (soma IF.data),2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",567395701085.0,21181891154.17,3.733
+SFN (soma IF.data),2026T1,Construção,158474884750.0,4260856977.2,2.689
+SFN (soma IF.data),2026T1,Indústrias de Transformação,496970586428.05,7244583851.57,1.458
+SFN (soma IF.data),2026T1,Industrias Extrativas,60348131137.76,155945155.32,0.258
+SFN (soma IF.data),2026T1,Outros,545029607009.34,12927383036.18,2.372
+SFN (soma IF.data),2026T1,Serviços Industriais de Utilidade Pública,247949791892.87,924129358.6,0.373
+SFN (soma IF.data),2026T1,"Transporte, Armazenagem e Correio",268727783729.72,4752458835.56,1.769
+Bradesco,2026T1,"Administração Pública, Defesa e Seguridade Social",1137301326.3,113124.19,0.01
+Bradesco,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5469255375.67,144632002.94,2.644
+Bradesco,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",81164416132.57,2214954051.41,2.729
+Bradesco,2026T1,Construção,28130118055.83,476553501.31,1.694
+Bradesco,2026T1,Indústrias de Transformação,63226472728.25,655867812.31,1.037
+Bradesco,2026T1,Industrias Extrativas,5268322364.5,14836931.39,0.282
+Bradesco,2026T1,Outros,71116674274.87,1493619462.97,2.1
+Bradesco,2026T1,Serviços Industriais de Utilidade Pública,9142062487.89,21817188.52,0.239
+Bradesco,2026T1,"Transporte, Armazenagem e Correio",34093997024.37,590315099.32,1.731
+Itaú Unibanco,2026T1,"Administração Pública, Defesa e Seguridade Social",2853375899.31,26982.92,0.001
+Itaú Unibanco,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6121125885.74,24344270.14,0.398
+Itaú Unibanco,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",82430536979.98,2572628158.82,3.121
+Itaú Unibanco,2026T1,Construção,18628030099.6,287800158.59,1.545
+Itaú Unibanco,2026T1,Indústrias de Transformação,85563829860.26,733669374.09,0.857
+Itaú Unibanco,2026T1,Industrias Extrativas,4078702066.27,8712555.03,0.214
+Itaú Unibanco,2026T1,Outros,65139484909.01,1000556902.71,1.536
+Itaú Unibanco,2026T1,Serviços Industriais de Utilidade Pública,4543895415.91,18946484.1,0.417
+Itaú Unibanco,2026T1,"Transporte, Armazenagem e Correio",27387742266.06,198602847.34,0.725
+Santander,2026T1,"Administração Pública, Defesa e Seguridade Social",2661122079.3,217508.32,0.008
+Santander,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3371859060.47,83158324.96,2.466
+Santander,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",43281437066.25,2704406994.81,6.248
+Santander,2026T1,Construção,7192316198.88,330599674.27,4.597
+Santander,2026T1,Indústrias de Transformação,32839351606.86,783703265.84,2.386
+Santander,2026T1,Industrias Extrativas,7605341508.94,3223822.76,0.042
+Santander,2026T1,Outros,32715266847.54,1282041943.07,3.919
+Santander,2026T1,Serviços Industriais de Utilidade Pública,1872751703.13,20388655.15,1.089
+Santander,2026T1,"Transporte, Armazenagem e Correio",10355573670.25,307734448.21,2.972
+Banco do Brasil,2026T1,"Administração Pública, Defesa e Seguridade Social",81032194344.78,888822.94,0.001
+Banco do Brasil,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",8688251019.89,266297782.2,3.065
+Banco do Brasil,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",82199828795.23,2781777244.95,3.384
+Banco do Brasil,2026T1,Construção,12659534569.89,393441764.29,3.108
+Banco do Brasil,2026T1,Indústrias de Transformação,66322242225.4,1502929222.03,2.266
+Banco do Brasil,2026T1,Industrias Extrativas,19158369196.58,9890054.74,0.052
+Banco do Brasil,2026T1,Outros,45482229340.58,1039633469.89,2.286
+Banco do Brasil,2026T1,Serviços Industriais de Utilidade Pública,15124745628.59,25249918.96,0.167
+Banco do Brasil,2026T1,"Transporte, Armazenagem e Correio",17353514905.36,364890539.17,2.103
+Caixa,2026T1,"Administração Pública, Defesa e Seguridade Social",72767641147.59,12552359.08,0.017
+Caixa,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3809954133.31,300366515.36,7.884
+Caixa,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",42722145009.63,3556935773.32,8.326
+Caixa,2026T1,Construção,34530007436.31,1378296603.58,3.992
+Caixa,2026T1,Indústrias de Transformação,22601794608.72,989039062.3,4.376
+Caixa,2026T1,Industrias Extrativas,378327046.83,15785909.42,4.173
+Caixa,2026T1,Outros,39876003186.82,2513545760.2,6.303
+Caixa,2026T1,Serviços Industriais de Utilidade Pública,29191796899.2,48146872.64,0.165
+Caixa,2026T1,"Transporte, Armazenagem e Correio",15980598184.75,556740584.04,3.484
+Banco Sicredi,2026T1,"Administração Pública, Defesa e Seguridade Social",2430.4,0.0,0.0
+Banco Sicredi,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",521622867.0,45459.41,0.009
+Banco Sicredi,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",3636907128.67,512455.58,0.014
+Banco Sicredi,2026T1,Construção,537488598.11,94172.53,0.018
+Banco Sicredi,2026T1,Indústrias de Transformação,2572690501.67,171308.46,0.007
+Banco Sicredi,2026T1,Industrias Extrativas,40992038.51,0.0,0.0
+Banco Sicredi,2026T1,Outros,1443293505.74,285950.32,0.02
+Banco Sicredi,2026T1,Serviços Industriais de Utilidade Pública,92209858.18,7824.83,0.008
+Banco Sicredi,2026T1,"Transporte, Armazenagem e Correio",1336283804.6,123889.53,0.009
+Banco Sicoob,2026T1,"Administração Pública, Defesa e Seguridade Social",70221.31,0.0,0.0
+Banco Sicoob,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",373857683.57,1674895.56,0.448
+Banco Sicoob,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",4262521307.15,43321903.21,1.016
+Banco Sicoob,2026T1,Construção,674343777.07,8898549.29,1.32
+Banco Sicoob,2026T1,Indústrias de Transformação,2406052158.73,12272360.33,0.51
+Banco Sicoob,2026T1,Industrias Extrativas,72566601.91,282901.33,0.39
+Banco Sicoob,2026T1,Outros,4511435737.35,26983656.94,0.598
+Banco Sicoob,2026T1,Serviços Industriais de Utilidade Pública,102596363.28,349918.75,0.341
+Banco Sicoob,2026T1,"Transporte, Armazenagem e Correio",1377472377.27,9376902.06,0.681
+Inter,2026T1,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",42779879.35,270600.26,0.633
+Inter,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",1572827482.97,37022908.14,2.354
+Inter,2026T1,Construção,2313593522.48,11898488.45,0.514
+Inter,2026T1,Indústrias de Transformação,738117194.7,18291060.62,2.478
+Inter,2026T1,Industrias Extrativas,100288692.11,3101387.9,3.092
+Inter,2026T1,Outros,2539818678.55,62285695.08,2.452
+Inter,2026T1,Serviços Industriais de Utilidade Pública,60018810.92,129057.54,0.215
+Inter,2026T1,"Transporte, Armazenagem e Correio",244982125.31,5268637.29,2.151
+BNDES,2026T1,"Administração Pública, Defesa e Seguridade Social",44128865718.41,340001.87,0.001
+BNDES,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2330580880.15,1712762.82,0.073
+BNDES,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",7445257350.3,2029941.32,0.027
+BNDES,2026T1,Construção,374325662.83,0.0,0.0
+BNDES,2026T1,Indústrias de Transformação,45798774787.94,46747124.31,0.102
+BNDES,2026T1,Industrias Extrativas,771646225.43,0.0,0.0
+BNDES,2026T1,Outros,27425247563.36,73758323.1,0.269
+BNDES,2026T1,Serviços Industriais de Utilidade Pública,155114762092.74,0.0,0.0
+BNDES,2026T1,"Transporte, Armazenagem e Correio",58052409112.72,2706407.31,0.005
+Nubank,2026T1,"Administração Pública, Defesa e Seguridade Social",16916.69,554.95,3.28
+Nubank,2026T1,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",34298933.64,5273150.76,15.374
+Nubank,2026T1,"Comércio, Reparação de Veículos Automotores e Motocicletas",2927798121.71,438131731.26,14.965
+Nubank,2026T1,Construção,683997691.75,108376327.28,15.845
+Nubank,2026T1,Indústrias de Transformação,802661093.27,113792202.11,14.177
+Nubank,2026T1,Industrias Extrativas,1769820.21,307987.0,17.402
+Nubank,2026T1,Outros,5086097181.81,689864961.1,13.564
+Nubank,2026T1,Serviços Industriais de Utilidade Pública,19251836.63,2973531.37,15.445
+Nubank,2026T1,"Transporte, Armazenagem e Correio",753473295.91,125605740.32,16.67
+SFN (soma IF.data),2026T2,"Administração Pública, Defesa e Seguridade Social",228480073267.17,64401060.32,0.028
+SFN (soma IF.data),2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",53947384350.8,1216487792.82,2.255
+SFN (soma IF.data),2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",573338481471.12,22502929320.92,3.925
+SFN (soma IF.data),2026T2,Construção,163063251105.77,4442206310.01,2.724
+SFN (soma IF.data),2026T2,Indústrias de Transformação,505970461099.71,7692779823.28,1.52
+SFN (soma IF.data),2026T2,Industrias Extrativas,57002685254.04,130786758.83,0.229
+SFN (soma IF.data),2026T2,Outros,569332131902.86,13393227565.38,2.352
+SFN (soma IF.data),2026T2,Serviços Industriais de Utilidade Pública,245436080717.68,621926498.65,0.253
+SFN (soma IF.data),2026T2,"Transporte, Armazenagem e Correio",274581423592.34,5164676825.33,1.881
+Bradesco,2026T2,"Administração Pública, Defesa e Seguridade Social",2792136072.58,35982.94,0.001
+Bradesco,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",5233224969.48,154045679.52,2.944
+Bradesco,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",86731413998.63,2540151519.14,2.929
+Bradesco,2026T2,Construção,29460202755.64,554716876.0,1.883
+Bradesco,2026T2,Indústrias de Transformação,64679607501.62,760617543.11,1.176
+Bradesco,2026T2,Industrias Extrativas,5568810975.18,14932071.5,0.268
+Bradesco,2026T2,Outros,78427280635.85,1507490049.78,1.922
+Bradesco,2026T2,Serviços Industriais de Utilidade Pública,8123329063.74,24442177.67,0.301
+Bradesco,2026T2,"Transporte, Armazenagem e Correio",35230604089.67,637735816.94,1.81
+Itaú Unibanco,2026T2,"Administração Pública, Defesa e Seguridade Social",4051903532.87,26982.92,0.001
+Itaú Unibanco,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",6007778757.8,31948615.56,0.532
+Itaú Unibanco,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",81901912934.28,2536976578.96,3.098
+Itaú Unibanco,2026T2,Construção,19076964254.47,289220145.57,1.516
+Itaú Unibanco,2026T2,Indústrias de Transformação,86322317821.39,745850563.22,0.864
+Itaú Unibanco,2026T2,Industrias Extrativas,3700725034.18,3340404.89,0.09
+Itaú Unibanco,2026T2,Outros,71688177973.03,1184258559.51,1.652
+Itaú Unibanco,2026T2,Serviços Industriais de Utilidade Pública,4052942564.71,19781026.96,0.488
+Itaú Unibanco,2026T2,"Transporte, Armazenagem e Correio",30476462100.96,198852863.07,0.652
+Santander,2026T2,"Administração Pública, Defesa e Seguridade Social",3542878349.47,158255.83,0.004
+Santander,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3040655676.53,68421315.2,2.25
+Santander,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",42781194838.28,2639570806.67,6.17
+Santander,2026T2,Construção,7316240240.28,316429357.12,4.325
+Santander,2026T2,Indústrias de Transformação,35019953242.47,669074156.43,1.911
+Santander,2026T2,Industrias Extrativas,7948746970.94,9899610.82,0.125
+Santander,2026T2,Outros,32798018610.06,1417195305.33,4.321
+Santander,2026T2,Serviços Industriais de Utilidade Pública,1992541251.41,20644627.1,1.036
+Santander,2026T2,"Transporte, Armazenagem e Correio",10457303868.85,298972584.42,2.859
+Banco do Brasil,2026T2,"Administração Pública, Defesa e Seguridade Social",88314266454.71,1970474.31,0.002
+Banco do Brasil,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",9137964432.4,187075387.28,2.047
+Banco do Brasil,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",82028031675.89,2975191500.26,3.627
+Banco do Brasil,2026T2,Construção,12466721806.41,308384651.71,2.474
+Banco do Brasil,2026T2,Indústrias de Transformação,65280422216.28,1600711476.62,2.452
+Banco do Brasil,2026T2,Industrias Extrativas,18907252372.53,8953015.85,0.047
+Banco do Brasil,2026T2,Outros,44911021861.91,981369659.83,2.185
+Banco do Brasil,2026T2,Serviços Industriais de Utilidade Pública,14847306160.49,18407136.66,0.124
+Banco do Brasil,2026T2,"Transporte, Armazenagem e Correio",17026314542.58,361513831.44,2.123
+Caixa,2026T2,"Administração Pública, Defesa e Seguridade Social",72958750255.37,13064162.57,0.018
+Caixa,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",3622663204.97,250424177.1,6.913
+Caixa,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",41369002994.8,3626716443.32,8.767
+Caixa,2026T2,Construção,36328003295.57,1447420378.67,3.984
+Caixa,2026T2,Indústrias de Transformação,22425342957.25,1070823125.09,4.775
+Caixa,2026T2,Industrias Extrativas,384887679.81,19036189.57,4.946
+Caixa,2026T2,Outros,41023051376.45,2521686852.18,6.147
+Caixa,2026T2,Serviços Industriais de Utilidade Pública,29646402208.61,46935713.81,0.158
+Caixa,2026T2,"Transporte, Armazenagem e Correio",16228901382.49,578246441.96,3.563
+Banco Sicredi,2026T2,"Administração Pública, Defesa e Seguridade Social",2179.0,0.0,0.0
+Banco Sicredi,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",498889453.17,47281.26,0.009
+Banco Sicredi,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",3712589407.76,406943.82,0.011
+Banco Sicredi,2026T2,Construção,534157093.2,93351.1,0.017
+Banco Sicredi,2026T2,Indústrias de Transformação,2618422138.37,135053.92,0.005
+Banco Sicredi,2026T2,Industrias Extrativas,63825439.64,0.0,0.0
+Banco Sicredi,2026T2,Outros,1401015961.57,233864.05,0.017
+Banco Sicredi,2026T2,Serviços Industriais de Utilidade Pública,97016232.65,6109.38,0.006
+Banco Sicredi,2026T2,"Transporte, Armazenagem e Correio",1516562402.14,81511.1,0.005
+Banco Sicoob,2026T2,"Administração Pública, Defesa e Seguridade Social",59160.33,0.0,0.0
+Banco Sicoob,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",386656938.99,1976350.39,0.511
+Banco Sicoob,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",4511589112.11,41714416.68,0.925
+Banco Sicoob,2026T2,Construção,712782274.69,9922877.99,1.392
+Banco Sicoob,2026T2,Indústrias de Transformação,2675612483.98,13611633.66,0.509
+Banco Sicoob,2026T2,Industrias Extrativas,80953664.42,352207.58,0.435
+Banco Sicoob,2026T2,Outros,4970411117.93,32772659.64,0.659
+Banco Sicoob,2026T2,Serviços Industriais de Utilidade Pública,103898518.94,418348.27,0.403
+Banco Sicoob,2026T2,"Transporte, Armazenagem e Correio",1633112313.71,9303388.81,0.57
+Inter,2026T2,"Administração Pública, Defesa e Seguridade Social",0.0,0.0,
+Inter,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",41041737.94,232648.91,0.567
+Inter,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",1687358727.36,50784091.95,3.01
+Inter,2026T2,Construção,2591783512.64,13717887.51,0.529
+Inter,2026T2,Indústrias de Transformação,1042393669.87,14323118.23,1.374
+Inter,2026T2,Industrias Extrativas,118474353.15,52819.05,0.045
+Inter,2026T2,Outros,2695547696.42,46153497.09,1.712
+Inter,2026T2,Serviços Industriais de Utilidade Pública,47807088.21,108700.31,0.227
+Inter,2026T2,"Transporte, Armazenagem e Correio",217469765.58,3317705.1,1.526
+BNDES,2026T2,"Administração Pública, Defesa e Seguridade Social",45982134806.13,0.0,0.0
+BNDES,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",2245117884.69,2231335.79,0.099
+BNDES,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",7213278820.78,2746293.04,0.038
+BNDES,2026T2,Construção,374989848.87,0.0,0.0
+BNDES,2026T2,Indústrias de Transformação,47992874061.2,48803725.78,0.102
+BNDES,2026T2,Industrias Extrativas,717726030.97,0.0,0.0
+BNDES,2026T2,Outros,28528923201.58,66874775.71,0.234
+BNDES,2026T2,Serviços Industriais de Utilidade Pública,154961291422.77,0.0,0.0
+BNDES,2026T2,"Transporte, Armazenagem e Correio",59198193126.86,2496532.68,0.004
+Nubank,2026T2,"Administração Pública, Defesa e Seguridade Social",19159.78,2016.29,10.524
+Nubank,2026T2,"Agricultura, Pecuária, Produção Florestal, Pesca e Aquicultura",35457473.79,4604145.86,12.985
+Nubank,2026T2,"Comércio, Reparação de Veículos Automotores e Motocicletas",2920394872.0,374613046.5,12.827
+Nubank,2026T2,Construção,689056750.12,95721515.66,13.892
+Nubank,2026T2,Indústrias de Transformação,814226457.63,103556112.25,12.718
+Nubank,2026T2,Industrias Extrativas,1717952.13,254157.34,14.794
+Nubank,2026T2,Outros,5179186199.76,595476369.53,11.497
+Nubank,2026T2,Serviços Industriais de Utilidade Pública,19264622.59,2390329.34,12.408
+Nubank,2026T2,"Transporte, Armazenagem e Correio",761956787.63,110603924.68,14.516

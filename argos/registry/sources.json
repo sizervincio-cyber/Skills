@@ -1,0 +1,62 @@
+[
+ {
+  "id": "S01",
+  "nome": "BCB IF.data (API Olinda)",
+  "url": "https://olinda.bcb.gov.br/olinda/servico/IFDATA/versao/v1/odata/",
+  "tipo": "primaria",
+  "acesso": "baixado em 29/11/2026",
+  "periodo": "mar/2022 a jun/2026, trimestral",
+  "tabelas": "Relatórios 1, 8, 11, 12, 13, 14, 16",
+  "definicao": "Carteira ativa por modalidade, prazo, CNAE, porte, nível de risco; carteira inadimplida arrastada e ativos problemáticos (rel. 16, 2025+)"
+ },
+ {
+  "id": "S02",
+  "nome": "BCB SGS (API)",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.{codigo}/dados",
+  "tipo": "primaria",
+  "acesso": "baixado em 29/11/2026",
+  "periodo": "jan/2022 a out/2026, mensal",
+  "tabelas": "101 séries, ver data/processed/sgs_catalogo.csv",
+  "definicao": "Inadimplência = saldo das operações com parcela vencida há mais de 90 dias / saldo da carteira"
+ },
+ {
+  "id": "S03",
+  "nome": "BCB Tabelas de estatísticas monetárias e de crédito, ed. 2026-09",
+  "url": "https://www.bcb.gov.br/content/estatisticas/hist_estatisticasmonetariascredito/202609_Tabelas_de_estatisticas_monetarias_e_de_credito.xlsx",
+  "tipo": "primaria",
+  "acesso": "lido por subagente",
+  "periodo": "set/2026",
+  "tabelas": "Tabelas 2 a 27, linha SGS",
+  "definicao": "Usada para conferir código e nome de cada série"
+ },
+ {
+  "id": "S04",
+  "nome": "Releases e imprensa sobre resultados dos bancos",
+  "url": "reports/anexo_A_pesquisa_bancos_divulgado.md",
+  "tipo": "secundaria",
+  "acesso": "trechos de busca, PDFs não abertos",
+  "periodo": "1T22 a 3T26",
+  "tabelas": "data/processed/bank_reported_npl.csv (URL por linha)",
+  "definicao": "Indicador de inadimplência conforme metodologia de cada banco"
+ },
+ {
+  "id": "S05",
+  "nome": "BNDES: releases, páginas institucionais, imprensa",
+  "url": "reports/anexo_B_pesquisa_bndes_finame.md",
+  "tipo": "secundaria",
+  "acesso": "trechos de busca, páginas não abertas",
+  "periodo": "1T22 a 3T26",
+  "tabelas": "data/processed/bndes_documental.csv (URL por linha)",
+  "definicao": "Inadimplência acima de 90 dias sobre carteira expandida; estrutura de risco das operações indiretas"
+ },
+ {
+  "id": "S06",
+  "nome": "BNDES Dados Abertos",
+  "url": "https://dadosabertos.bndes.gov.br/",
+  "tipo": "primaria",
+  "acesso": "INACESSÍVEL (conexão recusada pelo servidor mesmo com o host liberado)",
+  "periodo": "",
+  "tabelas": "desembolsos, operações de financiamento",
+  "definicao": "Necessária para FINAME por setor e porte"
+ }
+]

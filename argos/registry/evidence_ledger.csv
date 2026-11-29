@@ -1,0 +1,24 @@
+id,afirmacao,fonte_id,localizacao,classe
+E01,"Inadimplência SFN 2,51% (jan/22) para 5,10% (out/26)",S02,SGS 21082,C
+E02,Saldo em atraso R$ 118 bi para R$ 381 bi,S02,SGS 20539 x 21082,C
+E03,"Efeito composição 0,07 p.p.; efeito taxa 2,52 p.p.",S02,decomposicao_temporal_sfn.csv,C
+E04,"Rural PF 1,09% para 9,59%; taxas de mercado 17,21%",S02,"SGS 21148, 21146, 21147",C
+E05,"Cartão PF 10,08%; pessoal não consignado 11,48%",S02,"SGS 21129, 21114",C
+E06,"Com garantia 3,49% x sem garantia 16,14%",S02,"SGS 29991, 29992",C
+E07,"MPMe 6,11% x grandes 0,70%",S02,"SGS 27703, 27704",C
+E08,"Ranking B: BB R$ 65,4 bi; Caixa 52,5; Bradesco 34,7; Itaú 27,8; Santander 22,3; Nubank 18,1",S01,"Relatório 16, 202606",C
+E09,"Ranking A (BC): Nubank 9,38%; BB 5,86%; Inter 5,07%; Santander 4,03%; Bradesco 4,01%; Caixa 3,60%; Itaú 2,33%",S01,"Relatório 16, 202606",C
+E10,"Nubank: 60% cartão, 31% pessoal sem consignação",S01,"Relatório 11, 202606",C
+E11,"Cartão: Nubank 10,3% x SFN 12,1% x BB 15,4% x Caixa 22,7% (parcelas vencidas >15d)",S01,"Relatório 11, 202606",C
+E12,"Nubank: diferença vs SFN 5,97 p.p., composição 4,39, taxa 1,58",S01,ranking_padronizado.csv,C
+E13,"Nubank 7,3% no 3T26 é consolidado multi-país",S04,"6-K de 12/11/2026 e Monitor Mercantil, via busca",P
+E14,"BB 6,08% no 3T26; agro 6,92%; PF 9,14% (fonte única)",S04,imprensa,P
+E15,"BNDES 0,05% no 3T26, carteira expandida R$ 706,3 bi",S05,Agência BNDES via busca,P
+E16,"BNDES no IF.data: inadimplida 0,11%, ativos problemáticos 4,51%",S01,"Relatório 16, 202606",C
+E17,"Recursos BNDES PJ 0,60%; investimento 0,52%; PF 3,42%",S02,"SGS 21143, 21141, 21155",C
+E18,"Livres PJ 4,25%; veículos PJ 6,12%; giro 6,09%",S02,"SGS 21086, 21096, 21093",C
+E19,Na operação indireta o agente assume o risco do tomador final,S05,Páginas BNDES e Circular 84/2024 via busca,P
+E20,"Transporte (CNAE): parcelas vencidas 0,73% (dez/22) para 1,88% (jun/26)",S01,Relatório 12,C
+E21,"Desocupação 11,2% para 5,1%; comprometimento de renda 26,0% para 29,0%; Selic 9,25% para 15,0%",S02,"SGS 24369, 29034, 432",C
+E22,"Move Brasil: R$ 31,2 bi em duas fases",S05,MDIC e imprensa via busca,P
+E23,ANEF: mais de 7% no PJ de caminhões,S05,Transporte Moderno via busca,P
