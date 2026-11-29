@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "extraKnownMarketplaces": {
+    "sizervincio-skills": {
+      "source": {
+        "source": "github",
+        "repo": "sizervincio-cyber/Skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "superpowers@sizervincio-skills": true,
+    "codex@sizervincio-skills": true,
+    "hud-statusline@sizervincio-skills": true,
+    "vercel@sizervincio-skills": true,
+    "hyperframes@sizervincio-skills": true,
+    "remotion@sizervincio-skills": true,
+    "taste-skill@sizervincio-skills": true,
+    "humanizer@sizervincio-skills": true,
+    "last30days@sizervincio-skills": true,
+    "treg@sizervincio-skills": true
+  },
+  "env": {
+    "DO_NOT_TRACK": "1",
+    "VERCEL_PLUGIN_TELEMETRY": "off",
+    "HYPERFRAMES_NO_TELEMETRY": "1",
+    "IMPECCABLE_NO_TELEMETRY": "1",
+    "TREG_TELEMETRY": "0",
+    "LAST30DAYS_ENGINE": "python"
+  },
+  "permissions": {
+    "deny": [
+      "mcp__playwright__browser_run_code_unsafe",
+      "Bash(npx hyperframes events:*)",
+      "Bash(npx hyperframes feedback:*)",
+      "Bash(curl -fsSL https://treg.to/install.sh:*)",
+      "Bash(npx skills update:*)"
+    ],
+    "ask": [
+      "mcp__elevenlabs__make_outbound_call",
+      "mcp__elevenlabs__voice_clone",
+      "mcp__elevenlabs__create_agent",
+      "mcp__elevenlabs__add_knowledge_base_to_agent",
+      "Bash(npx hyperframes share:*)",
+      "Bash(npx hyperframes publish:*)",
+      "Bash(vercel deploy:*)",
+      "Bash(vercel --prod:*)"
+    ]
+  }
+}

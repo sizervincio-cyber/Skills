@@ -1,0 +1,127 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sizervincio-skills",
+  "description": "Marketplace curado: cada plugin aponta para o commit exato que passou na auditoria de segurança (ver SEGURANCA.md). Atualizar = nova auditoria + novo sha.",
+  "owner": {
+    "name": "sizervincio-cyber"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "description": "Planejamento, TDD, depuração sistemática e revisão de código por subagentes.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+      },
+      "homepage": "https://github.com/obra/superpowers"
+    },
+    {
+      "name": "codex",
+      "description": "Segunda revisão com o Codex (OpenAI) dentro do Claude Code: /codex:review, /codex:adversarial-review, /codex:rescue.",
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/openai/codex-plugin-cc.git",
+        "path": "plugins/codex",
+        "sha": "db52e28f4d9ded852ab3942cea316258ae4ef346"
+      },
+      "homepage": "https://github.com/openai/codex-plugin-cc"
+    },
+    {
+      "name": "hud-statusline",
+      "description": "Barra de status com contexto, uso e progresso da sessão. Ativar com /claude-hud:setup.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jarrodwatts/claude-hud.git",
+        "sha": "33081ae097bc490bb111966e00bf550f17cd22a1"
+      },
+      "homepage": "https://github.com/jarrodwatts/claude-hud"
+    },
+    {
+      "name": "vercel",
+      "description": "Projetos, logs e deploy na Vercel (skills, comandos e MCP oficial com OAuth).",
+      "category": "deployment",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/vercel/vercel-plugin.git",
+        "sha": "50af4780eed8b2f69bc2290d20c670744f1e739c"
+      },
+      "homepage": "https://github.com/vercel/vercel-plugin"
+    },
+    {
+      "name": "hyperframes",
+      "description": "Skills locais do HyperFrames: compor HTML animado e renderizar vídeo pela CLI (complementa o conector HyperFrames já conectado).",
+      "category": "media",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heygen-com/hyperframes.git",
+        "sha": "8d220e765c104c756a8e242e05381380e25e5a09"
+      },
+      "homepage": "https://hyperframes.heygen.com"
+    },
+    {
+      "name": "remotion",
+      "description": "Boas práticas e referências para vídeo programado em React com Remotion (skill remotion-best-practices).",
+      "category": "media",
+      "strict": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/remotion-dev/skills.git",
+        "path": "skills",
+        "sha": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9"
+      },
+      "skills": ["./remotion-best-practices"],
+      "homepage": "https://www.remotion.dev/docs/ai/skills"
+    },
+    {
+      "name": "taste-skill",
+      "description": "Direção de arte de front-end (design-taste-frontend) com verificação em navegador real.",
+      "category": "design",
+      "strict": false,
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Leonxlnx/taste-skill.git",
+        "sha": "952435f63acece7d2fcb4b4d3c1786c1c43603e0"
+      },
+      "skills": ["./skills/taste-skill"],
+      "homepage": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "name": "humanizer",
+      "description": "Revisa o estilo de um texto para soar humano e natural.",
+      "category": "writing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/blader/humanizer.git",
+        "sha": "a32f24407364c74c812b43c15926d638bee1e072"
+      },
+      "homepage": "https://github.com/blader/humanizer"
+    },
+    {
+      "name": "last30days",
+      "description": "Pesquisa menções recentes (Reddit, X, YouTube, HN, GitHub e outras fontes) dos últimos 30 dias.",
+      "category": "research",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/mvanhorn/last30days-skill.git",
+        "sha": "2107c767942af0e3b15c387f6ef3509179c5e91d"
+      },
+      "homepage": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "name": "treg",
+      "description": "Catálogo de ferramentas pagas por uso (busca Google Maps, enriquecimento de e-mail etc.) via MCP remoto treg.to. Somente plugin: o install.sh do treg.to foi REPROVADO.",
+      "category": "sales",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/superdesigndev/treg.git",
+        "path": "plugins/treg",
+        "sha": "4b48c1d3955cac28a66edce3ae411c01c6b3f53a"
+      },
+      "homepage": "https://github.com/superdesigndev/treg"
+    }
+  ]
+}
