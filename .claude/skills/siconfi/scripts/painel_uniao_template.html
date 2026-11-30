@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel da União</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{color-scheme:light;--bg:#f5f6f8;--surface-1:#ffffff;--text-primary:#191919;--text-secondary:#5f6672;--line:#e3e6eb;
+--grid:#eef0f3;--band:rgba(25,25,25,.035);--band2:rgba(25,25,25,0);--acc:#257de0;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;--s8:#ec4647;
+--good:#0aac23;--warning:#fbb315;--serious:#f18a59;--critical:#dc3c3d;--div-neg:#ec4647;--div-pos:#257de0;--mid:#efefef}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;--bg:#111214;--surface-1:#191919;
+--text-primary:#efefef;--text-secondary:#9c9c9c;--line:#2b2f36;--grid:#24272d;--band:rgba(255,255,255,.04);--acc:#338ced;
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--s8:#eb6263;--mid:#383838;
+--div-neg:#eb6263;--div-pos:#338ced}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111214;--surface-1:#191919;--text-primary:#efefef;--text-secondary:#9c9c9c;
+--line:#2b2f36;--grid:#24272d;--band:rgba(255,255,255,.04);--acc:#338ced;--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;
+--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--s8:#eb6263;--mid:#383838;--div-neg:#eb6263;--div-pos:#338ced}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--text-primary);
+font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 16px 64px}
+header h1{font-size:26px;letter-spacing:-.02em;margin:0 0 4px}header p{margin:0;color:var(--text-secondary);font-size:14px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 8px}
+.controls label{font-size:13px;color:var(--text-secondary);display:flex;gap:6px;align-items:center}
+select,button{font:inherit;font-size:14px;color:var(--text-primary);background:var(--surface-1);border:1px solid var(--line);
+border-radius:8px;padding:6px 10px;cursor:pointer}
+nav.tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;margin:8px 0 18px;border-bottom:1px solid var(--line);scrollbar-width:thin}
+nav.tabs button{white-space:nowrap;border-radius:99px;border-color:transparent;background:transparent;color:var(--text-secondary)}
+nav.tabs button[aria-selected="true"]{background:var(--text-primary);color:var(--surface-1)}
+section.tab{display:none}section.tab.on{display:block}
+h2{font-size:18px;margin:28px 0 10px}h3{font-size:15px;margin:0 0 4px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.grid2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr))}
+.card{background:var(--surface-1);border:1px solid var(--line);border-radius:14px;padding:16px 18px;min-width:0}
+.k{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--text-secondary)}
+.v{font-size:26px;font-weight:650;margin:4px 0 2px;font-variant-numeric:tabular-nums}
+.n{font-size:13px;color:var(--text-secondary)}.sub{font-size:13px;color:var(--text-secondary);margin:-4px 0 10px}
+.chart{position:relative;height:300px}.chart.tall{height:420px}.chart.short{height:240px}
+.lead{font-size:16px;margin:0 0 6px}ul.ins{margin:0;padding-left:18px}ul.ins li{margin:7px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--text-secondary);font-weight:600}
+td.r,th.r{text-align:right}.scroll{overflow-x:auto}
+.pill{display:inline-flex;gap:4px;align-items:center;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;border:1px solid var(--line)}
+.up{color:var(--critical)}.down{color:var(--good)}
+details{margin-top:10px}summary{cursor:pointer;font-size:13px;color:var(--text-secondary)}
+.note{font-size:12.5px;color:var(--text-secondary);margin-top:8px}
+.warn{border-left:3px solid var(--warning);padding-left:10px}
+.gloss{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.gloss div{font-size:13.5px}.gloss b{display:block;margin-bottom:2px}
+.heat td{text-align:center;font-weight:600;min-width:64px}
+.bar-row{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:13.5px}
+.legend-inline{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--text-secondary);margin:6px 0 0}
+.legend-inline span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:var(--c);vertical-align:-1px}
+footer{margin-top:40px;font-size:12px;color:var(--text-secondary)}
+@media (max-width:600px){.v{font-size:22px}.chart{height:260px}.chart.tall{height:360px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Painel da União</h1>
+  <p id="subtitulo"></p>
+  <div class="controls">
+    <label>De <select id="ano-de"></select></label>
+    <label>Até <select id="ano-ate"></select></label>
+    <label><input type="checkbox" id="real"> Valores em R$ de 2025 (corrigidos pelo IPCA)</label>
+    <button id="tema" type="button" aria-label="Alternar tema claro/escuro">Tema</button>
+  </div>
+</header>
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="resumo" aria-selected="true">Resumo</button>
+  <button role="tab" data-tab="gastos">Para onde vai o dinheiro</button>
+  <button role="tab" data-tab="divida">Dívida e juros</button>
+  <button role="tab" data-tab="credores">Quem são os credores</button>
+  <button role="tab" data-tab="inss">Beneficiários do INSS</button>
+  <button role="tab" data-tab="governos">Governos</button>
+  <button role="tab" data-tab="correlacao">Selic × dívida × PIB</button>
+  <button role="tab" data-tab="ano2026">2026</button>
+  <button role="tab" data-tab="metodo">Fontes e método</button>
+</nav>
+
+<section class="tab on" id="resumo">
+  <div class="grid" id="kpis"></div>
+  <h2>O que está acontecendo</h2>
+  <div class="card"><ul class="ins" id="insights"></ul></div>
+  <h2>Juros, déficit primário e dívida, ano a ano</h2>
+  <div class="grid2">
+    <div class="card"><h3>Juros nominais pagos pelo governo central</h3><p class="sub">R$ bilhões · faixas = presidente no ano</p><div class="chart"><canvas id="c-juros"></canvas></div></div>
+    <div class="card"><h3>Dívida bruta do governo geral</h3><p class="sub">% do PIB, dezembro (ano corrente: último mês)</p><div class="chart"><canvas id="c-dbgg"></canvas></div></div>
+  </div>
+</section>
+
+<section class="tab" id="gastos">
+  <div class="controls"><label>Ano <select id="ano-funcao"></select></label></div>
+  <div class="grid" id="kpis-funcao"></div>
+  <h2>Despesa por área (função de governo)</h2>
+  <div class="card"><p class="sub" id="sub-funcao"></p><div class="chart tall"><canvas id="c-funcoes"></canvas></div>
+    <details><summary>Ver tabela</summary><div class="scroll" id="t-funcoes"></div></details></div>
+  <h2>Investimento: em que a União investe</h2>
+  <div class="grid2">
+    <div class="card"><h3>Investimento por área</h3><p class="sub" id="sub-inv"></p><div class="chart tall"><canvas id="c-inv"></canvas></div></div>
+    <div class="card"><h3>Investimento total ao longo do tempo</h3><p class="sub">R$ bilhões · obras, equipamentos e instalações (GND 4 + inversões)</p><div class="chart tall"><canvas id="c-inv-serie"></canvas></div></div>
+  </div>
+  <h2>O que é cada coisa</h2>
+  <div class="card gloss" id="glossario"></div>
+</section>
+
+<section class="tab" id="divida">
+  <div class="grid" id="kpis-divida"></div>
+  <h2>Por que a dívida cresce</h2>
+  <div class="card"><h3>Variação da Dívida Pública Federal: juros x novas emissões</h3>
+    <p class="sub">R$ bilhões por ano. "Juros apropriados" = custo que se incorpora à dívida; "emissão líquida" = títulos novos menos resgates</p>
+    <div class="chart tall"><canvas id="c-fatores"></canvas></div></div>
+  <h2>Perfil da dívida</h2>
+  <div class="grid2">
+    <div class="card"><h3>Composição por indexador</h3><p class="sub">% da DPF em dezembro · Taxa flutuante = títulos atrelados à Selic</p><div class="chart"><canvas id="c-index"></canvas></div></div>
+    <div class="card"><h3>Custo médio da dívida x Selic média</h3><p class="sub">% ao ano, acumulado em 12 meses</p><div class="chart"><canvas id="c-custo"></canvas></div></div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>Prazo médio da DPF</h3><p class="sub">anos</p><div class="chart short"><canvas id="c-prazo"></canvas></div></div>
+    <div class="card"><h3>Vence em até 12 meses</h3><p class="sub">% do estoque da DPF</p><div class="chart short"><canvas id="c-venc"></canvas></div></div>
+  </div>
+</section>
+
+<section class="tab" id="credores">
+  <div class="card warn"><p class="lead"><b>Não existe lista pública de quanto cada banco tem da dívida.</b></p>
+    <p class="n">O Tesouro divulga os credores por <b>grupo</b> (bancos, fundos, previdência, estrangeiros etc.). O Banco Central divulga o balanço de cada banco, onde
+    "Títulos e Valores Mobiliários" inclui títulos públicos e também outros papéis. Abaixo estão as duas visões, sem misturar.</p></div>
+  <h2>Quem detém a dívida mobiliária (DPMFi)</h2>
+  <div class="grid2">
+    <div class="card"><h3>Participação por grupo de credor</h3><p class="sub">% do estoque em dezembro de cada ano</p><div class="chart tall"><canvas id="c-det"></canvas></div></div>
+    <div class="card"><h3>Situação mais recente</h3><p class="sub" id="sub-det-atual"></p><div id="det-atual"></div>
+      <p class="note" id="det-nota"></p></div>
+  </div>
+  <h2>Para quem vão os juros, na prática</h2>
+  <div class="card gloss" id="quem-recebe"></div>
+  <h2>Maiores carteiras de títulos entre os bancos</h2>
+  <div class="card"><p class="sub" id="sub-bancos"></p><div class="scroll" id="t-bancos"></div>
+    <p class="note">TVM = Títulos e Valores Mobiliários no balanço (inclui títulos públicos federais e outros papéis). É um indicador de tamanho da carteira, não da exposição exata à dívida da União. Controladores: informação societária pública.</p></div>
+</section>
+
+<section class="tab" id="inss">
+  <div class="grid" id="kpis-inss"></div>
+  <h2>Perfil dos benefícios</h2>
+  <div class="grid2">
+    <div class="card"><h3>Benefícios por tipo</h3><p class="sub" id="sub-esp"></p><div class="chart tall"><canvas id="c-esp"></canvas></div></div>
+    <div class="card"><h3>Quanto recebem</h3><p class="sub">quantidade de benefícios por faixa de valor, em salários mínimos (pisos)</p><div class="chart tall"><canvas id="c-faixas"></canvas></div></div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>Quantidade de benefícios</h3><p class="sub">milhões, dezembro de cada ano</p><div class="chart"><canvas id="c-inss-qtd"></canvas></div></div>
+    <div class="card"><h3>Valor médio do benefício</h3><p class="sub">R$ por mês, dezembro de cada ano</p><div class="chart"><canvas id="c-inss-vm"></canvas></div></div>
+  </div>
+  <h2>A conta do INSS</h2>
+  <div class="card"><h3>Benefícios pagos x arrecadação líquida do RGPS</h3><p class="sub">R$ bilhões por ano · a distância entre as linhas é o déficit</p><div class="chart"><canvas id="c-rgps"></canvas></div></div>
+</section>
+
+<section class="tab" id="governos">
+  <p class="n">Resultados por ano com o presidente em exercício. São números, não juízo de gestão: Selic, PIB e choques externos (pandemia, recessões) pesam tanto quanto as decisões de cada governo.</p>
+  <h2>Média por mandato</h2>
+  <div class="card scroll" id="t-mandatos"></div>
+  <h2>Ano a ano</h2>
+  <div class="card scroll" id="t-anos"></div>
+</section>
+
+<section class="tab" id="correlacao">
+  <p class="n">Monte a sua comparação: escolha duas variáveis anuais e veja a correlação. <b>Correlação não é causa</b>, e com cerca de 15 anos a amostra é pequena.</p>
+  <div class="controls">
+    <label>Eixo X <select id="cx"></select></label>
+    <label>Eixo Y <select id="cy"></select></label>
+    <label>Defasagem <select id="lag"><option value="0">mesmo ano</option><option value="1">Y um ano depois</option></select></label>
+  </div>
+  <div class="grid2">
+    <div class="card"><h3 id="t-scatter"></h3><p class="sub" id="r-scatter"></p><div class="chart tall"><canvas id="c-scatter"></canvas></div></div>
+    <div class="card"><h3>Leitura</h3><div id="leitura-corr"></div>
+      <h3 style="margin-top:14px">Selic e juros andam juntos?</h3><p class="sub">Selic média (% a.a.) e juros nominais (% do PIB), em gráficos separados com a mesma escala de anos</p>
+      <div class="chart short"><canvas id="c-selic"></canvas></div><div class="chart short"><canvas id="c-jurospib"></canvas></div></div>
+  </div>
+  <h2>Matriz de correlação</h2>
+  <div class="card scroll"><p class="sub">Coeficiente de Pearson, mesmo ano, anos com dado nos dois lados. Azul = andam juntos; vermelho = andam em sentidos opostos.</p><div id="matriz"></div></div>
+</section>
+
+<section class="tab" id="ano2026">
+  <p class="lead" id="lead-2026"></p>
+  <div class="grid" id="kpis-2026"></div>
+  <h2>2026 x 2025 no mesmo período</h2>
+  <div class="card scroll" id="t-2026"></div>
+  <h2>O que tratar em 2026</h2>
+  <div class="card"><ul class="ins" id="tratar-2026"></ul></div>
+</section>
+
+<section class="tab" id="metodo">
+  <div class="card" id="fontes"></div>
+</section>
+
+<footer id="rodape"></footer>
+</div>
+
+<script type="application/json" id="dados">/*__DADOS__*/</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("dados").textContent);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const SER = () => ["--s1","--s2","--s3","--s4","--s5","--s6","--s7","--s8"].map(css);
+const ANO_C = Math.max(...Object.keys(D.rtn.anual).map(Number));          // ano corrente (parcial)
+const ANO_F = ANO_C - 1;                                                  // último ano fechado
+const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const st = {de: 2015, ate: ANO_C, real: false};
+let charts = {};
+
+// ---------- formatação
+const nf = (v, c=1) => v == null || isNaN(v) ? "–" : v.toLocaleString("pt-BR", {minimumFractionDigits:c, maximumFractionDigits:c});
+const bi = v => v == null ? "–" : (Math.abs(v) >= 1000 ? `R$ ${nf(v/1000,2)} tri` : `R$ ${nf(v,1)} bi`);
+const pc = (v, c=1) => v == null ? "–" : `${nf(v,c)}%`;
+const mi = v => v == null ? "–" : `${nf(v/1e6,1)} mi`;
+const rotAno = a => +a === ANO_C ? `${a}*` : String(a);
+
+// ---------- inflação: índice para trazer valores a R$ de 2025
+const idx = {}; (() => { let f = 1; const anos = Object.keys(D.bcb.anual).map(Number).sort();
+  for (const a of anos) { f *= 1 + (D.bcb.anual[a].ipca || 0)/100; idx[a] = f; } })();
+const R = (v, ano) => (v == null || !st.real) ? v : v * idx[ANO_F] / idx[ano];
+const pib = a => D.bcb.anual[a]?.pib_nominal_bi;
+
+// ---------- anos e presidente
+const anosSel = () => { const o = []; for (let a = st.de; a <= st.ate; a++) o.push(a); return o; };
+const pres = a => D.presidentes[a] || "";
+
+// Faixas de governo atrás dos gráficos anuais
+const faixas = {
+  id: "faixas",
+  beforeDatasetsDraw(ch) {
+    const anos = ch.options.plugins.faixas?.anos; if (!anos) return;
+    const {ctx, chartArea: ca, scales: {x}} = ch; if (!x) return;
+    const passo = anos.length > 1 ? Math.abs(x.getPixelForValue(1) - x.getPixelForValue(0)) : ca.width;
+    let i = 0, alt = 0;
+    while (i < anos.length) {
+      const p = pres(anos[i]); let j = i; while (j + 1 < anos.length && pres(anos[j+1]) === p) j++;
+      const x0 = Math.max(ca.left, x.getPixelForValue(i) - passo/2), x1 = Math.min(ca.right, x.getPixelForValue(j) + passo/2);
+      ctx.save(); ctx.fillStyle = alt++ % 2 ? css("--band") : "rgba(0,0,0,0)"; ctx.fillRect(x0, ca.top, x1 - x0, ca.height);
+      ctx.fillStyle = css("--text-secondary"); ctx.font = "11px system-ui"; ctx.textAlign = "center";
+      if (ch.options.plugins.faixas.rotulo !== false) {
+        const opcoes = [p.replace(" / ", "/"), p.split(" / ").map(n => n.slice(0, 1)).join("/"), p.slice(0, 4) + "."];
+        const cabe = opcoes.find(t => ctx.measureText(t).width + 6 <= x1 - x0);
+        if (cabe) ctx.fillText(cabe, (x0 + x1)/2, ca.top + 11);
+      }
+      ctx.restore(); i = j + 1;
+    }
+  }
+};
+Chart.register(faixas);
+
+function base(tipo, extra = {}) {
+  const tx = css("--text-secondary"), gr = css("--grid");
+  return Object.assign({
+    responsive: true, maintainAspectRatio: false, animation: false,
+    interaction: {mode: tipo === "scatter" ? "nearest" : "index", intersect: tipo === "scatter"},
+    plugins: {legend: {labels: {color: tx, boxWidth: 10, boxHeight: 10, useBorderRadius: true, borderRadius: 3}},
+              tooltip: {}},
+    scales: {x: {ticks: {color: tx}, grid: {display: false}, border: {color: gr}},
+             y: {ticks: {color: tx}, grid: {color: gr}, border: {display: false}}}
+  }, extra);
+}
+function desenhar(id, cfg) { if (charts[id]) charts[id].destroy(); charts[id] = new Chart(document.getElementById(id), cfg); }
+const linha = (label, data, cor, extra={}) => Object.assign({label, data, borderColor: cor, backgroundColor: cor, borderWidth: 2,
+  pointRadius: 4, pointHoverRadius: 6, tension: .25, spanGaps: true}, extra);
+const barra = (label, data, cor, extra={}) => Object.assign({label, data, backgroundColor: cor, borderRadius: 4, borderSkipped: "start",
+  borderColor: css("--surface-1"), borderWidth: {top: 0, bottom: 0, left: 1, right: 1}}, extra);
+const yTick = f => ({grace: "8%", ticks: {color: css("--text-secondary"), callback: v => f(v)}, grid: {color: css("--grid")}, border: {display: false}});
+const parcialCor = (s, cor) => s.map(x => x.parcial ? cor + "66" : cor);   // ano parcial = mesma cor, mais clara
+const kpi = (k, v, n="") => `<div class="card"><div class="k">${k}</div><div class="v">${v}</div><div class="n">${n}</div></div>`;
+const delta = (a, b, inv=false) => { if (a == null || b == null || !b) return ""; const d = (a/b - 1)*100;
+  const ruim = inv ? d < 0 : d > 0; return `<span class="pill ${ruim ? "up" : "down"}">${d >= 0 ? "▲" : "▼"} ${nf(Math.abs(d),1)}%</span>`; };
+function tabela(linhas, cols) {
+  return `<table><tr>${cols.map(c => `<th class="${c.r ? "r" : ""}">${c.t}</th>`).join("")}</tr>` +
+    linhas.map(l => `<tr>${cols.map(c => `<td class="${c.r ? "r" : ""}">${c.f ? c.f(l[c.k], l) : (l[c.k] ?? "–")}</td>`).join("")}</tr>`).join("") + "</table>";
+}
+
+// ---------- séries anuais derivadas (base para todas as abas)
+function serie() {
+  return anosSel().map(a => {
+    const t = D.rtn.anual[a] || {}, b = D.bcb.anual[a] || {}, p = pib(a), r = D.rmd.dezembro[a] || {}, f = D.fatores.anual[a] || {};
+    const tAnt = D.rtn.anual[a-1], ipca = b.ipca;
+    const recReal = tAnt && t.meses === 12 && tAnt.meses === 12 ? ((t.receita_liquida / tAnt.receita_liquida) / (1 + ipca/100) - 1) * 100 : null;
+    const dbAnt = D.bcb.anual[a-1]?.dbgg_pib;
+    return {ano: a, pres: pres(a), parcial: a === ANO_C, meses: t.meses,
+      juros: t.juros_nominais != null ? -t.juros_nominais : null, primario: t.primario, receita_liquida: t.receita_liquida,
+      despesa: t.despesa_total, beneficios: t.beneficios_prev, rgps_arrec: t.arrecadacao_rgps, investimento: t.investimento,
+      juros_pib: p && t.juros_nominais != null && t.meses === 12 ? -t.juros_nominais / p * 100 : null,
+      primario_pib: p && t.meses === 12 ? t.primario / p * 100 : null,
+      selic: b.selic_media, selic_fim: b.selic_fim, ipca, pib_real: b.pib_real, dbgg: b.dbgg_pib, dlsp: b.dlsp_pib,
+      delta_dbgg: b.dbgg_pib != null && dbAnt != null && a !== ANO_C ? b.dbgg_pib - dbAnt : null, receita_real: recReal,
+      custo_divida: r.custo_medio_pct ?? (a === ANO_C ? D.rmd.atual?.custo_medio_pct : null),
+      flutuante: r.indexadores?.["Taxa Flutuante"]?.pct ?? (a === ANO_C ? D.rmd.atual?.indexadores?.["Taxa Flutuante"]?.pct : null),
+      juros_aprop: f.juros_apropriados_bi, emissao_liq: f.emissao_liquida_bi, estoque_dpf: f.estoque_bi};
+  });
+}
+
+// ================= RESUMO
+function resumo() {
+  const s = serie(), f = D.rtn.anual[ANO_F], b = D.bcb.anual[ANO_F], bc = D.bcb.anual[ANO_C], y = D.rtn.ytd;
+  const u = D.siconfi.uniao[ANO_F], mes = MESES[D.rtn.mes_ref - 1];
+  document.getElementById("kpis").innerHTML = [
+    kpi(`Juros nominais ${ANO_F}`, bi(-f.juros_nominais), `${pc(-f.juros_nominais / pib(ANO_F) * 100)} do PIB`),
+    kpi(`Resultado primário ${ANO_F}`, bi(f.primario), "receitas menos despesas, sem juros"),
+    kpi("Dívida bruta (governo geral)", pc(bc.dbgg_pib), `${MESES[bc.dbgg_mes-1]}/${ANO_C} · era ${pc(b.dbgg_pib)} em dez/${ANO_F}`),
+    kpi("Selic", pc(bc.selic_fim, 2), `${MESES[bc.meses-1]}/${ANO_C} · média ${ANO_F}: ${pc(b.selic_media)}`),
+    kpi(`Déficit do INSS ${ANO_F}`, bi((f.beneficios_prev - f.arrecadacao_rgps)), "benefícios menos arrecadação"),
+    kpi(`Juros ${ANO_C} (jan–${mes})`, bi(-y[ANO_C].juros_nominais), `${delta(-y[ANO_C].juros_nominais, -y[ANO_F].juros_nominais)} vs. mesmo período de ${ANO_F}`),
+  ].join("");
+  const ult = s.filter(x => !x.parcial && x.juros_pib != null), j0 = ult[0], j1 = ult[ult.length - 1];
+  const det = D.rmd.dezembro[ANO_F].detentores, idxF = D.rmd.dezembro[ANO_F].indexadores, idx15 = D.rmd.dezembro[2015]?.indexadores;
+  const fat = D.fatores.anual[ANO_F];
+  const ins = [
+    `<b>O peso está nos juros, não no déficit do dia a dia.</b> Em ${ANO_F}, o governo central gastou ${bi(-f.juros_nominais)} com juros, contra um déficit primário de ${bi(-f.primario)}: os juros foram ${nf(f.juros_nominais / f.primario, 0)} vezes maiores.`,
+    `<b>Os juros foram de ${pc(j0.juros_pib)} para ${pc(j1.juros_pib)} do PIB</b> entre ${j0.ano} e ${j1.ano}, acompanhando a Selic média, que foi de ${pc(j0.selic)} para ${pc(j1.selic)}.`,
+    `<b>Quase metade da dívida acompanha a Selic.</b> Os títulos de taxa flutuante eram ${pc(idx15?.["Taxa Flutuante"]?.pct)} da dívida federal em 2015 e chegaram a ${pc(idxF["Taxa Flutuante"].pct)} em ${ANO_F}. Por isso, cada alta de juros encarece rápido o estoque inteiro.`,
+    `<b>Em ${ANO_F}, a Dívida Pública Federal cresceu ${bi(fat.variacao_bi)}:</b> ${bi(fat.juros_apropriados_bi)} vieram de juros incorporados e ${bi(fat.emissao_liquida_bi)} de emissões líquidas.`,
+    `<b>Quem financia:</b> bancos (${pc(det["Instituições Financeiras"].pct)}), previdência (${pc(det["Previdência"].pct)}), fundos (${pc(det["Fundos de Investimento"].pct)}) e estrangeiros (${pc(det["Não-residentes"].pct)}). Por trás dos fundos e da previdência estão cotistas e futuros aposentados.`,
+    `<b>Previdência:</b> ${nf(D.beps.atual.especies.total.qtd/1e6,1)} milhões de benefícios em ${MESES[D.beps.atual.mes-1]}/${D.beps.atual.ano}; ${pc(D.beps.atual.faixas["=1"].pct + (D.beps.atual.faixas["<1"]?.pct||0))} pagam até 1 salário mínimo. O INSS fechou ${ANO_F} com déficit de ${bi(f.beneficios_prev - f.arrecadacao_rgps)}.`,
+    `<b>Investimento é residual:</b> ${bi(f.investimento)} em ${ANO_F}, ${pc(f.investimento / f.despesa_total * 100)} da despesa total do governo central.`,
+  ];
+  document.getElementById("insights").innerHTML = ins.map(t => `<li>${t}</li>`).join("");
+  const labels = s.map(x => rotAno(x.ano));
+  desenhar("c-juros", {type: "bar", data: {labels, datasets: [barra("Juros nominais", s.map(x => R(x.juros, x.ano)), parcialCor(s, css("--s2")))]},
+    options: base("bar", {plugins: {faixas: {anos: s.map(x => x.ano)}, legend: {display: false},
+      tooltip: {callbacks: {label: c => `${bi(c.raw)} · ${pres(s[c.dataIndex].ano)}${s[c.dataIndex].parcial ? " (parcial)" : ""}`}}},
+      scales: {x: base().scales.x, y: yTick(bi)}})});
+  desenhar("c-dbgg", {type: "line", data: {labels, datasets: [linha("Dívida bruta (% PIB)", s.map(x => x.dbgg), css("--s1"))]},
+    options: base("line", {plugins: {faixas: {anos: s.map(x => x.ano)}, legend: {display: false},
+      tooltip: {callbacks: {label: c => `${pc(c.raw)} do PIB · ${pres(s[c.dataIndex].ano)}`}}}, scales: {x: base().scales.x, y: yTick(v => v + "%")}})});
+}
+
+// ================= GASTOS POR FUNÇÃO
+const GLOSS = {
+  "Encargos Especiais": "Despesas sem contrapartida em serviço: juros e amortização da dívida, transferências constitucionais a estados e municípios (FPE, FPM) e a complementação do FUNDEB.",
+  "Previdência Social": "Aposentadorias e pensões do INSS (Previdência Básica) e dos servidores federais civis e militares (Regime Estatutário).",
+  "Assistência Social": "BPC/LOAS para idosos e pessoas com deficiência de baixa renda e o Bolsa Família.",
+  "Saúde": "SUS: atenção básica, hospitais e ambulatórios, vacinas e medicamentos, vigilância epidemiológica. Boa parte é repassada a estados e municípios.",
+  "Educação": "Universidades e institutos federais, Fies, livros e merenda (FNDE). A complementação do FUNDEB à educação básica aparece em Encargos Especiais.",
+  "Segurança Pública": "Polícia Federal, Polícia Rodoviária Federal, Força Nacional e Fundo Nacional de Segurança. A maior parte da segurança é paga pelos estados (polícias militar e civil).",
+  "Defesa Nacional": "Exército, Marinha e Aeronáutica: pessoal ativo e projetos (aviões, submarinos, blindados).",
+  "Trabalho": "Seguro-desemprego e abono salarial.",
+  "Investimento": "Obras, equipamentos e instalações (GND 4). Não inclui juros nem pessoal. Ex.: rodovias (Transporte), quartéis e aeronaves (Defesa), hospitais (Saúde), campi (Educação).",
+};
+function gastos() {
+  const sel = document.getElementById("ano-funcao"), ano = +sel.value, F = D.siconfi.funcoes[ano], fx = F.funcoes;
+  const enc = fx["Encargos Especiais"]?.sub || {}, divida = (enc["Serviço da Dívida Interna"]||0) + (enc["Serviço da Dívida Externa"]||0);
+  const parcial = F.bim !== 6, quando = parcial ? `até o ${F.bim}º bimestre de ${ano}` : `${ano}`;
+  const v = n => fx[n]?.total_bi;
+  document.getElementById("kpis-funcao").innerHTML = [
+    kpi("Serviço da dívida no orçamento", bi(R(divida, ano)), `juros + amortização pagos · ${quando}. Os juros nominais do Resumo são maiores porque incluem a parte que vira dívida nova`),
+    kpi("Previdência Social", bi(R(v("Previdência Social"), ano)), quando),
+    kpi("Saúde", bi(R(v("Saúde"), ano)), `${nf(divida / v("Saúde"), 1)}x menor que o serviço da dívida`),
+    kpi("Educação", bi(R(v("Educação"), ano)), `+ ${bi(R(enc["Transferências para a Educação Básica"], ano))} do FUNDEB (em Encargos)`),
+    kpi("Segurança Pública", bi(R(v("Segurança Pública"), ano)), "esfera federal (PF, PRF, Força Nacional)"),
+    kpi("Defesa Nacional", bi(R(v("Defesa Nacional"), ano)), quando),
+  ].join("");
+  // Encargos Especiais aberto em dívida e transferências para não esconder o que é dívida
+  const itens = Object.entries(fx).filter(([n]) => n !== "Encargos Especiais").map(([n, x]) => ({n, v: x.total_bi}));
+  itens.push({n: "Dívida: juros e amortização", v: divida, destaque: true},
+             {n: "Transferências a estados e municípios", v: (enc["Transferências"]||0)},
+             {n: "FUNDEB (complementação da União)", v: enc["Transferências para a Educação Básica"]||0},
+             {n: "Outros encargos especiais", v: enc["Outros Encargos Especiais"]||0});
+  itens.sort((a, b) => b.v - a.v);
+  const top = itens.slice(0, 16), tot = itens.reduce((s, x) => s + x.v, 0);
+  document.getElementById("sub-funcao").textContent = `Despesa liquidada ${quando}, R$ bilhões${st.real ? " de 2025" : ""}. Encargos Especiais aparece aberto em dívida, transferências e FUNDEB. Fonte: RREO Anexo 2 (SICONFI).`;
+  desenhar("c-funcoes", {type: "bar", data: {labels: top.map(x => x.n), datasets: [barra("Despesa liquidada", top.map(x => R(x.v, ano)),
+      top.map(x => x.destaque ? css("--s2") : css("--s1")))]},
+    options: base("bar", {indexAxis: "y", plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${bi(c.raw)} · ${pc(top[c.dataIndex].v / tot * 100)} do total`}}},
+      scales: {x: yTick(bi), y: {ticks: {color: css("--text-primary"), autoSkip: false}, grid: {display: false}}}})});
+  document.getElementById("t-funcoes").innerHTML = tabela(itens.map(x => ({...x, p: x.v / tot * 100})),
+    [{t: "Área", k: "n"}, {t: "R$ bi", k: "v", r: 1, f: x => nf(R(x, ano), 1)}, {t: "% do total", k: "p", r: 1, f: x => pc(x)}]);
+  // investimento por função (RTN, ano completo ou acumulado)
+  const inv = (ano === ANO_C ? D.rtn.ytd[ANO_C] : D.rtn.anual[ano])?.inv_funcao || {};
+  const iv = Object.entries(inv).map(([n, x]) => ({n, v: x})).filter(x => x.v > 0.05).sort((a, b) => b.v - a.v).slice(0, 12);
+  document.getElementById("sub-inv").textContent = `R$ bilhões em ${ano === ANO_C ? `${ano} (jan–${MESES[D.rtn.mes_ref-1]})` : ano} · fonte: RTN, Tabela 1.3`;
+  desenhar("c-inv", {type: "bar", data: {labels: iv.map(x => x.n), datasets: [barra("Investimento", iv.map(x => R(x.v, ano)), css("--s3"))]},
+    options: base("bar", {indexAxis: "y", plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => bi(c.raw)}}},
+      scales: {x: {...yTick(v => nf(v, 0)), ticks: {color: css("--text-secondary"), maxRotation: 0, maxTicksLimit: 6, callback: v => nf(v, 0)}}, y: {ticks: {color: css("--text-primary"), autoSkip: false}, grid: {display: false}}}})});
+  const s = serie();
+  desenhar("c-inv-serie", {type: "bar", data: {labels: s.map(x => rotAno(x.ano)), datasets: [barra("Investimento", s.map(x => R(x.investimento, x.ano)), parcialCor(s, css("--s3")))]},
+    options: base("bar", {plugins: {faixas: {anos: s.map(x => x.ano)}, legend: {display: false}, tooltip: {callbacks: {label: c => `${bi(c.raw)} · ${pres(s[c.dataIndex].ano)}`}}},
+      scales: {x: base().scales.x, y: yTick(bi)}})});
+  document.getElementById("glossario").innerHTML = Object.entries(GLOSS).map(([k, t]) => `<div><b>${k}</b>${t}</div>`).join("");
+}
+
+// ================= DÍVIDA
+function divida() {
+  const s = serie().filter(x => x.juros_aprop != null), a = D.rmd.atual, r = D.rmd.dezembro[ANO_F], fc = D.fatores.anual[ANO_C];
+  document.getElementById("kpis-divida").innerHTML = [
+    kpi("Dívida Pública Federal", bi(fc.estoque_bi), `${D.fatores.ultimo_mes} · dez/${ANO_F}: ${bi(D.fatores.anual[ANO_F].estoque_bi)}`),
+    kpi("Custo médio do estoque", pc(a.custo_medio_pct, 2), `12 meses até ${MESES[a.mes-1]}/${a.ano}`),
+    kpi("Atrelada à Selic", pc(a.indexadores["Taxa Flutuante"].pct), `${MESES[a.mes-1]}/${a.ano} · meta do PAF: 49% a 53%`),
+    kpi("Prazo médio", `${nf(a.prazo_medio_anos, 2)} anos`, `vence em 12 meses: ${pc(a.vincendo_12m_pct)}`),
+    kpi("Colchão de liquidez", `${nf(a.reserva_liquidez_meses, 1)} meses`, "de vencimentos cobertos pelo caixa"),
+  ].join("");
+  const labels = s.map(x => rotAno(x.ano));
+  desenhar("c-fatores", {type: "bar", data: {labels, datasets: [
+      barra("Juros apropriados", s.map(x => R(x.juros_aprop, x.ano)), css("--s2")),
+      barra("Emissão líquida (emissões − resgates)", s.map(x => R(x.emissao_liq, x.ano)), css("--s1"))]},
+    options: base("bar", {plugins: {faixas: {anos: s.map(x => x.ano)}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${bi(c.raw)}`,
+      footer: it => `Variação total: ${bi(it.reduce((t, i) => t + i.raw, 0))} · ${pres(s[it[0].dataIndex].ano)}`}}},
+      scales: {x: {...base().scales.x, stacked: true}, y: {...yTick(bi), stacked: true}}})});
+  const anosR = Object.keys(D.rmd.dezembro).map(Number).filter(x => x >= st.de && x <= st.ate);
+  const lab2 = [...anosR.map(String), ...(a && ANO_C <= st.ate ? [`${MESES[a.mes-1]}/${a.ano}`] : [])];
+  const fonte = [...anosR.map(x => D.rmd.dezembro[x]), ...(a && ANO_C <= st.ate ? [a] : [])];
+  const nomes = ["Taxa Flutuante", "Índice de Preços", "Prefixado", "Câmbio"], cores = [css("--s2"), css("--s1"), css("--s3"), css("--s4")];
+  desenhar("c-index", {type: "bar", data: {labels: lab2, datasets: nomes.map((n, i) => barra(n === "Taxa Flutuante" ? "Selic (flutuante)" : n,
+      fonte.map(x => x.indexadores?.[n]?.pct), cores[i]))},
+    options: base("bar", {plugins: {faixas: {anos: [...anosR, ...(lab2.length > anosR.length ? [ANO_C] : [])], rotulo: false}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${pc(c.raw)}`}}},
+      scales: {x: {...base().scales.x, stacked: true}, y: {...yTick(v => v + "%"), stacked: true, max: 100}}})});
+  const sc = serie();
+  desenhar("c-custo", {type: "line", data: {labels: sc.map(x => rotAno(x.ano)), datasets: [
+      linha("Custo médio da DPF", sc.map(x => x.custo_divida), css("--s2")), linha("Selic média", sc.map(x => x.selic), css("--s1"))]},
+    options: base("line", {plugins: {faixas: {anos: sc.map(x => x.ano)}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${pc(c.raw, 2)}`}}},
+      scales: {x: base().scales.x, y: yTick(v => v + "%")}})});
+  const lin = (id, k, f) => desenhar(id, {type: "line", data: {labels: lab2, datasets: [linha("", fonte.map(x => x[k]), css("--s1"))]},
+    options: base("line", {plugins: {legend: {display: false}, faixas: {anos: [...anosR, ...(lab2.length > anosR.length ? [ANO_C] : [])]}, tooltip: {callbacks: {label: c => f(c.raw)}}},
+      scales: {x: base().scales.x, y: yTick(f)}})});
+  lin("c-prazo", "prazo_medio_anos", v => `${nf(v, 2)} anos`); lin("c-venc", "vincendo_12m_pct", v => pc(v));
+}
+
+// ================= CREDORES
+const COR_GRUPO = {"Instituições Financeiras": "--s1", "Previdência": "--s2", "Fundos de Investimento": "--s3", "Não-residentes": "--s4",
+  "Seguradoras": "--s5", "Governo": "--s6", "Outros": "--s7", "Outros (inclui Governo)": "--s7", "Tesouro Direto": "--s8"};
+function credores() {
+  const anos = Object.keys(D.rmd.dezembro).map(Number).filter(x => x >= st.de && x <= Math.min(st.ate, ANO_F));
+  const grupos = ["Instituições Financeiras", "Previdência", "Fundos de Investimento", "Não-residentes", "Seguradoras", "Governo", "Outros"];
+  desenhar("c-det", {type: "bar", data: {labels: anos.map(String), datasets: grupos.map(g => barra(g,
+      anos.map(a => D.rmd.dezembro[a].detentores[g]?.pct), css(COR_GRUPO[g])))},
+    options: base("bar", {plugins: {faixas: {anos, rotulo: false}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${pc(c.raw)} · ${bi(D.rmd.dezembro[anos[c.dataIndex]].detentores[c.dataset.label]?.bi)}`}}},
+      scales: {x: {...base().scales.x, stacked: true}, y: {...yTick(v => v + "%"), stacked: true, max: 100}}})});
+  const a = D.rmd.atual, det = Object.entries(a.detentores).sort((x, y) => y[1].pct - x[1].pct);
+  document.getElementById("sub-det-atual").textContent = `${MESES[a.mes-1]}/${a.ano} · estoque da DPMFi ≈ ${bi(a.dpmfi_total_bi)}`;
+  document.getElementById("det-atual").innerHTML = det.map(([n, x], i) =>
+    `<div class="bar-row"><div style="width:44%">${n}${x.derivado ? " ¹" : ""}</div><div style="flex:1;background:var(--grid);border-radius:4px;height:10px">
+     <div style="width:${x.pct / det[0][1].pct * 100}%;height:10px;border-radius:4px;background:var(${COR_GRUPO[n] || "--s7"})"></div></div>
+     <div style="width:132px;text-align:right;white-space:nowrap">${pc(x.pct)} · ${bi(x.bi)}</div></div>`).join("");
+  document.getElementById("det-nota").innerHTML = `Desde 2026 o Tesouro publica estas tabelas como imagem; os números vêm do texto do relatório. ¹ Resíduo calculado (inclui Governo). ` +
+    `Novidade de 2026: o grupo <b>Tesouro Direto</b> (pessoas físicas) aparece separado. Não-residentes têm ${pc(a.nao_residentes_prefixado_pct)} da carteira em prefixados; a Previdência, ${pc(a.previdencia_indice_precos_pct)} em títulos de inflação.`;
+  const QR = {
+    "Instituições Financeiras": "Bancos usam títulos para aplicar o dinheiro dos depositantes e lastrear operações com o Banco Central. O juro remunera o banco, e parte volta aos clientes em CDB e poupança.",
+    "Previdência": "Fundos de pensão (Previ, Petros, Funcef) e previdência privada (PGBL/VGBL). O juro paga aposentadorias futuras de trabalhadores e servidores.",
+    "Fundos de Investimento": "Fundos DI, renda fixa e multimercado. O juro vai para os cotistas: pessoas físicas, empresas e outros investidores.",
+    "Não-residentes": "Investidores estrangeiros, sobretudo em títulos prefixados. Ganham com o juro e assumem o risco do câmbio.",
+    "Tesouro Direto / pessoas físicas": "Investidores pessoa física que compram títulos direto pelo Tesouro Direto.",
+    "Governo e seguradoras": "Fundos públicos (FGTS, FAT) e seguradoras que guardam reservas para pagar sinistros.",
+  };
+  document.getElementById("quem-recebe").innerHTML = Object.entries(QR).map(([k, t]) => `<div><b>${k}</b>${t}</div>`).join("");
+  const bk = D.bancos;
+  document.getElementById("sub-bancos").textContent = `Conglomerados prudenciais · data-base ${bk.anomes.slice(4)}/${bk.anomes.slice(0,4)} · fonte: IF.data (Banco Central)`;
+  document.getElementById("t-bancos").innerHTML = tabela(bk.top.slice(0, 12).map((x, i) => ({...x, i: i + 1, share: x.tvm_bi / bk.total_tvm_bi * 100})), [
+    {t: "#", k: "i"}, {t: "Grupo", k: "grupo"}, {t: "Tipo", k: "tipo"}, {t: "TVM", k: "tvm_bi", r: 1, f: bi},
+    {t: "% do sistema", k: "share", r: 1, f: v => pc(v)}, {t: "Ativo total", k: "ativo_total_bi", r: 1, f: bi}, {t: "Controlador", k: "controlador", f: v => `<span style="white-space:normal;display:inline-block;min-width:260px">${v}</span>`}]);
+}
+
+// ================= INSS
+function inss() {
+  const A = D.beps.atual, E = A.especies, Fx = A.faixas, P = D.beps.dez_ano_anterior;
+  const ate1 = (Fx["=1"]?.pct || 0) + (Fx["<1"]?.pct || 0), ate2 = ate1 + (Fx["1 -| 2"]?.pct || 0);
+  document.getElementById("kpis-inss").innerHTML = [
+    kpi("Benefícios pagos", `${nf(E.total.qtd/1e6, 2)} mi`, `${MESES[A.mes-1]}/${A.ano} · ${delta(E.total.qtd, P.especies.total.qtd)} vs dez/${P.ano}`),
+    kpi("Valor médio", `R$ ${nf(E.total.valor_medio, 0)}`, (() => { const u = A.serie_dezembro[P.ano];
+      return u ? `por mês · dez/${P.ano}: urbano R$ ${nf(u.valor_medio_urbana, 0)}, rural R$ ${nf(u.valor_medio_rural, 0)}` : "por mês"; })()),
+    kpi("Até 1 salário mínimo", pc(ate1), `até 2 salários: ${pc(ate2)}`),
+    kpi("Rurais", pc(E.total.rural / E.total.qtd * 100), `${nf(E.total.rural/1e6, 1)} mi de benefícios`),
+    kpi("BPC/LOAS (assistencial)", `${nf(E.assistenciais.qtd/1e6, 2)} mi`, "idosos e pessoas com deficiência de baixa renda"),
+  ].join("");
+  const esp = [["Aposentadoria por idade", "apos_idade"], ["Aposentadoria por tempo de contribuição", "apos_tempo"], ["Aposentadoria por invalidez", "apos_invalidez"],
+    ["Pensão por morte", "pensoes"], ["Auxílios (doença, acidente, reclusão)", "auxilios"], ["Acidentários", "acidentarios"],
+    ["BPC/LOAS deficiência", "loas_deficiencia"], ["BPC/LOAS idoso", "loas_idoso"], ["Salário-maternidade", "salario_maternidade"]]
+    .map(([n, k]) => ({n, q: E[k]?.qtd, vm: E[k]?.valor_medio})).filter(x => x.q).sort((a, b) => b.q - a.q);
+  document.getElementById("sub-esp").textContent = `milhões de benefícios, ${MESES[A.mes-1]}/${A.ano} · passe o mouse para ver o valor médio`;
+  desenhar("c-esp", {type: "bar", data: {labels: esp.map(x => x.n), datasets: [barra("Benefícios", esp.map(x => x.q / 1e6), css("--s1"))]},
+    options: base("bar", {indexAxis: "y", plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${nf(c.raw, 2)} mi · valor médio R$ ${nf(esp[c.dataIndex].vm, 0)}`}}},
+      scales: {x: yTick(v => nf(v, 0) + " mi"), y: {ticks: {color: css("--text-primary"), autoSkip: false}, grid: {display: false}}}})});
+  const ordem = ["<1", "=1", "1 -| 2", "2 -| 3", "3 -| 4", "4 -| 5", "5 -| 6"], nomes = {"<1": "menos de 1", "=1": "exatamente 1", "1 -| 2": "1 a 2", "2 -| 3": "2 a 3", "3 -| 4": "3 a 4", "4 -| 5": "4 a 5", "5 -| 6": "5 a 6"};
+  const fx = ordem.filter(k => Fx[k]);
+  desenhar("c-faixas", {type: "bar", data: {labels: fx.map(k => nomes[k]), datasets: [barra("Benefícios", fx.map(k => Fx[k].qtd / 1e6), fx.map(k => k === "=1" ? css("--s2") : css("--s1")))]},
+    options: base("bar", {plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${nf(c.raw, 2)} mi · ${pc(Fx[fx[c.dataIndex]].pct)}`}}},
+      scales: {x: base().scales.x, y: yTick(v => nf(v, 0) + " mi")}})});
+  const sd = A.serie_dezembro, anos = Object.keys(sd).map(Number).filter(a => a >= Math.min(st.de, 2010) && a <= st.ate);
+  const opt = f => base("line", {plugins: {faixas: {anos}, legend: {display: true}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${f(c.raw)}`}}}, scales: {x: base().scales.x, y: yTick(f)}});
+  desenhar("c-inss-qtd", {type: "line", data: {labels: anos.map(String), datasets: [linha("Urbanos", anos.map(a => sd[a].urbana / 1e6), css("--s1")),
+      linha("Rurais", anos.map(a => sd[a].rural / 1e6), css("--s2"))]}, options: opt(v => nf(v, 1) + " mi")});
+  desenhar("c-inss-vm", {type: "line", data: {labels: anos.map(String), datasets: [linha("Urbano", anos.map(a => R(sd[a].valor_medio_urbana, a)), css("--s1")),
+      linha("Rural", anos.map(a => R(sd[a].valor_medio_rural, a)), css("--s2"))]}, options: opt(v => "R$ " + nf(v, 0))});
+  const s = serie().filter(x => x.beneficios != null && !x.parcial);
+  desenhar("c-rgps", {type: "line", data: {labels: s.map(x => rotAno(x.ano)), datasets: [
+      linha("Benefícios previdenciários pagos", s.map(x => R(x.beneficios, x.ano)), css("--s2")),
+      linha("Arrecadação líquida do RGPS", s.map(x => R(x.rgps_arrec, x.ano)), css("--s1"))]},
+    options: base("line", {plugins: {faixas: {anos: s.map(x => x.ano)}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${bi(c.raw)}`,
+      footer: it => `Déficit: ${bi(it[0].raw - it[1].raw)} · ${pres(s[it[0].dataIndex].ano)}`}}}, scales: {x: base().scales.x, y: yTick(bi)}})});
+}
+
+// ================= GOVERNOS
+function governos() {
+  const s = serie().filter(x => !x.parcial || x.ano === ANO_C);
+  const cols = [{t: "Ano", k: "ano", f: (v, l) => rotAno(v)}, {t: "Presidente", k: "pres"}, {t: "Contexto", k: "ano", f: v => D.eventos[v] || ""},
+    {t: "PIB real", k: "pib_real", r: 1, f: v => pc(v)}, {t: "IPCA", k: "ipca", r: 1, f: v => pc(v)}, {t: "Selic média", k: "selic", r: 1, f: v => pc(v)},
+    {t: "Primário % PIB", k: "primario_pib", r: 1, f: v => pc(v, 2)}, {t: "Juros % PIB", k: "juros_pib", r: 1, f: v => pc(v, 2)},
+    {t: "Dívida bruta % PIB", k: "dbgg", r: 1, f: v => pc(v)}, {t: "Δ dívida (p.p.)", k: "delta_dbgg", r: 1, f: v => v == null ? "–" : (v > 0 ? "+" : "") + nf(v, 1)},
+    {t: "Receita real", k: "receita_real", r: 1, f: v => pc(v)}];
+  document.getElementById("t-anos").innerHTML = tabela(s, cols) + `<p class="note">* ${ANO_C}: parcial (jan–${MESES[D.rtn.mes_ref-1]} no RTN; dívida até ${MESES[D.bcb.anual[ANO_C].dbgg_mes-1]}). PIB real de ${ANO_C} ainda não divulgado. Receita real = receita líquida corrigida pelo IPCA.</p>`;
+  const grupos = [{n: "Dilma (2015–2016)", anos: [2015, 2016]}, {n: "Temer (2017–2018)", anos: [2017, 2018]},
+    {n: "Bolsonaro (2019–2022)", anos: [2019, 2020, 2021, 2022]}, {n: `Lula 3 (2023–${ANO_F})`, anos: Array.from({length: ANO_F - 2022}, (_, i) => 2023 + i)}];
+  const media = (arr, k) => { const v = arr.map(x => x[k]).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const todas = serie();
+  const linhas = grupos.map(g => { const xs = todas.filter(x => g.anos.includes(x.ano)); const ini = D.bcb.anual[g.anos[0] - 1]?.dbgg_pib, fim = D.bcb.anual[g.anos[g.anos.length - 1]]?.dbgg_pib;
+    return {n: g.n, pib: media(xs, "pib_real"), ipca: media(xs, "ipca"), selic: media(xs, "selic"), prim: media(xs, "primario_pib"), juros: media(xs, "juros_pib"),
+      dd: ini != null && fim != null ? fim - ini : null, ini, fim}; });
+  document.getElementById("t-mandatos").innerHTML = tabela(linhas, [{t: "Período", k: "n"}, {t: "PIB real (média)", k: "pib", r: 1, f: v => pc(v)},
+    {t: "IPCA (média)", k: "ipca", r: 1, f: v => pc(v)}, {t: "Selic (média)", k: "selic", r: 1, f: v => pc(v)},
+    {t: "Primário % PIB (média)", k: "prim", r: 1, f: v => pc(v, 2)}, {t: "Juros % PIB (média)", k: "juros", r: 1, f: v => pc(v, 2)},
+    {t: "Dívida bruta: início → fim", k: "dd", r: 1, f: (v, l) => `${pc(l.ini)} → ${pc(l.fim)} (${v > 0 ? "+" : ""}${nf(v, 1)} p.p.)`}]) +
+    `<p class="note">Dilma: considera 2015–2016 (início da série deste painel). Em 2016 governaram Dilma (até maio) e Temer. 2020 inclui a pandemia; Lula 3 inclui o pagamento de precatórios atrasados em 2023.</p>`;
+}
+
+// ================= CORRELAÇÃO
+const VARS = {selic: "Selic média (% a.a.)", juros_pib: "Juros nominais (% do PIB)", delta_dbgg: "Variação da dívida bruta (p.p. do PIB)",
+  dbgg: "Dívida bruta (% do PIB)", receita_real: "Receita líquida, crescimento real (%)", pib_real: "PIB, crescimento real (%)",
+  primario_pib: "Resultado primário (% do PIB)", ipca: "IPCA (%)", custo_divida: "Custo médio da dívida (%)", flutuante: "Dívida atrelada à Selic (% do total)"};
+function pearson(xs, ys) { const n = xs.length; if (n < 4) return null; const mx = xs.reduce((a, b) => a + b) / n, my = ys.reduce((a, b) => a + b) / n;
+  let sxy = 0, sxx = 0, syy = 0; for (let i = 0; i < n; i++) { sxy += (xs[i]-mx)*(ys[i]-my); sxx += (xs[i]-mx)**2; syy += (ys[i]-my)**2; } return sxy / Math.sqrt(sxx * syy); }
+function pares(kx, ky, lag) { const s = serieCorr(); const out = [];
+  for (const p of s) { const q = s.find(x => x.ano === p.ano + lag); if (q && p[kx] != null && q[ky] != null) out.push({x: p[kx], y: q[ky], ano: p.ano}); } return out; }
+function serieCorr() { const sv = st.de; st.de = 2010; const s = serie().filter(x => !x.parcial); st.de = sv; return s.filter(x => x.ano >= Math.min(sv, 2010)); }
+function forca(r) { const a = Math.abs(r); return a >= .7 ? "forte" : a >= .4 ? "moderada" : a >= .2 ? "fraca" : "praticamente nula"; }
+function correlacao() {
+  const kx = document.getElementById("cx").value, ky = document.getElementById("cy").value, lag = +document.getElementById("lag").value;
+  const p = pares(kx, ky, lag), r = pearson(p.map(z => z.x), p.map(z => z.y));
+  document.getElementById("t-scatter").textContent = `${VARS[ky]}${lag ? " (ano seguinte)" : ""} × ${VARS[kx]}`;
+  document.getElementById("r-scatter").innerHTML = r == null ? "Poucos anos com dado." : `r = <b>${nf(r, 2)}</b> · r² = ${nf(r*r, 2)} · ${p.length} anos (${p[0].ano}–${p[p.length-1].ano}) · correlação ${forca(r)} ${r > 0 ? "positiva" : "negativa"}`;
+  desenhar("c-scatter", {type: "scatter", data: {datasets: [{label: "anos", data: p, backgroundColor: css("--s1"), pointRadius: 6, pointHoverRadius: 8,
+      borderColor: css("--surface-1"), borderWidth: 2}]},
+    options: base("scatter", {plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => `${c.raw.ano} (${pres(c.raw.ano)}): X ${nf(c.raw.x, 2)} · Y ${nf(c.raw.y, 2)}`}}},
+      scales: {x: {...yTick(v => nf(v, 1)), title: {display: true, text: VARS[kx], color: css("--text-secondary")}},
+               y: {...yTick(v => nf(v, 1)), title: {display: true, text: VARS[ky], color: css("--text-secondary")}}}})});
+  const txt = {
+    "selic|juros_pib": "Quando a Selic sobe, o custo de quase metade da dívida sobe junto (títulos flutuantes) e a conta de juros em % do PIB acompanha.",
+    "selic|delta_dbgg": "A Selic alta encarece a dívida, mas a dívida/PIB também depende do primário e do crescimento nominal do PIB: por isso a relação é mais fraca que a dos juros.",
+    "pib_real|receita_real": "A receita federal acompanha a atividade econômica: PIB forte, arrecadação forte.",
+    "pib_real|delta_dbgg": "Crescer reduz a dívida/PIB pelo denominador. Em recessão, a relação piora mesmo sem gasto novo.",
+  }[`${kx}|${ky}`] || "Use a defasagem de um ano para testar efeitos que demoram (por exemplo, a Selic deste ano e a receita do ano seguinte).";
+  document.getElementById("leitura-corr").innerHTML = `<p class="n">${txt}</p>`;
+  const s = serieCorr();
+  const opt = f => base("line", {plugins: {legend: {display: false}, faixas: {anos: s.map(x => x.ano)}, tooltip: {callbacks: {label: c => f(c.raw)}}}, scales: {x: base().scales.x, y: yTick(f)}});
+  desenhar("c-selic", {type: "line", data: {labels: s.map(x => x.ano), datasets: [linha("Selic média", s.map(x => x.selic), css("--s1"))]}, options: opt(v => pc(v))});
+  desenhar("c-jurospib", {type: "line", data: {labels: s.map(x => x.ano), datasets: [linha("Juros % PIB", s.map(x => x.juros_pib), css("--s2"))]}, options: opt(v => pc(v))});
+  const ks = Object.keys(VARS);
+  const cor = r => { if (r == null) return "transparent"; const a = Math.min(1, Math.abs(r)) * .85; const c = r > 0 ? css("--div-pos") : css("--div-neg");
+    return c + Math.round(a * 255).toString(16).padStart(2, "0"); };
+  document.getElementById("matriz").innerHTML = `<table class="heat"><tr><th></th>${ks.map(k => `<th title="${VARS[k]}">${VARS[k].split(" (")[0]}</th>`).join("")}</tr>` +
+    ks.map(a => `<tr><th style="text-align:left">${VARS[a].split(" (")[0]}</th>${ks.map(b => { const q = pares(a, b, 0); const r = a === b ? 1 : pearson(q.map(z => z.x), q.map(z => z.y));
+      return `<td style="background:${cor(r)}" title="${VARS[a]} × ${VARS[b]}: n=${q.length}">${r == null ? "–" : nf(r, 2)}</td>`; }).join("")}</tr>`).join("") + "</table>";
+}
+
+// ================= 2026
+function ano2026() {
+  const y = D.rtn.ytd, c = y[ANO_C], p = y[ANO_F], m = MESES[D.rtn.mes_ref - 1], b = D.bcb.anual[ANO_C], bF = D.bcb.anual[ANO_F];
+  const ipcaYtd = b.ipca;
+  document.getElementById("lead-2026").innerHTML = `${ANO_C} até onde há dado publicado: RTN até ${m}, dívida até ${MESES[b.dbgg_mes-1]}, Relatório da Dívida até ${MESES[D.rmd.atual.mes-1]}, INSS até ${MESES[D.beps.atual.mes-1]}, Selic até ${MESES[b.meses-1]}. Comparações sempre contra o <b>mesmo período de ${ANO_F}</b>.`;
+  document.getElementById("kpis-2026").innerHTML = [
+    kpi(`Primário jan–${m}`, bi(c.primario), `${ANO_F} no mesmo período: ${bi(p.primario)}`),
+    kpi(`Juros jan–${m}`, bi(-c.juros_nominais), `${delta(-c.juros_nominais, -p.juros_nominais)} vs ${ANO_F}`),
+    kpi(`Receita líquida jan–${m}`, bi(c.receita_liquida), `${delta(c.receita_liquida, p.receita_liquida, true)} nominal`),
+    kpi("Dívida bruta", pc(b.dbgg_pib), `${MESES[b.dbgg_mes-1]}/${ANO_C} · dez/${ANO_F}: ${pc(bF.dbgg_pib)}`),
+    kpi("Selic", pc(b.selic_fim, 2), `${MESES[b.meses-1]}/${ANO_C} · dez/${ANO_F}: ${pc(bF.selic_fim, 2)}`),
+  ].join("");
+  const itens = [["Receita total", "receita_total"], ["Transferências a estados e municípios", "transferencias"], ["Receita líquida", "receita_liquida"],
+    ["Despesa total", "despesa_total"], ["Benefícios previdenciários", "beneficios_prev"], ["Pessoal", "pessoal"], ["BPC/LOAS", "bpc"],
+    ["Precatórios e sentenças", "precatorios"], ["Despesas discricionárias", "discricionarias"], ["Investimento", "investimento"],
+    ["Déficit primário", "primario", -1], ["Juros nominais (custo)", "juros_nominais", -1], ["Déficit nominal", "resultado_nominal", -1]];
+  const linhas = itens.map(([n, k, sinal = 1]) => { const a = c[k] * sinal, q = p[k] * sinal; const nom = q ? (a / q - 1) * 100 : null;
+    return {n, a, q, dif: a - q, nom, real: nom == null ? null : ((1 + nom/100) / (1 + ipcaYtd/100) - 1) * 100}; });
+  document.getElementById("t-2026").innerHTML = tabela(linhas, [{t: "Item", k: "n"}, {t: `${ANO_F} jan–${m}`, k: "q", r: 1, f: bi}, {t: `${ANO_C} jan–${m}`, k: "a", r: 1, f: bi},
+    {t: "Diferença", k: "dif", r: 1, f: bi}, {t: "Var. nominal", k: "nom", r: 1, f: v => pc(v)}, {t: "Var. real (IPCA)", k: "real", r: 1, f: v => pc(v)}]) +
+    `<p class="note">Fonte: Resultado do Tesouro Nacional (governo central). Déficits e juros aparecem como valores positivos: queda = melhora. Variação real usa o IPCA acumulado em ${ANO_C} (${pc(ipcaYtd)}).</p>`;
+  const jr = (-c.juros_nominais) / (-p.juros_nominais) - 1, rr = c.receita_liquida / p.receita_liquida - 1, dr = c.despesa_total / p.despesa_total - 1;
+  const det = D.rmd.atual.detentores, flt = D.rmd.atual.indexadores["Taxa Flutuante"].pct;
+  const tratar = [
+    `<b>Juros continuam subindo mais rápido que tudo:</b> ${pc(jr * 100)} sobre ${ANO_F}, contra ${pc(rr * 100)} da receita líquida. Com ${pc(flt)} da dívida atrelada à Selic, os cortes de juros demoram a aparecer na conta.`,
+    `<b>Primário melhor que em ${ANO_F}:</b> ${bi(c.primario)} até ${m}, ante ${bi(p.primario)}. A receita (${pc(rr*100)}) cresceu ${rr > dr ? "mais" : "menos"} que a despesa (${pc(dr*100)}).`,
+    `<b>Dívida bruta subiu de ${pc(bF.dbgg_pib)} para ${pc(b.dbgg_pib)} do PIB</b> entre dez/${ANO_F} e ${MESES[b.dbgg_mes-1]}/${ANO_C}: os juros superam o esforço primário.`,
+    `<b>Selic em queda:</b> ${pc(bF.selic_fim, 2)} em dez/${ANO_F} para ${pc(b.selic_fim, 2)} em ${MESES[b.meses-1]}/${ANO_C}. O efeito no custo médio da dívida (${pc(D.rmd.atual.custo_medio_pct, 2)} em ${MESES[D.rmd.atual.mes-1]}) vem com defasagem.`,
+    `<b>Previdência:</b> ${nf(D.beps.atual.especies.total.qtd/1e6, 2)} milhões de benefícios (${delta(D.beps.atual.especies.total.qtd, D.beps.dez_ano_anterior.especies.total.qtd)} desde dezembro); benefícios pagos subiram ${pc((c.beneficios_prev/p.beneficios_prev - 1)*100)} no ano.`,
+    `<b>Credores:</b> estrangeiros em ${pc(det["Não-residentes"]?.pct)} da dívida mobiliária; o Tesouro Direto (pessoas físicas) passou a ser grupo próprio, com ${pc(det["Tesouro Direto"]?.pct)}.`,
+    `<b>Ainda falta publicar:</b> o fechamento do ano (RTN de novembro e dezembro, RREO do 5º e do 6º bimestres) e a apuração oficial da meta fiscal de ${ANO_C}. O painel atualiza ao rodar o gerador de novo.`,
+  ];
+  document.getElementById("tratar-2026").innerHTML = tratar.map(t => `<li>${t}</li>`).join("");
+}
+
+// ================= MÉTODO
+function metodo() {
+  document.getElementById("fontes").innerHTML = `
+  <h3>Fontes (todas oficiais e públicas)</h3><ul class="ins">
+  <li><b>Resultado do Tesouro Nacional (RTN)</b>, Tesouro Transparente: receitas, despesas, primário, juros nominais e investimento por função do governo central, mensal até ${MESES[D.rtn.mes_ref-1]}/${D.rtn.ano_ref}.</li>
+  <li><b>SICONFI, RREO da União</b> (API do Tesouro): despesa por função e subfunção (Anexo 2), 2018 a ${ANO_C}.</li>
+  <li><b>Relatório Mensal da Dívida (RMD)</b> e <b>Fatores de Variação da DPF</b>: detentores, indexadores, prazo, custo médio e por que a dívida variou.</li>
+  <li><b>Banco Central (SGS)</b>: Selic (série 4189), IPCA (433), PIB acumulado em 12 meses (4382), PIB real (7326), dívida bruta (13762) e líquida (4513). <b>IF.data</b>: balanço dos conglomerados.</li>
+  <li><b>Boletim Estatístico da Previdência Social (BEPS)</b>: benefícios emitidos por tipo, clientela e faixa de valor.</li></ul>
+  <h3 style="margin-top:14px">Cuidados de leitura</h3><ul class="ins">
+  <li>Juros "nominais" (RTN/Banco Central) medem o custo da dívida no ano, inclusive a parte incorporada ao estoque. Não é o mesmo que o juro pago em dinheiro no orçamento.</li>
+  <li>Valores nominais por padrão. Marque "R$ de 2025" para corrigir pelo IPCA.</li>
+  <li>Correlação com cerca de 15 anos é indicativa, não prova causa.</li>
+  <li>Não existe dado público da dívida federal por banco. A tabela do IF.data mostra o tamanho da carteira de títulos de cada conglomerado, não só títulos federais.</li>
+  <li>${ANO_C} é parcial: comparado sempre com o mesmo período de ${ANO_F}.</li></ul>`;
+  document.getElementById("rodape").textContent = `Gerado em ${D.gerado_em} a partir de dados oficiais. Painel de análise, não substitui as publicações originais.`;
+}
+
+// ---------- controles
+function tudo() { [resumo, gastos, divida, credores, inss, governos, correlacao, ano2026, metodo].forEach(f => { try { f(); } catch (e) { console.error(f.name, e); } }); }
+function init() {
+  const anos = Object.keys(D.rtn.anual).map(Number).filter(a => a >= 2010).sort();
+  const de = document.getElementById("ano-de"), ate = document.getElementById("ano-ate");
+  de.innerHTML = anos.map(a => `<option ${a === st.de ? "selected" : ""}>${a}</option>`).join("");
+  ate.innerHTML = anos.map(a => `<option ${a === st.ate ? "selected" : ""}>${a}</option>`).join("");
+  const fz = document.getElementById("ano-funcao"), af = Object.keys(D.siconfi.funcoes).map(Number).sort();
+  fz.innerHTML = af.map(a => `<option value="${a}" ${a === ANO_F ? "selected" : ""}>${a}${D.siconfi.funcoes[a].bim !== 6 ? ` (até o ${D.siconfi.funcoes[a].bim}º bim.)` : ""}</option>`).join("");
+  const cx = document.getElementById("cx"), cy = document.getElementById("cy");
+  cx.innerHTML = Object.entries(VARS).map(([k, v]) => `<option value="${k}" ${k === "selic" ? "selected" : ""}>${v}</option>`).join("");
+  cy.innerHTML = Object.entries(VARS).map(([k, v]) => `<option value="${k}" ${k === "juros_pib" ? "selected" : ""}>${v}</option>`).join("");
+  document.getElementById("subtitulo").textContent = `Contas do governo federal ${st.de}–${ANO_C} · dados oficiais do Tesouro, Banco Central e Previdência · ${ANO_C}* = parcial`;
+  de.onchange = () => { st.de = +de.value; if (st.de > st.ate) st.ate = st.de; tudo(); };
+  ate.onchange = () => { st.ate = +ate.value; if (st.ate < st.de) st.de = st.ate; tudo(); };
+  document.getElementById("real").onchange = e => { st.real = e.target.checked; tudo(); };
+  fz.onchange = gastos; cx.onchange = cy.onchange = document.getElementById("lag").onchange = correlacao;
+  document.getElementById("tema").onclick = () => { const r = document.documentElement; const escuro = r.dataset.theme ? r.dataset.theme === "dark"
+      : matchMedia("(prefers-color-scheme: dark)").matches; r.dataset.theme = escuro ? "light" : "dark"; tudo(); };
+  document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => {
+    document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+    document.querySelectorAll("section.tab").forEach(s => s.classList.toggle("on", s.id === b.dataset.tab));
+    history.replaceState(null, "", "#" + b.dataset.tab); Object.values(charts).forEach(c => c.resize()); });
+  const h = location.hash.slice(1); if (h) document.querySelector(`nav.tabs button[data-tab="${h}"]`)?.click();
+  tudo();
+}
+init();
+</script>
+</body>
+</html>

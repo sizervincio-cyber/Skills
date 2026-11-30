@@ -37,6 +37,7 @@ hooks removidos**, **4 skills recortadas ou editadas** e todos os plugins fixado
 | Perplexity MCP | ✅ Aprovado | pkg `1.5.0` | Chave só vai para `api.perplexity.ai` | versão fixa |
 | ElevenLabs MCP | ⚠️ Com ressalvas | pkg `0.12.2` | Ligações telefônicas, clonagem de voz, uploads; saída pode ir para qualquer caminho | Ferramentas sensíveis em **ask**; saída em `~/elevenlabs-out` |
 | Firecrawl MCP | ✅ Aprovado (pacote) | pkg `3.42.0` | Tarball inspecionado: só firecrawl.dev, sem `child_process`/`eval`/postinstall | versão fixa |
+| Chart.js 4.4.1 (embutido no painel da União, 2026-11-30) | ✅ Aprovado | sha256 `74401d73…a9fd8f3` | Biblioteca de gráficos MIT, só roda no navegador de quem abre o HTML; sem rede | Baixada do registro npm, hash conferido pelo gerador antes de embutir |
 | siconfi (skill própria, 2026-11-30) | ✅ Aprovado | `local` | Python stdlib; só GET na API pública do Tesouro, sem chave nem dados pessoais; sem hooks ou subprocessos | Exige o host `apidatalake.tesouro.gov.br` liberado no ambiente; cache em `~/.cache/siconfi` |
 | Apify, Granola, Zapier, Notion, Slack (HTTP) | ℹ️ Hospedados pelo fornecedor | n/a | Servidores dos fornecedores: não há código a auditar | OAuth com escopo mínimo; URL do Zapier fora do git |
 | Codex CLI, Gemini CLI, Vercel CLI | ℹ️ Fornecedor oficial | `0.172.0` / `0.71.1` / `68.0.0` | Sem postinstall (conferido no npm); não revisados linha a linha | versões fixadas |

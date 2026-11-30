@@ -59,6 +59,28 @@ receitas previstas x realizadas; destino de cada R$ 100 de receita primária.
 A meta fiscal oficial desconta despesas autorizadas por lei e **não** é apurada aqui: não afirme
 cumprimento ou descumprimento da meta da União com base no primário do RREO.
 
+## Painel interativo da União (HTML)
+
+Junta SICONFI, Tesouro (RTN, Relatório Mensal da Dívida, fatores de variação), Banco Central (Selic, IPCA,
+PIB, dívida bruta, IF.data) e Previdência (BEPS) num HTML único com 9 abas: resumo, despesa por função e
+investimento por área, perfil e custo da dívida, credores (por grupo e maiores carteiras bancárias),
+perfil do INSS, governos ano a ano, correlações (Selic x juros x dívida x receita x PIB), ano corrente
+x mesmo período do ano anterior, e fontes.
+
+```bash
+python3 .claude/skills/siconfi/scripts/painel_uniao_dados.py ~/siconfi-dl dados.json
+python3 .claude/skills/siconfi/scripts/painel_uniao_html.py dados.json painel-uniao.html [chart.umd.js]
+```
+
+Hosts que precisam estar liberados: `apidatalake.tesouro.gov.br`, `www.tesourotransparente.gov.br`,
+`thot-arquivos.tesouro.gov.br`, `cdn.tesouro.gov.br`, `api.bcb.gov.br`, `olinda.bcb.gov.br`, `www.gov.br`.
+O 3º argumento embute o Chart.js 4.4.1 (verificado por sha256) e deixa o painel offline;
+sem ele, o HTML carrega a biblioteca do cdnjs.
+
+Limites que o painel deixa explícitos: não há dado público da dívida federal **por banco** (só por grupo de
+credor; o IF.data mostra o tamanho da carteira de títulos de cada conglomerado); desde 2026 as tabelas do RMD
+são imagens e os números vêm do texto do relatório; correlação com ~15 anos é indicativa.
+
 ## Regras ao responder
 
 1. Informe exercício e período usados (ex.: "RREO 4º bimestre, RGF 2º quadrimestre de 2026").
