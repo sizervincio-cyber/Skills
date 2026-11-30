@@ -4,3 +4,5 @@ graphify-out/
 .claude/settings.local.json
 .env
 *.local.json
+__pycache__/
+*.pyc
