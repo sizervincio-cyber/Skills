@@ -73,6 +73,7 @@ footer{margin-top:40px;font-size:12px;color:var(--text-secondary)}
   <button role="tab" data-tab="resumo" aria-selected="true">Resumo</button>
   <button role="tab" data-tab="gastos">Para onde vai o dinheiro</button>
   <button role="tab" data-tab="divida">Dívida e juros</button>
+  <button role="tab" data-tab="amortizacao">Juros × amortização</button>
   <button role="tab" data-tab="credores">Quem são os credores</button>
   <button role="tab" data-tab="inss">Beneficiários do INSS</button>
   <button role="tab" data-tab="governos">Governos</button>
@@ -122,6 +123,32 @@ footer{margin-top:40px;font-size:12px;color:var(--text-secondary)}
     <div class="card"><h3>Prazo médio da DPF</h3><p class="sub">anos</p><div class="chart short"><canvas id="c-prazo"></canvas></div></div>
     <div class="card"><h3>Vence em até 12 meses</h3><p class="sub">% do estoque da DPF</p><div class="chart short"><canvas id="c-venc"></canvas></div></div>
   </div>
+</section>
+
+<section class="tab" id="amortizacao">
+  <p class="lead"><b>Pagar amortização não é o mesmo que reduzir a dívida.</b></p>
+  <div class="card gloss">
+    <div><b>Juros</b>O custo da dívida pago no ano. Quando é pago com títulos novos, o juro também vira dívida.</div>
+    <div><b>Amortização rolada</b>Principal pago com dinheiro de títulos novos. Troca uma dívida por outra: o estoque não cai.</div>
+    <div><b>Amortização com receitas vinculadas</b>Principal pago com lucro do Banco Central, devolução de empréstimos (BNDES, estados e municípios) e fontes vinculadas à dívida. Reduz a dívida.</div>
+    <div><b>Amortização com recursos do Tesouro</b>Principal pago com receitas, dividendos, concessões e fundos desvinculados. É o esforço fiscal mais direto e reduz a dívida.</div>
+  </div>
+  <div class="grid" id="kpis-amort" style="margin-top:14px"></div>
+  <h2>Juros e amortização, ano a ano</h2>
+  <div class="card"><div class="controls" style="margin:0 0 8px"><label>Unidade <select id="amort-unid"><option value="pib">% do PIB</option><option value="rs">R$ bilhões</option></select></label></div>
+    <p class="sub">Pagamentos em caixa do governo central (Tesouro, execução da dívida por fonte de recursos). Duas barras por ano: juros e amortização.</p>
+    <div class="chart tall"><canvas id="c-amort"></canvas></div></div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="card"><h3>Amortização sem rolagem</h3><p class="sub">% do PIB · principal pago com dinheiro que não veio de títulos novos</p><div class="chart"><canvas id="c-efetiva"></canvas></div></div>
+    <div class="card"><h3>Resgate líquido de títulos</h3><p class="sub">% do PIB · positivo = resgatou mais do que emitiu (o estoque em mercado diminuiu)</p><div class="chart"><canvas id="c-resgate"></canvas></div></div>
+  </div>
+  <h2>Quem mais buscou reduzir a dívida</h2>
+  <div class="card"><ul class="ins" id="conclusao-amort"></ul></div>
+  <h2>Média por governo</h2>
+  <div class="card scroll" id="t-amort-gov"></div>
+  <h2>Ranking dos anos</h2>
+  <div class="card scroll"><p class="sub">Clique no título de uma coluna para ordenar. Índice = média das posições (0 a 100) nos quatro critérios; 100 = melhor ano da série em todos.</p><div id="t-amort-anos"></div>
+    <p class="note" id="nota-amort"></p></div>
 </section>
 
 <section class="tab" id="credores">
@@ -421,6 +448,120 @@ function divida() {
   lin("c-prazo", "prazo_medio_anos", v => `${nf(v, 2)} anos`); lin("c-venc", "vincendo_12m_pct", v => pc(v));
 }
 
+// ================= JUROS x AMORTIZAÇÃO
+const sm = o => Object.values(o || {}).reduce((a, b) => a + b, 0);
+function amortSerie() {
+  return Object.keys(D.amortizacao).map(Number).filter(a => a >= 2010 && D.presidentes[a]).sort().map(a => {
+    const x = D.amortizacao[a], P = x.principal, J = x.juros, p = pib(a), b = D.bcb.anual[a] || {}, f = D.fatores.anual[a] || {}, t = D.rtn.anual[a] || {};
+    const amort = sm(P), rol = P.emissao || 0, efet = amort - rol, receitas = (P.bc || 0) + (P.retorno || 0) + (P.vinculada || 0);
+    const pp = v => (p && v != null ? v / p * 100 : null), dAnt = D.bcb.anual[a - 1]?.dbgg_pib;
+    return {ano: a, pres: pres(a), parcial: !!x.parcial, juros: sm(J), juros_emis: J.emissao || 0, amort, rol, efet, receitas,
+      bc: P.bc || 0, retorno: P.retorno || 0, vinculada: P.vinculada || 0, tesouro: P.tesouro || 0, juros_aprop: f.juros_apropriados_bi,
+      efet_pib: x.parcial ? null : pp(efet), resg_pib: x.parcial || f.emissao_liquida_bi == null ? null : pp(-f.emissao_liquida_bi),
+      prim_pib: x.parcial || t.meses !== 12 ? null : pp(t.primario), d_dbgg: x.parcial || b.dbgg_pib == null || dAnt == null ? null : b.dbgg_pib - dAnt, pib: p};
+  });
+}
+function pontua(lin) {   // posição relativa (0–100) em cada critério; maior = mais esforço para reduzir a dívida
+  const crit = [["efet_pib", 1], ["resg_pib", 1], ["prim_pib", 1], ["d_dbgg", -1]];
+  const ok = lin.filter(l => !l.parcial && crit.every(([k]) => l[k] != null));
+  for (const [k, s] of crit) {
+    const ord = [...ok].sort((a, b) => s * (a[k] - b[k]));
+    ord.forEach((l, i) => { l["sc_" + k] = ord.length > 1 ? i / (ord.length - 1) * 100 : 50; });
+  }
+  ok.forEach(l => { l.indice = crit.reduce((t, [k]) => t + l["sc_" + k], 0) / crit.length; });
+  return lin;
+}
+let ordAmort = {k: "indice", dir: -1};
+function amortizacao() {
+  const todas = pontua(amortSerie()), s = todas.filter(l => l.ano >= st.de && l.ano <= st.ate);
+  const unid = document.getElementById("amort-unid").value, emPib = unid === "pib";
+  const V = (v, l) => v == null ? null : (emPib ? (l.pib ? v / l.pib * 100 : null) : R(v, l.ano));
+  const fmt = emPib ? (v => pc(v, 2)) : bi;
+  const F = todas.find(l => l.ano === ANO_F), fechados = todas.filter(l => !l.parcial);
+  const recEfet = [...fechados].sort((a, b) => b.efet_pib - a.efet_pib)[0];
+  document.getElementById("kpis-amort").innerHTML = [
+    kpi(`Juros pagos em ${ANO_F}`, bi(F.juros), `${pc(F.juros_emis / F.juros * 100, 0)} pagos com títulos novos`),
+    kpi(`Amortização ${ANO_F}`, bi(F.amort), `${pc(F.rol / F.amort * 100, 0)} foi rolagem`),
+    kpi(`Amortização sem rolagem ${ANO_F}`, bi(F.efet), `${pc(F.efet_pib, 2)} do PIB`),
+    kpi(`Juros que viraram dívida ${ANO_F}`, bi(F.juros_aprop - F.juros), `custo do ano (${bi(F.juros_aprop)}) menos o pago em caixa`),
+    kpi("Recorde de amortização sem rolagem", String(recEfet.ano), `${recEfet.pres} · ${pc(recEfet.efet_pib, 2)} do PIB`),
+  ].join("");
+  const lab = s.map(l => rotAno(l.ano)), cinza = css("--text-secondary") + "88";
+  const ds = [
+    barra("Juros pagos", s.map(l => V(l.juros, l)), parcialCor(s, css("--s2")), {stack: "juros"}),
+    barra("Amortização rolada (títulos novos)", s.map(l => V(l.rol, l)), cinza, {stack: "amort"}),
+    barra("Amortização com receitas vinculadas", s.map(l => V(l.receitas, l)), parcialCor(s, css("--s3")), {stack: "amort"}),
+    barra("Amortização com recursos do Tesouro", s.map(l => V(l.tesouro, l)), parcialCor(s, css("--s1")), {stack: "amort"})];
+  desenhar("c-amort", {type: "bar", data: {labels: lab, datasets: ds},
+    options: base("bar", {plugins: {faixas: {anos: s.map(l => l.ano)}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${fmt(c.raw)}`,
+      footer: it => { const l = s[it[0].dataIndex]; return `${l.pres}${l.parcial ? " · ano parcial" : ""} · juros pagos com títulos novos: ${pc(l.juros_emis / l.juros * 100, 0)}`; }}}},
+      scales: {x: {...base().scales.x, stacked: true}, y: {...yTick(fmt), stacked: true}}})});
+  const fs = s.filter(l => !l.parcial);
+  desenhar("c-efetiva", {type: "bar", data: {labels: fs.map(l => String(l.ano)), datasets: [
+      barra("Lucro do BC", fs.map(l => l.pib ? l.bc / l.pib * 100 : null), css("--s3")),
+      barra("Retorno de empréstimos", fs.map(l => l.pib ? l.retorno / l.pib * 100 : null), css("--s4")),
+      barra("Vinculadas (desde 2023)", fs.map(l => l.pib ? l.vinculada / l.pib * 100 : null), css("--s7")),
+      barra("Recursos do Tesouro", fs.map(l => l.pib ? l.tesouro / l.pib * 100 : null), css("--s1"))]},
+    options: base("bar", {plugins: {faixas: {anos: fs.map(l => l.ano)}, tooltip: {callbacks: {label: c => `${c.dataset.label}: ${pc(c.raw, 2)}`,
+      footer: it => `Total: ${pc(fs[it[0].dataIndex].efet_pib, 2)} do PIB · ${fs[it[0].dataIndex].pres}`}}},
+      scales: {x: {...base().scales.x, stacked: true}, y: {...yTick(v => pc(v, 1)), stacked: true}}})});
+  desenhar("c-resgate", {type: "bar", data: {labels: fs.map(l => String(l.ano)), datasets: [barra("Resgate líquido", fs.map(l => l.resg_pib),
+      fs.map(l => (l.resg_pib || 0) >= 0 ? css("--div-pos") : css("--div-neg")))]},
+    options: base("bar", {plugins: {legend: {display: false}, faixas: {anos: fs.map(l => l.ano)}, tooltip: {callbacks: {label: c => `${pc(c.raw, 2)} do PIB · ${fs[c.dataIndex].pres}`}}},
+      scales: {x: base().scales.x, y: yTick(v => pc(v, 1))}})});
+  // governos
+  const GOV = [{n: "Lula 2 (2010)", a: [2010]}, {n: "Dilma (2011–2015)", a: [2011, 2012, 2013, 2014, 2015]}, {n: "Dilma / Temer (2016)", a: [2016]},
+    {n: "Temer (2017–2018)", a: [2017, 2018]}, {n: "Bolsonaro (2019–2022)", a: [2019, 2020, 2021, 2022]},
+    {n: `Lula 3 (2023–${ANO_F})`, a: Array.from({length: ANO_F - 2022}, (_, i) => 2023 + i)}];
+  const med = (xs, k) => { const v = xs.map(x => x[k]).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const gov = GOV.map(g => { const xs = fechados.filter(l => g.a.includes(l.ano));
+    return {n: g.n, efet: med(xs, "efet_pib"), resg: med(xs, "resg_pib"), prim: med(xs, "prim_pib"), dd: xs.reduce((t, l) => t + (l.d_dbgg || 0), 0),
+      ind: med(xs, "indice"), jur: med(xs.map(l => ({j: l.pib ? l.juros / l.pib * 100 : null})), "j"), rolj: med(xs.map(l => ({r: l.juros_emis / l.juros * 100})), "r")}; });
+  const melhor = (arr, k, s = 1) => [...arr].filter(x => x[k] != null).sort((a, b) => s * (b[k] - a[k]))[0];
+  const marca = (v, l, k, s = 1) => { const m = melhor(gov.filter(g => !g.n.startsWith("Lula 2") && !g.n.includes("(2016)")), k, s); return m && m.n === l.n ? `<b>${v}</b> ★` : v; };
+  document.getElementById("t-amort-gov").innerHTML = tabela(gov, [{t: "Governo", k: "n"},
+    {t: "Amortização sem rolagem (% PIB/ano)", k: "efet", r: 1, f: (v, l) => marca(pc(v, 2), l, "efet")},
+    {t: "Resgate líquido (% PIB/ano)", k: "resg", r: 1, f: (v, l) => marca(pc(v, 2), l, "resg")},
+    {t: "Primário (% PIB/ano)", k: "prim", r: 1, f: (v, l) => marca(pc(v, 2), l, "prim")},
+    {t: "Dívida bruta no período (p.p.)", k: "dd", r: 1, f: (v, l) => marca((v > 0 ? "+" : "") + nf(v, 1), l, "dd", -1)},
+    {t: "Juros pagos (% PIB/ano)", k: "jur", r: 1, f: v => pc(v, 2)}, {t: "Juros pagos com títulos novos", k: "rolj", r: 1, f: v => pc(v, 0)},
+    {t: "Índice médio", k: "ind", r: 1, f: (v, l) => marca(nf(v, 0), l, "ind")}]) +
+    `<p class="note">★ = melhor governo no critério (entre mandatos completos na série). "Dívida bruta no período" soma a variação anual da dívida bruta do governo geral em % do PIB. Lula 2 e 2016 aparecem como referência, com um ano cada.</p>`;
+  // ranking anual (ordenável)
+  const cols = [["ano", "Ano"], ["pres", "Presidente"], ["efet_pib", "Amortização sem rolagem (% PIB)"], ["fonte", "De onde veio"],
+    ["resg_pib", "Resgate líquido (% PIB)"], ["prim_pib", "Primário (% PIB)"], ["d_dbgg", "Dívida bruta (p.p.)"], ["indice", "Índice"]];
+  const ranking = fechados.map(l => ({...l, fonte: [["Lucro do BC", l.bc], ["Retorno de empréstimos", l.retorno], ["Vinculadas", l.vinculada], ["Tesouro", l.tesouro]]
+    .sort((a, b) => b[1] - a[1])[0][0]}));
+  const desenhaRanking = () => {
+    const {k, dir} = ordAmort;
+    const ord = [...ranking].sort((a, b) => { const x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1; return (x > y ? 1 : x < y ? -1 : 0) * dir; });
+    const top = [...ranking].filter(l => l.indice != null).sort((a, b) => b.indice - a.indice).slice(0, 3).map(l => l.ano);
+    const f = {efet_pib: v => pc(v, 2), resg_pib: v => pc(v, 2), prim_pib: v => pc(v, 2), d_dbgg: v => v == null ? "–" : (v > 0 ? "+" : "") + nf(v, 1), indice: v => nf(v, 0)};
+    document.getElementById("t-amort-anos").innerHTML = `<table><tr>${cols.map(([c, t]) => `<th class="${c === "ano" || c === "pres" || c === "fonte" ? "" : "r"}" data-k="${c}" style="cursor:pointer" tabindex="0">${t}${k === c ? (dir < 0 ? " ▼" : " ▲") : ""}</th>`).join("")}</tr>` +
+      ord.map(l => `<tr>${cols.map(([c]) => `<td class="${c === "ano" || c === "pres" || c === "fonte" ? "" : "r"}">${c === "ano" ? (top.includes(l.ano) ? `<b>${l.ano}</b> ★` : l.ano) : (f[c] ? f[c](l[c]) : (l[c] ?? "–"))}</td>`).join("")}</tr>`).join("") + "</table>";
+    document.querySelectorAll("#t-amort-anos th").forEach(th => { const ir = () => { ordAmort = {k: th.dataset.k, dir: ordAmort.k === th.dataset.k ? -ordAmort.dir : -1}; desenhaRanking(); };
+      th.onclick = ir; th.onkeydown = e => { if (e.key === "Enter") ir(); }; });
+  };
+  desenhaRanking();
+  const bE = melhor(fechados, "efet_pib"), bR = melhor(fechados, "resg_pib"), bP = melhor(fechados, "prim_pib"), bD = melhor(fechados, "d_dbgg", -1), bI = melhor(fechados, "indice");
+  const gE = melhor(gov.filter(g => g.n.match(/–/)), "efet"), gI = melhor(gov.filter(g => g.n.match(/–/)), "ind"), gD = melhor(gov.filter(g => g.n.match(/–/)), "dd", -1);
+  const piorJ = [...fechados].sort((a, b) => (b.juros_emis / b.juros) - (a.juros_emis / a.juros))[0];
+  document.getElementById("conclusao-amort").innerHTML = [
+    `<b>Ano que mais amortizou sem rolar:</b> ${bE.ano} (${bE.pres}), ${pc(bE.efet_pib, 2)} do PIB, puxado por ${bE.bc >= Math.max(bE.retorno, bE.tesouro, bE.vinculada) ? "lucro do Banco Central" : bE.retorno >= Math.max(bE.tesouro, bE.vinculada) ? "retorno de empréstimos" : "recursos do Tesouro"}.`,
+    `<b>Governo que mais amortizou sem rolar:</b> ${gE.n}, média de ${pc(gE.efet, 2)} do PIB por ano.`,
+    `<b>Maior resgate líquido de títulos:</b> ${bR.ano} (${bR.pres}), ${pc(bR.resg_pib, 2)} do PIB: o estoque em mercado encolheu.`,
+    `<b>Maior superávit primário:</b> ${bP.ano} (${bP.pres}), ${pc(bP.prim_pib, 2)} do PIB.`,
+    `<b>Maior queda da dívida bruta/PIB:</b> ${bD.ano} (${bD.pres}), ${nf(bD.d_dbgg, 1)} p.p.; por governo, ${gD.n} (${gD.dd > 0 ? "+" : ""}${nf(gD.dd, 1)} p.p. no período). A inflação e o PIB nominal ajudam nessa conta.`,
+    `<b>No índice que junta os quatro critérios:</b> o melhor ano é ${bI.ano} (${bI.pres}, ${nf(bI.indice, 0)} de 100) e o melhor governo é ${gI.n} (${nf(gI.ind, 0)}).`,
+    piorJ.ano === ANO_F
+      ? `<b>Juros rolados:</b> em ${ANO_F}, ${pc(F.juros_emis / F.juros * 100, 0)} dos juros pagos em caixa saíram de títulos novos, o maior percentual da série: o governo pagou juros emitindo mais dívida.`
+      : `<b>Juros rolados:</b> em ${piorJ.ano}, ${pc(piorJ.juros_emis / piorJ.juros * 100, 0)} dos juros pagos em caixa saíram de títulos novos. Em ${ANO_F}, ${pc(F.juros_emis / F.juros * 100, 0)}.`,
+  ].map(t => `<li>${t}</li>`).join("");
+  document.getElementById("nota-amort").innerHTML = `Fontes: Tesouro (execução da dívida por fonte de recursos, caixa), fatores de variação da DPF, RTN e Banco Central. ` +
+    `Desde 2023 a classificação de fontes não separa o lucro do BC e o retorno de empréstimos: aparecem como "vinculadas". ` +
+    `Lucro do BC e devoluções do BNDES dependem de decisões de governo, mas não de esforço de receita e despesa; o primário mede esse esforço. ${ANO_C} é parcial e fica fora do ranking.`;
+}
+
 // ================= CREDORES
 const COR_GRUPO = {"Instituições Financeiras": "--s1", "Previdência": "--s2", "Fundos de Investimento": "--s3", "Não-residentes": "--s4",
   "Seguradoras": "--s5", "Governo": "--s6", "Outros": "--s7", "Outros (inclui Governo)": "--s7", "Tesouro Direto": "--s8"};
@@ -610,7 +751,7 @@ function metodo() {
 }
 
 // ---------- controles
-function tudo() { [resumo, gastos, divida, credores, inss, governos, correlacao, ano2026, metodo].forEach(f => { try { f(); } catch (e) { console.error(f.name, e); } }); }
+function tudo() { [resumo, gastos, divida, amortizacao, credores, inss, governos, correlacao, ano2026, metodo].forEach(f => { try { f(); } catch (e) { console.error(f.name, e); } }); }
 function init() {
   const anos = Object.keys(D.rtn.anual).map(Number).filter(a => a >= 2010).sort();
   const de = document.getElementById("ano-de"), ate = document.getElementById("ano-ate");
@@ -625,7 +766,7 @@ function init() {
   de.onchange = () => { st.de = +de.value; if (st.de > st.ate) st.ate = st.de; tudo(); };
   ate.onchange = () => { st.ate = +ate.value; if (st.ate < st.de) st.de = st.ate; tudo(); };
   document.getElementById("real").onchange = e => { st.real = e.target.checked; tudo(); };
-  fz.onchange = gastos; cx.onchange = cy.onchange = document.getElementById("lag").onchange = correlacao;
+  fz.onchange = gastos; document.getElementById("amort-unid").onchange = amortizacao; cx.onchange = cy.onchange = document.getElementById("lag").onchange = correlacao;
   document.getElementById("tema").onclick = () => { const r = document.documentElement; const escuro = r.dataset.theme ? r.dataset.theme === "dark"
       : matchMedia("(prefers-color-scheme: dark)").matches; r.dataset.theme = escuro ? "light" : "dark"; tudo(); };
   document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => {

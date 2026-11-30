@@ -35,7 +35,7 @@ HOJE = dt.date.today()
 
 # Presidente em exercício em cada ano (ano de transição indica os dois nomes)
 PRESIDENTES = {
-    2010: "Lula", 2011: "Dilma", 2012: "Dilma", 2013: "Dilma", 2014: "Dilma", 2015: "Dilma",
+    2009: "Lula", 2010: "Lula", 2011: "Dilma", 2012: "Dilma", 2013: "Dilma", 2014: "Dilma", 2015: "Dilma",
     2016: "Dilma / Temer", 2017: "Temer", 2018: "Temer", 2019: "Bolsonaro", 2020: "Bolsonaro",
     2021: "Bolsonaro", 2022: "Bolsonaro", 2023: "Lula", 2024: "Lula", 2025: "Lula", 2026: "Lula",
 }
@@ -123,11 +123,11 @@ def bcb(dl: Path) -> dict:
     bruto = {}
     for cod, nome in series.items():
         url = (f"https://api.bcb.gov.br/dados/serie/bcdata.sgs.{cod}/dados?formato=json"
-               f"&dataInicial=01/01/2010&dataFinal={HOJE:%d/%m/%Y}")
+               f"&dataInicial=01/01/2009&dataFinal={HOJE:%d/%m/%Y}")
         bruto[nome] = [(d["data"], float(d["valor"])) for d in json.loads(baixar(url))]
         time.sleep(0.4)
     anual = {}
-    for ano in range(2010, HOJE.year + 1):
+    for ano in range(2009, HOJE.year + 1):
         def do_ano(nome):
             return [(int(d[3:5]), v) for d, v in bruto[nome] if d.endswith(str(ano))]
         selic, ipca = do_ano("selic"), do_ano("ipca")
@@ -424,6 +424,44 @@ def beps(dl: Path) -> dict:
     return out
 
 
+# ---------------------------------------------------------------- Juros x amortização por fonte de recursos
+def _grupo_fonte(nome: str) -> str:
+    """Agrupa a fonte de recursos do pagamento da dívida pelo efeito sobre o estoque."""
+    n = nome.upper()
+    if any(p in n for p in ("RET.", "RETORNO", "REC.OP.OF", "REC.OPER.OF", "REC.DAS OPER.OF")):
+        return "retorno"    # devolução de empréstimos concedidos pela União (BNDES, estados, municípios)
+    if "BANCO CENTRAL" in n or "BACEN" in n:
+        return "bc"         # resultado (lucro) do Banco Central transferido ao Tesouro
+    if any(p in n for p in ("REFINANC", "TITULOS", "TIT.TN", "TIT.", "NOTAS DO TES", "OPERACOES DE CREDITO EXTERNAS",
+                            "OP.CRED.EXTERNA")):
+        return "emissao"    # dinheiro de títulos novos ou empréstimos: rolagem, não reduz a dívida
+    if any(p in n for p in ("AMORTIZACAO DA DIVIDA", "PAGAMENTO DIVIDA", "REMUNERACAO DAS DISPONIB", "VINC.AMORT")):
+        return "vinculada"  # fontes vinculadas ao pagamento da dívida (classificação de 2023 em diante)
+    return "tesouro"        # receitas e recursos do Tesouro: livres, dividendos, concessões, fundos desvinculados
+
+
+def divida_fontes(dl: Path) -> dict:
+    import csv
+    meta = json.loads(baixar("https://www.tesourotransparente.gov.br/ckan/api/3/action/package_show?id="
+                             "execucao-orcamentaria-e-financeira-da-divida-publica-federal-por-fonte"))
+    url = next(r["url"] for r in meta["result"]["resources"] if r.get("format") == "CSV")
+    arq = dl / "dpf_fonte.csv"
+    baixar(url, arq)
+    linhas = list(csv.DictReader(arq.read_text(encoding="latin1").splitlines(), delimiter=";"))
+    col = next(c for c in linhas[0] if "Saldo" in c)
+    out = {}
+    for r in linhas:
+        ano = int(r["Exercicio"])
+        mov = "juros" if r["Movimentação Financeira"].startswith("Juros") else "principal"
+        v = float(r[col].strip().replace(".", "").replace(",", ".") or 0) / 1e9
+        a = out.setdefault(ano, {"juros": {}, "principal": {}})
+        g = _grupo_fonte(r["Fonte Recursos Nome"])
+        a[mov][g] = round(a[mov].get(g, 0) + v, 3)
+    for ano, a in out.items():
+        a["parcial"] = ano >= HOJE.year
+    return out
+
+
 # ---------------------------------------------------------------- IF.data (bancos)
 def ifdata() -> dict:
     base = "https://olinda.bcb.gov.br/olinda/servico/IFDATA/versao/v1/odata"
@@ -505,6 +543,7 @@ def main():
     dados = {"gerado_em": str(HOJE), "presidentes": PRESIDENTES, "mandatos": MANDATOS, "eventos": EVENTOS}
     for nome, fn in (("bcb", lambda: bcb(dl)), ("rtn", lambda: rtn(dl)), ("fatores", lambda: fatores(dl)),
                      ("rmd", lambda: rmd(dl)), ("beps", lambda: beps(dl)), ("bancos", ifdata),
+                     ("amortizacao", lambda: divida_fontes(dl)),
                      ("siconfi", lambda: siconfi(list(range(2018, HOJE.year + 1))))):
         log("coletando", nome)
         dados[nome] = fn()

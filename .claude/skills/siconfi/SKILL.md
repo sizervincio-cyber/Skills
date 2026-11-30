@@ -64,7 +64,8 @@ cumprimento ou descumprimento da meta da União com base no primário do RREO.
 Junta SICONFI, Tesouro (RTN, Relatório Mensal da Dívida, fatores de variação), Banco Central (Selic, IPCA,
 PIB, dívida bruta, IF.data) e Previdência (BEPS) num HTML único com 9 abas: resumo, despesa por função e
 investimento por área, perfil e custo da dívida, credores (por grupo e maiores carteiras bancárias),
-perfil do INSS, governos ano a ano, correlações (Selic x juros x dívida x receita x PIB), ano corrente
+juros x amortização (separa amortização rolada da paga com dinheiro próprio, por fonte de recursos, com
+ranking de anos e governos no esforço de reduzir a dívida), perfil do INSS, governos ano a ano, correlações (Selic x juros x dívida x receita x PIB), ano corrente
 x mesmo período do ano anterior, e fontes.
 
 ```bash
