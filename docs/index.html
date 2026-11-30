@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painéis e manuais</title>
+<style>
+:root{color-scheme:light;--bg:#f5f6f8;--card:#ffffff;--fg:#191919;--mut:#5f6672;--line:#e3e6eb;--acc:#257de0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#111214;--card:#191919;--fg:#efefef;--mut:#9c9c9c;--line:#2b2f36;--acc:#338ced}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#111214;--card:#191919;--fg:#efefef;--mut:#9c9c9c;--line:#2b2f36;--acc:#338ced}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 16px}
+h1{font-size:28px;letter-spacing:-.02em;margin:0 0 6px}p.sub{color:var(--mut);margin:0 0 28px}
+a.item{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 12px;color:inherit;text-decoration:none}
+a.item:hover,a.item:focus-visible{border-color:var(--acc);outline:none}
+a.item b{display:block;font-size:17px;margin-bottom:2px;color:var(--acc)}a.item span{color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Painéis e manuais</h1>
+  <p class="sub">Páginas publicadas a partir do repositório.</p>
+  <a class="item" href="painel-uniao.html"><b>Painel da União</b>
+    <span>Contas do governo federal de 2015 a 2026: juros, dívida e credores, despesa por área, INSS, governos e Selic. Dados oficiais do Tesouro, Banco Central e Previdência.</span></a>
+  <a class="item" href="manual.html"><b>Manual do kit de skills</b>
+    <span>Como usar as skills, plugins e MCPs deste repositório.</span></a>
+</main>
+</body>
+</html>
