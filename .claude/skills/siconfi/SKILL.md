@@ -25,6 +25,7 @@ Se a chamada falhar com 403 do proxy, peça a liberação do host (não desative
 | "evolução nos últimos anos" | `siconfi.py serie 5208707 --de 2020 --ate 2025 --html serie.html --csv serie.csv` |
 | "compare X, Y e Z" | `siconfi.py comparar Goiânia-GO Anápolis "Rio Verde" --ano 2025 --html bench.html` |
 | "o ente entrega os relatórios em dia?" | `siconfi.py entregas Anápolis --ano 2025` |
+| "como estão as contas da União / governo federal?" | `siconfi.py uniao --ano 2025 --de 2021 --html uniao.html` |
 | dado bruto de qualquer anexo | `siconfi.py consulta rreo an_exercicio=2025 nr_periodo=6 co_tipo_demonstrativo=RREO no_anexo="RREO-Anexo 01" id_ente=5208707 --csv x.csv` |
 
 Entes: nome ("Anápolis"), nome com UF ("Goiânia-GO"), sigla de UF para o estado ("GO") ou código IBGE.
@@ -47,6 +48,16 @@ Os períodos (bimestre do RREO, quadrimestre ou semestre do RGF) vêm do extrato
 - **Qualidade dos dados:** previsão x dotação incoerentes, reestimativas atípicas, RCL divergente entre RREO e
   RGF, fechamento com receita abaixo de 70%. Sempre mostre esses alertas antes de tirar conclusões.
 - **Conformidade:** prazo legal (LRF arts. 51, 52 e 55) x data de homologação, retificações e pendências.
+
+## União (governo federal)
+
+Tem estrutura própria e usa o comando `uniao` (`painel União` redireciona para ele). Indicadores:
+resultado primário, juros líquidos e resultado nominal; dívida consolidada e variação no ano;
+previdência separada em INSS (RGPS), servidores civis (RPPS) e militares; projeção atuarial do INSS em % do PIB
+(Anexo 10.2); regra de ouro (Anexo 9); pessoal do Executivo (linha de maior limite no RGF Anexo 1);
+receitas previstas x realizadas; destino de cada R$ 100 de receita primária.
+A meta fiscal oficial desconta despesas autorizadas por lei e **não** é apurada aqui: não afirme
+cumprimento ou descumprimento da meta da União com base no primário do RREO.
 
 ## Regras ao responder
 

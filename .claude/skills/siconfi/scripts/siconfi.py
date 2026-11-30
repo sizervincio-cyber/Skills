@@ -131,6 +131,8 @@ def entes() -> list[dict]:
 def buscar_entes(texto: str) -> list[dict]:
     texto = str(texto).strip()
     todos = entes()
+    if norm(texto) in ("uniao", "governo federal", "brasil", "br"):
+        return [e for e in todos if e["esfera"] == "U"]
     if texto.isdigit():
         return [e for e in todos if str(e["cod_ibge"]) == texto]
     # "GO" sozinho = estado; "Anápolis-GO", "Anápolis/GO" ou "Anápolis GO" = município com UF
@@ -566,6 +568,237 @@ def entregas(ente: dict, ano: int) -> list[dict]:
 
 
 # ----------------------------------------------------------------------------------------------
+# 5b. União (governo federal): estrutura e regras próprias
+# ----------------------------------------------------------------------------------------------
+UNIAO = {"cod_ibge": 1, "ente": "União", "uf": "BR", "esfera": "U", "populacao": None}
+
+
+def _periodos_uniao(ano: int) -> tuple:
+    ex = extrato(UNIAO, ano)
+    gf = [x for x in ex if norm(x["instituicao"]) == "governo federal"]
+    bim = max((x["periodo"] for x in gf if x["entregavel"] == ENTREGA_RREO), default=None)
+    per = max((x["periodo"] for x in gf if x["entregavel"] == ENTREGA_RGF), default=None)
+    return bim, per
+
+
+def _por_conta(itens, anexo_contem: str, conta_prefixo: str, coluna: str):
+    """Busca pelo texto da conta (útil quando o código muda entre anos)."""
+    alvo, col = norm(conta_prefixo), norm(coluna)
+    for x in itens:
+        if anexo_contem in x["anexo"] and norm(x["conta"]).startswith(alvo) and norm(x["coluna"]).startswith(col):
+            return float(x["valor"]) if x.get("valor") is not None else None
+    return None
+
+
+def indicadores_uniao(ano: int | None = None) -> dict:
+    if ano is None:
+        ano = next((a for a in (HOJE.year, HOJE.year - 1) if all(_periodos_uniao(a))), HOJE.year - 1)
+    bim, per = _periodos_uniao(ano)
+    r = {"ente": "União", "ano": ano, "rreo_bim": bim, "rgf_per": per, "rgf_tipo": "Q"}
+    if not bim:
+        r["erro"] = f"sem RREO da União em {ano}"
+        return r
+    it = api("rreo", an_exercicio=ano, nr_periodo=bim, co_tipo_demonstrativo="RREO", id_ente=1)
+    A = lambda pref: [x for x in it if x["anexo"].startswith(pref)]  # noqa: E731
+    a1, a3, a6, a9 = A("RREO-Anexo 01"), A("RREO-Anexo 03"), A("RREO-Anexo 06"), A("RREO-Anexo 09")
+    rgps = [x for x in it if x["anexo"].startswith("RREO-Anexo 04") and "RGPS" in x["anexo"]]
+    prev_ = "PREVISAO ATUALIZADA"
+    real_ = "RECEITAS REALIZADAS"
+
+    r["rcl"] = valor(a3, "RREO3ReceitaCorrenteLiquida", "TOTAL (ULTIMOS 12 MESES)")
+    # Receitas primárias: previsto x realizado
+    for chave, cod in (("receita_primaria", "RREO6TotalReceitaPrimaria"), ("tributos", "RREO6ReceitasTributarias"),
+                       ("contribuicoes", "RREO6ReceitasDeContribuicoes"), ("patrimonial", "RREO6ReceitaPatrimonial"),
+                       ("demais_correntes", "RREO6DemaisReceitasCorrentes")):
+        r[f"{chave}_prevista"] = valor(a6, cod, prev_)
+        r[f"{chave}_realizada"] = valor(a6, cod, real_)
+    r["despesa_primaria_liquidada"] = valor(a6, "RREO6TotalDespesaPrimaria", "DESPESAS LIQUIDADAS")
+    r["transferencias_constitucionais"] = valor(a6, "RREO6TransferenciasConstitucionaisELegais", "DESPESAS LIQUIDADAS")
+    # Resultados
+    r["resultado_primario"] = valor(a6, ["RREO6ResultadoPrimarioEstadosMunicipios", "ResultadoPrimarioSemRPPSAcimaDaLinha"], "VALOR")
+    r["ajuste_metodologico"] = valor(a6, "RREO6AjusteMetodologicoDoResultadoPrimarioAcimaDaLinha", "VALOR")
+    r["juros_passivos"] = valor(a6, "JurosEEncargosPassivos", "VALOR")
+    r["juros_ativos"] = valor(a6, "JurosEEncargosAtivos", "VALOR")
+    r["juros_liquidos"] = (r["juros_passivos"] - r["juros_ativos"]
+                           if r["juros_passivos"] is not None and r["juros_ativos"] is not None else None)
+    r["resultado_nominal"] = valor(a6, "ResultadoNominalAcimaDaLinha", "VALOR")
+    # Dívida (início do ano x período)
+    r["dc_inicio"] = valor(a6, "DividaConsolidada", "Em 31/12")
+    r["dc"] = valor(a6, "DividaConsolidada", "Ate o Bimestre")
+    r["dcl_inicio"] = valor(a6, "DividaConsolidadaLiquida", "Em 31/12")
+    r["dcl"] = valor(a6, "DividaConsolidadaLiquida", "Ate o Bimestre")
+    r["dc_pct_rcl"] = _pct(div(r["dc"], r["rcl"]))
+    r["dcl_pct_rcl"] = _pct(div(r["dcl"], r["rcl"]))
+    r["dc_variacao"] = (r["dc"] - r["dc_inicio"]) if r["dc"] and r["dc_inicio"] else None
+    r["dc_variacao_pct"] = _pct(div(r["dc_variacao"], r["dc_inicio"]))
+    # Orçamento (Anexo 01)
+    lq = "DESPESAS LIQUIDADAS ATE"
+    r["pessoal_liquidado"] = valor(a1, "PessoalEEncargosSociais", lq)
+    r["juros_orcamentarios"] = valor(a1, "JurosEEncargosDaDivida", lq)
+    r["investimentos_dotacao"] = valor(a1, "Investimentos", "DOTACAO ATUALIZADA")
+    r["investimentos_empenhados"] = valor(a1, "Investimentos", "DESPESAS EMPENHADAS ATE")
+    r["investimentos_liquidados"] = valor(a1, "Investimentos", lq)
+    r["amortizacao"] = valor(a1, "AmortizacaoDaDivida", lq)
+    r["refinanciamento"] = valor(a1, "AmortizacaoRefinanciamentoDaDivida", lq)
+    # Previdência: INSS (RGPS), servidores civis (RPPS) e militares
+    r["rgps_receita"] = valor(rgps, "TotalReceitasPrevidenciarias", "RECEITAS REALIZADAS")
+    r["rgps_despesa"] = valor(rgps, "TotalDasDespesasPrevidenciarias", "DESPESAS LIQUIDADAS")
+    r["rgps_resultado"] = valor(rgps, "ResultadoPrevidenciario", "DESPESAS LIQUIDADAS")
+    r["rpps_civis_resultado"] = _por_conta(it, "RREO-Anexo 04", "RESULTADO PREVIDENCIARIO RPPS CIVIS", "DESPESAS LIQUIDADAS")
+    r["militares_resultado"] = sum(v for v in (
+        _por_conta(it, "RREO-Anexo 04", "RESULTADO TOTAL - MILITARES INATIVOS", "DESPESAS LIQUIDADAS"),
+        _por_conta(it, "RREO-Anexo 04", "RESULTADO ASSOCIADO AS PENSOES MILITARES", "DESPESAS LIQUIDADAS")) if v) or None
+    partes = [r["rgps_resultado"], r["rpps_civis_resultado"], r["militares_resultado"]]
+    r["previdencia_resultado_total"] = sum(v for v in partes if v) if any(partes) else None
+    # Regra de ouro (Anexo 9): operações de crédito não podem superar despesas de capital
+    r["regra_ouro_margem"] = valor(a9, "ResultadoParaApuracaoDaRegraDeOuro", "VALOR")
+    r["regra_ouro_op_credito"] = valor(a9, "ReceitasDeOperacoesDeCreditoRegraDeOuro", "RECEITAS REALIZADAS")
+    r["regra_ouro_desp_capital"] = valor(a9, "DespesaDeCapitalLiquida", "DESPESAS EMPENHADAS")
+    # Projeção atuarial do RGPS (Anexo 10.2): resultado em % do PIB, ano a ano
+    proj = [x for x in it if "10.2" in x["anexo"] and x["cod_conta"] == "ResultadoPrevidenciarioPercentualEmRelacaoAoPIB"]
+    pontos = [(int(x["conta"]), float(x["valor"])) for x in proj if str(x["conta"]).isdigit() and x["valor"] is not None]
+    if pontos and max(abs(v) for _, v in pontos) < 1:  # anos antigos publicam em fração
+        pontos = [(a, v * 100) for a, v in pontos]
+    r["rgps_projecao_pib"] = sorted(pontos)
+    # Pessoal do Executivo federal (RGF Anexo 1): a linha do Executivo é a de maior limite
+    if per:
+        g1 = rgf(UNIAO, ano, per, "Q", "01")
+        def linhas(cod, pct):
+            return [float(x["valor"]) for x in g1 if x["cod_conta"] == cod and norm(x["coluna"]).startswith("%") == pct]
+        lims = linhas("LimiteMaximoDespesaComPessoalTotal", True)
+        if lims:
+            i = lims.index(max(lims))
+            for chave, cod in (("dtp_pct", "DespesaComPessoalTotal"), ("dtp_lim_max", "LimiteMaximoDespesaComPessoalTotal"),
+                               ("dtp_lim_prud", "LimitePrudencialDespesaComPessoalTotal"),
+                               ("dtp_lim_alerta", "LimiteDeAlertaDespesaComPessoalTotal")):
+                vs = linhas(cod, True)
+                r[chave] = vs[i] if len(vs) > i else None
+            vs = linhas("DespesaComPessoalTotal", False)
+            r["dtp"] = vs[i] if len(vs) > i else None
+    # Derivados para leitura: de cada R$ 100 de receita primária
+    base = r.get("receita_primaria_realizada")
+    for chave in ("transferencias_constitucionais", "rgps_despesa", "pessoal_liquidado", "juros_orcamentarios",
+                  "investimentos_liquidados"):
+        r[f"{chave}_por100"] = round(100 * r[chave] / base, 1) if base and r.get(chave) else None
+    r["exec_receita_primaria_pct"] = _pct(div(r.get("receita_primaria_realizada"), r.get("receita_primaria_prevista")))
+    r["exec_investimento_pct"] = _pct(div(r.get("investimentos_liquidados"), r.get("investimentos_dotacao")))
+    r["diagnostico"] = diagnostico_uniao(r)
+    return r
+
+
+def diagnostico_uniao(r: dict) -> list[str]:
+    g, out = r.get, []
+    parcial = g("rreo_bim") != 6
+    quando = f"até o {g('rreo_bim')}º bimestre de {g('ano')}" if parcial else f"em {g('ano')}"
+    if g("resultado_primario") is not None:
+        out.append(f"Resultado primário {quando}: {brl(g('resultado_primario'))} "
+                   + ("(as contas do dia a dia, sem juros, fecharam no vermelho)." if g("resultado_primario") < 0
+                      else "(as contas do dia a dia, sem juros, fecharam no azul).")
+                   + " A apuração oficial da meta fiscal desconta despesas autorizadas por lei e sai em relatório próprio.")
+    if g("juros_liquidos") is not None:
+        out.append(f"Juros líquidos da dívida {quando}: {brl(g('juros_liquidos'))}. Somados ao primário, levam o resultado "
+                   f"nominal a {brl(g('resultado_nominal'))}: é o quanto a dívida precisou crescer para fechar a conta.")
+    if g("dc") is not None and g("dc_inicio"):
+        out.append(f"Dívida consolidada passou de {brl(g('dc_inicio'))} para {brl(g('dc'))} "
+                   f"({'+' if g('dc_variacao') >= 0 else ''}{num(g('dc_variacao_pct'))}%), o equivalente a "
+                   f"{num(g('dc_pct_rcl') / 100)} vezes a receita corrente líquida anual.")
+    if g("previdencia_resultado_total") is not None:
+        out.append(f"Previdência {quando}: déficit total de {brl(-g('previdencia_resultado_total'))} "
+                   f"(INSS {brl(-(g('rgps_resultado') or 0))}; servidores civis {brl(-(g('rpps_civis_resultado') or 0))}; "
+                   f"militares {brl(-(g('militares_resultado') or 0))}).")
+    proj = g("rgps_projecao_pib") or []
+    if len(proj) > 2:
+        (a0, v0), (a1_, v1) = proj[0], proj[-1]
+        out.append(f"Projeção oficial do INSS (premissas da LDO): déficit de {num(abs(v0))}% do PIB em {a0}, "
+                   f"chegando a {num(abs(v1))}% do PIB em {a1_}.")
+    if g("dtp_pct") is not None:
+        out.append(f"Pessoal do Executivo federal: {num(g('dtp_pct'), 2)}% da RCL, com limite máximo de {num(g('dtp_lim_max'))}%: "
+                   "folga ampla, a pressão da União não está na folha.")
+    if g("regra_ouro_margem") is not None:
+        out.append(f"Regra de ouro (não pegar empréstimo para pagar despesa corrente): "
+                   + (f"cumprida, com margem de {brl(g('regra_ouro_margem'))}." if g("regra_ouro_margem") >= 0
+                      else f"descumprida em {brl(-g('regra_ouro_margem'))} (depende de autorização do Congresso)."))
+    if g("demais_correntes_prevista") and g("demais_correntes_realizada") is not None:
+        gap = g("demais_correntes_realizada") - g("demais_correntes_prevista")
+        if gap < -0.2 * g("demais_correntes_prevista"):
+            out.append(f"Receitas extraordinárias (\"demais receitas correntes\") vieram {brl(-gap)} abaixo do previsto: "
+                       "o orçamento contou com arrecadação que não se confirmou.")
+    if g("investimentos_liquidados") is not None:
+        out.append(f"Investimentos: {brl(g('investimentos_liquidados'))} liquidados, {num(g('exec_investimento_pct'))}% da dotação "
+                   f"e só R$ {num(g('investimentos_liquidados_por100'))} de cada R$ 100 de receita primária.")
+    return out
+
+
+def html_uniao(r: dict, serie_: list[dict] | None = None) -> str:
+    g = r.get
+    quando = f"RREO {g('rreo_bim')}º bimestre" + (f" · RGF {g('rgf_per')}º quadrimestre" if g("rgf_per") else "")
+    cards = "".join([
+        _card("Receita corrente líquida", brl(g("rcl")), "últimos 12 meses"),
+        _card("Resultado primário", brl(g("resultado_primario")), "sem juros",
+              VERMELHO if (g("resultado_primario") or 0) < 0 else VERDE),
+        _card("Juros líquidos", brl(g("juros_liquidos")), "custo da dívida no período", LARANJA),
+        _card("Resultado nominal", brl(g("resultado_nominal")), "primário + juros", VERMELHO if (g("resultado_nominal") or 0) < 0 else VERDE),
+        _card("Dívida consolidada", brl(g("dc")), f"{num(g('dc_pct_rcl'), 0)}% da RCL · {'+' if (g('dc_variacao_pct') or 0) >= 0 else ''}{num(g('dc_variacao_pct'))}% no ano"),
+        _card("Déficit da previdência", brl(-(g("previdencia_resultado_total") or 0)), "INSS + servidores + militares", VERMELHO),
+        _card("Pessoal do Executivo", pct(g("dtp_pct")), f"limite {pct(g('dtp_lim_max'))}", VERDE if (g("dtp_pct") or 99) < (g("dtp_lim_alerta") or 0) else AMARELO),
+        _card("Regra de ouro", brl(g("regra_ouro_margem")), "margem", VERDE if (g("regra_ouro_margem") or -1) >= 0 else VERMELHO),
+    ])
+    diag = '<div class="card"><ul class="diag">' + "".join(f"<li>{html.escape(t)}</li>" for t in r["diagnostico"]) + "</ul></div>"
+    destino = [("Transferências a estados e municípios", "transferencias_constitucionais"), ("Benefícios do INSS", "rgps_despesa"),
+               ("Pessoal e encargos", "pessoal_liquidado"), ("Juros da dívida (orçamentários)", "juros_orcamentarios"),
+               ("Investimentos", "investimentos_liquidados")]
+    mx = max((g(f"{k}_por100") or 0) for _, k in destino) or 1
+    barras = "".join(
+        f'<div style="margin:12px 0"><div style="display:flex;justify-content:space-between;gap:8px;font-size:14px;'
+        f'margin-bottom:4px"><span>{t}</span><span style="font-variant-numeric:tabular-nums;white-space:nowrap">'
+        f'<b>R$ {num(g(k + "_por100"))}</b> <span class="n">· {brl(g(k))}</span></span></div>'
+        f'<div style="background:var(--track);border-radius:6px;height:10px"><div style="width:{100 * (g(k + "_por100") or 0) / mx:.1f}%;'
+        f'height:10px;border-radius:6px;background:var(--acc)"></div></div></div>'
+        for t, k in destino if g(k) is not None)
+    receitas = _tabela_html([
+        {"item": t, "prev": brl(g(f"{k}_prevista")), "real": brl(g(f"{k}_realizada")),
+         "dif": brl((g(f"{k}_realizada") or 0) - (g(f"{k}_prevista") or 0)),
+         "pct": pct(_pct(div(g(f"{k}_realizada"), g(f"{k}_prevista"))))}
+        for t, k in (("Impostos e taxas", "tributos"), ("Contribuições", "contribuicoes"), ("Receita patrimonial", "patrimonial"),
+                     ("Demais receitas correntes", "demais_correntes"), ("Receita primária total", "receita_primaria"))],
+        [("item", "Receita"), ("prev", "Previsto"), ("real", "Realizado"), ("dif", "Diferença"), ("pct", "% realizado")])
+    prev = _tabela_html([
+        {"r": "INSS (RGPS)", "rec": brl(g("rgps_receita")), "desp": brl(g("rgps_despesa")), "res": brl(g("rgps_resultado"))},
+        {"r": "Servidores civis (RPPS)", "rec": "–", "desp": "–", "res": brl(g("rpps_civis_resultado"))},
+        {"r": "Militares (inativos e pensões)", "rec": "–", "desp": "–", "res": brl(g("militares_resultado"))},
+        {"r": "Total", "rec": "", "desp": "", "res": brl(g("previdencia_resultado_total"))}],
+        [("r", "Regime"), ("rec", "Arrecadação"), ("desp", "Despesa"), ("res", "Resultado")])
+    proj = g("rgps_projecao_pib") or []
+    corpo = (f'<div class="grid">{cards}</div><h2>O que está acontecendo</h2>{diag}'
+             f'<h2>Para onde vai cada R$ 100 de receita primária</h2><div class="card">{barras}'
+             f'<div class="n" style="margin-top:8px">Juros e receita primária têm naturezas diferentes; a comparação serve '
+             f'para dar escala, não é uma soma que feche 100.</div></div>'
+             f'<h2>Receitas: previsto x realizado</h2>{receitas}<h2>Previdência</h2>{prev}')
+    if len(proj) > 2:
+        corpo += ('<h2>Projeção oficial do déficit do INSS (% do PIB)</h2><div class="card">'
+                  + _svg_linha([(a, abs(v)) for a, v in proj], lambda v: f"{num(v)}%", altura=220, largura=760)
+                  + '<div class="n">Fonte: RREO Anexo 10.2, premissas atuariais da LDO. Projeção, não previsão: muda com '
+                    'salário mínimo, emprego e regras de aposentadoria.</div></div>')
+    if serie_ and len(serie_) > 1:
+        blocos = [("Resultado primário", "resultado_primario", brl), ("Juros líquidos", "juros_liquidos", brl),
+                  ("Resultado nominal", "resultado_nominal", brl), ("Dívida consolidada", "dc", brl),
+                  ("Dívida / RCL", "dc_pct_rcl", pct), ("Déficit do INSS", "rgps_resultado", brl)]
+        fechados = [l for l in serie_ if l.get("rreo_bim") == 6]      # ano parcial só entra na tabela
+        positivo = {"rgps_resultado"}                                  # déficit desenhado como valor positivo
+        corpo += ('<h2>Evolução (exercícios fechados)</h2><div class="grid" '
+                  'style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))">'
+                  + "".join(f'<div class="card"><div class="k">{t}</div>'
+                            f'{_svg_linha([(l["ano"], (abs(l[k]) if k in positivo and l.get(k) is not None else l.get(k))) for l in fechados], f)}'
+                            f'</div>' for t, k, f in blocos) + "</div>"
+                  + '<div class="n" style="margin-top:8px">O ano corrente aparece só na tabela, porque é acumulado até o '
+                    'último bimestre entregue e não se compara a ano fechado. Valores nominais.</div>')
+        corpo += "<h2>Tabela da série</h2>" + _tabela_html(
+            [{"ano": l["ano"], "bim": l.get("rreo_bim"), **{k: f(l.get(k)) for _, k, f in blocos}} for l in serie_],
+            [("ano", "Ano"), ("bim", "Bim.")] + [(k, t) for t, k, _ in blocos])
+    return _pagina("Contas da União", f"Governo Federal · exercício {g('ano')} · {quando}", corpo)
+
+
+# ----------------------------------------------------------------------------------------------
 # 6. Formatação e saídas
 # ----------------------------------------------------------------------------------------------
 def brl(v) -> str:
@@ -753,26 +986,35 @@ def _tabela_html(linhas, cols):
     return f'<div class="card scroll"><table><tr>{cab}</tr>{corpo}</table></div>'
 
 
-def _svg_linha(pontos: list[tuple], fmt, limite=None, altura=170):
+def _svg_linha(pontos: list[tuple], fmt, limite=None, altura=170, largura=380):
     pts = [(x, y) for x, y in pontos if y is not None]
     if len(pts) < 2:
         return '<div class="n">Dados insuficientes.</div>'
-    w, h, ml, mb, mt = 380, altura, 74, 24, 14
+    w, h, ml, mb, mt = largura, altura, 96, 24, 14
     ys = [y for _, y in pts] + ([limite] if limite else [])
-    lo, hi = min(0, min(ys)), max(ys) * 1.1 or 1
+    lo, hi = min(0, min(ys)), max(0, max(ys))          # eixo sempre inclui o zero
+    folga = (hi - lo) * 0.1 or 1
+    lo, hi = (lo - folga if lo < 0 else lo), (hi + folga if hi > 0 else hi + (folga if lo == hi else 0))
     xs = [x for x, _ in pts]
     X = lambda x: ml + (w - ml - 22) * (x - xs[0]) / max(1, xs[-1] - xs[0])  # noqa: E731
     Y = lambda y: mt + (h - mt - mb) * (1 - (y - lo) / (hi - lo))  # noqa: E731
     path = " ".join(f"{'M' if i == 0 else 'L'}{X(x):.1f},{Y(y):.1f}" for i, (x, y) in enumerate(pts))
-    dots = "".join(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="3.5" fill="var(--acc)"><title>{x}: {fmt(y)}</title></circle>'
-                   f'<text x="{X(x):.1f}" y="{h - 6}" text-anchor="middle">{x}</text>' for x, y in pts)
-    rot = (f'<text x="{ml - 6}" y="{Y(hi / 1.1) + 4:.1f}" text-anchor="end">{fmt(hi / 1.1)}</text>'
-           f'<text x="{ml - 6}" y="{Y(lo) + 4:.1f}" text-anchor="end">{fmt(lo)}</text>')
+    passo = max(1, -(-len(pts) // 8))                   # no máximo ~8 rótulos no eixo x
+    raio = 3.5 if len(pts) <= 15 else 0                 # série longa: só a linha
+    dots = "".join((f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="{raio}" fill="var(--acc)"><title>{x}: {fmt(y)}</title></circle>'
+                    if raio else "")
+                   + (f'<text x="{X(x):.1f}" y="{h - 6}" text-anchor="middle">{x}</text>'
+                      if i % passo == 0 or (i == len(pts) - 1 and i % passo >= passo / 2) else "")
+                   for i, (x, y) in enumerate(pts))
+    vmax, vmin = max(y for _, y in pts), min(y for _, y in pts)
+    rot = (f'<text x="{ml - 6}" y="{Y(vmax) + 4:.1f}" text-anchor="end">{fmt(vmax)}</text>'
+           + (f'<text x="{ml - 6}" y="{Y(vmin) + 4:.1f}" text-anchor="end">{fmt(vmin)}</text>' if vmin < 0 else
+              f'<text x="{ml - 6}" y="{Y(0) + 4:.1f}" text-anchor="end">{fmt(0)}</text>'))
     lim = (f'<line x1="{ml}" x2="{w - 22}" y1="{Y(limite):.1f}" y2="{Y(limite):.1f}" stroke="var(--critico)" '
            f'stroke-dasharray="4 4"/><text x="{w - 22}" y="{Y(limite) - 4:.1f}" text-anchor="end">limite {fmt(limite)}</text>'
            if limite else "")
-    return (f'<svg viewBox="0 0 {w} {h}" width="100%" role="img"><line x1="{ml}" x2="{w - 22}" y1="{Y(lo):.1f}" '
-            f'y2="{Y(lo):.1f}" stroke="var(--line)"/>{lim}<path d="{path}" fill="none" stroke="var(--acc)" '
+    return (f'<svg viewBox="0 0 {w} {h}" width="100%" role="img"><line x1="{ml}" x2="{w - 22}" y1="{Y(0):.1f}" '
+            f'y2="{Y(0):.1f}" stroke="var(--line)"/>{lim}<path d="{path}" fill="none" stroke="var(--acc)" '
             f'stroke-width="2.5"/>{dots}{rot}</svg>')
 
 
@@ -857,6 +1099,8 @@ def main(argv=None):
     p.add_argument("entes", nargs="+"), p.add_argument("--ano", type=int), saidas(p)
     p = sub.add_parser("entregas", help="conformidade de entregas")
     p.add_argument("ente"), p.add_argument("--ano", type=int, default=HOJE.year), saidas(p)
+    p = sub.add_parser("uniao", help="contas do governo federal (estrutura própria)")
+    p.add_argument("--ano", type=int), p.add_argument("--de", type=int), p.add_argument("--ate", type=int), saidas(p)
     p = sub.add_parser("consulta", help="consulta bruta a um endpoint")
     p.add_argument("endpoint"), p.add_argument("params", nargs="*", help="chave=valor"), saidas(p)
     a = ap.parse_args(argv)
@@ -869,6 +1113,38 @@ def main(argv=None):
         res = buscar_entes(a.busca)
         print(tabela_terminal(res, [("cod_ibge", "IBGE", None), ("ente", "Ente", None), ("uf", "UF", None),
                                     ("esfera", "Esfera", None), ("populacao", "População", None)]))
+        return
+
+    if a.cmd == "painel" and resolver_ente(a.ente)["esfera"] == "U":
+        a.cmd, a.de, a.ate = "uniao", None, None
+        print("[siconfi] União tem estrutura própria: usando o comando 'uniao'.", file=sys.stderr)
+
+    if a.cmd == "uniao":
+        r = indicadores_uniao(a.ano)
+        if r.get("erro"):
+            raise SystemExit(f"[siconfi] {r['erro']}")
+        serie_ = None
+        if a.de:
+            serie_ = []
+            for ano in range(a.de, (a.ate or r["ano"]) + 1):
+                print(f"  … União {ano}", file=sys.stderr)
+                l = indicadores_uniao(ano)
+                if not l.get("erro"):
+                    serie_.append(l)
+        print(f"\nUnião · exercício {r['ano']} · RREO {r['rreo_bim']}º bim · RGF {r.get('rgf_per')}º quad\n")
+        print("\n".join(f" • {t}" for t in r["diagnostico"]))
+        if serie_:
+            print()
+            print(tabela_terminal(serie_, [("ano", "Ano", None), ("rreo_bim", "Bim", None),
+                                           ("resultado_primario", "Primário", brl), ("juros_liquidos", "Juros líq.", brl),
+                                           ("resultado_nominal", "Nominal", brl), ("dc", "Dívida", brl),
+                                           ("dc_pct_rcl", "Dívida/RCL", pct), ("rgps_resultado", "INSS", brl)]))
+        if a.html:
+            salvar_html(html_uniao(r, serie_), a.html)
+        if a.json:
+            salvar_json({"atual": r, "serie": serie_}, a.json)
+        if a.csv:
+            salvar_csv(serie_ or [r], a.csv)
         return
 
     if a.cmd == "painel":
