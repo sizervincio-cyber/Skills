@@ -618,5 +618,21 @@
   "seguranca": "Plugin aprovado. Instalador REPROVADO: conteúdo gerado pelo servidor na hora, canal beta que baixa e executa outro script, binário com checksum do mesmo servidor.",
   "fonte": "https://github.com/superdesigndev/treg",
   "sha": "4b48c1d3955c"
+ },
+ {
+  "n": 44,
+  "nome": "SICONFI Analytics",
+  "grupo": "Pesquisa e vendas",
+  "funcao": "Análises fiscais de estados e municípios (LRF, dívida, CAPAG, benchmark) pela API do Tesouro",
+  "status": "skill",
+  "como": "Skill própria em .claude/skills/siconfi (Python stdlib, sem instalação)",
+  "uso": [
+   "\"painel fiscal de Anápolis com HTML\"",
+   "\"compare Goiânia, Anápolis e Rio Verde em 2025\"",
+   "\"evolução da despesa com pessoal de Goiás 2020-2025\""
+  ],
+  "seguranca": "Código próprio, revisado. Só leitura da API pública apidatalake.tesouro.gov.br (sem chave, sem dados pessoais). Sem hooks, sem subprocessos, cache local em ~/.cache/siconfi.",
+  "fonte": "https://apidatalake.tesouro.gov.br/docs/siconfi/",
+  "sha": "local"
  }
 ]
