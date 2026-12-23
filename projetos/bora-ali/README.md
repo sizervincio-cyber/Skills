@@ -27,3 +27,6 @@ Publique sempre com HTTPS e em um único processo (as sessões da gestão ficam 
 - "Recebido" soma comandas fechadas. O dia do bar vai das 6h às 6h (horário de Brasília).
 - Preço e disponibilidade mudam na aba Cardápio. Novos itens, fotos e opções ficam em `dados/cardapio.json` (preços em centavos).
 - O sistema registra a forma de pagamento, mas não cobra nem emite nota fiscal.
+
+## Demonstração estática (GitHub Pages)
+`node demo/gerar.mjs` recria `docs/bora-ali`. Os pedidos são simulados e ficam só no navegador de quem abre (PIN da gestão: 1234). Não use em QR Code de mesa: os pedidos não chegam ao bar.

@@ -1,0 +1,497 @@
+{
+ "nome": "Bora Ali Gastro Bar",
+ "logo": "logo.png",
+ "categorias": [
+  {
+   "id": "copo",
+   "nome": "Copão",
+   "produtos": [
+    {
+     "id": "4250160",
+     "nome": "Copão whisky Jack Daniel's maçã verde",
+     "preco": 3490,
+     "foto": "fotos/4250160.webp",
+     "alcool": true
+    },
+    {
+     "id": "4250159",
+     "nome": "Copão whisky Chivas",
+     "preco": 2990,
+     "foto": "fotos/4250159.webp",
+     "alcool": true
+    },
+    {
+     "id": "4250096",
+     "nome": "Copão Buchanan's",
+     "preco": 3490,
+     "foto": "fotos/4250096.webp"
+    },
+    {
+     "id": "4050141",
+     "nome": "Copão Jack Daniel's",
+     "preco": 2990,
+     "foto": "fotos/4050141.webp"
+    },
+    {
+     "id": "4050143",
+     "nome": "Copão Old Parr",
+     "preco": 2990,
+     "foto": "fotos/4050143.webp"
+    },
+    {
+     "id": "4050146",
+     "nome": "Copão Tanqueray",
+     "preco": 2490,
+     "foto": "fotos/4050146.webp"
+    },
+    {
+     "id": "4250050",
+     "nome": "Copão whisky Ballantine's",
+     "preco": 2490,
+     "foto": "fotos/4250050.webp",
+     "alcool": true
+    },
+    {
+     "id": "4050145",
+     "nome": "Copão Red Label",
+     "preco": 2490,
+     "foto": "fotos/4050145.webp"
+    },
+    {
+     "id": "4250106",
+     "nome": "Copão gin",
+     "preco": 1990,
+     "foto": "fotos/4250106.webp"
+    },
+    {
+     "id": "4050133",
+     "nome": "Copão Cavalo Branco",
+     "preco": 1990,
+     "foto": "fotos/4050133.webp"
+    },
+    {
+     "id": "4050139",
+     "nome": "Copão Smirnoff",
+     "preco": 1990,
+     "foto": "fotos/4050139.webp"
+    },
+    {
+     "id": "5337944",
+     "nome": "Copão Mansão Maromba",
+     "preco": 1990,
+     "foto": "fotos/5337944.webp"
+    },
+    {
+     "id": "4288343",
+     "nome": "Copão Jack James",
+     "preco": 1990,
+     "foto": "fotos/4288343.webp",
+     "grupos": [
+      {
+       "id": "sabor",
+       "nome": "Sabor",
+       "min": 1,
+       "max": 1,
+       "opcoes": [
+        {
+         "id": "limao",
+         "nome": "Limão"
+        },
+        {
+         "id": "maca",
+         "nome": "Maçã verde"
+        },
+        {
+         "id": "melancia",
+         "nome": "Melancia"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "4288725",
+     "nome": "Copão Orloff",
+     "preco": 1490,
+     "foto": "fotos/4288725.webp"
+    },
+    {
+     "id": "4250101",
+     "nome": "Copão água tônica",
+     "preco": 490,
+     "foto": "fotos/4250101.webp"
+    }
+   ]
+  },
+  {
+   "id": "petiscos",
+   "nome": "Petiscos",
+   "produtos": [
+    {
+     "id": "6198665",
+     "nome": "Picanha do chef",
+     "preco": 10990,
+     "descricao": "500 g de picanha com mandioca cozida.",
+     "foto": "fotos/6198665.webp",
+     "destaque": true,
+     "selo": "Novidade"
+    },
+    {
+     "id": "4301597",
+     "nome": "Contra filé na chapa com fritas",
+     "preco": 7490,
+     "foto": "fotos/4301597.webp"
+    },
+    {
+     "id": "4273967",
+     "nome": "Asinha de frango recheada",
+     "preco": 5990,
+     "descricao": "600 g.",
+     "foto": "fotos/4273967.webp"
+    },
+    {
+     "id": "6198733",
+     "nome": "Contra filé com pão de alho",
+     "preco": 7490,
+     "descricao": "400 g de contra filé com 2 baguetes de pão de alho.",
+     "foto": "fotos/6198733.webp",
+     "destaque": true,
+     "selo": "Mais vendido"
+    },
+    {
+     "id": "4261513",
+     "nome": "Filé de tilápia",
+     "preco": 5490,
+     "foto": "fotos/4261513.webp"
+    },
+    {
+     "id": "4050613",
+     "nome": "Frango a passarinho",
+     "preco": 4490,
+     "foto": "fotos/4050613.webp"
+    },
+    {
+     "id": "4050618",
+     "nome": "Porção de kibe",
+     "preco": 3990,
+     "descricao": "500 g.",
+     "foto": "fotos/4050618.webp",
+     "destaque": true,
+     "selo": "Mais vendido"
+    },
+    {
+     "id": "4050615",
+     "nome": "Porção de coxinha",
+     "preco": 3990,
+     "foto": "fotos/4050615.webp"
+    },
+    {
+     "id": "4789314",
+     "nome": "Pastelzinho de carne e queijo",
+     "preco": 3490,
+     "foto": "fotos/4789314.webp",
+     "selo": "Novidade"
+    },
+    {
+     "id": "4050609",
+     "nome": "Bolinha de queijo",
+     "preco": 3990,
+     "foto": "fotos/4050609.webp"
+    },
+    {
+     "id": "4817351",
+     "nome": "Disquinho de costela, cheddar e bacon",
+     "preco": 3990,
+     "foto": "fotos/4817351.webp",
+     "selo": "Novidade"
+    },
+    {
+     "id": "4261522",
+     "nome": "Batata com cheddar e bacon",
+     "preco": 3490,
+     "foto": "fotos/4261522.webp"
+    },
+    {
+     "id": "4050605",
+     "nome": "Batata com bacon",
+     "preco": 2590,
+     "foto": "fotos/4050605.webp"
+    },
+    {
+     "id": "4050606",
+     "nome": "Batata com cheddar",
+     "preco": 2990,
+     "foto": "fotos/4050606.webp"
+    },
+    {
+     "id": "4261519",
+     "nome": "Batata Bora Ali (temperada)",
+     "preco": 2490,
+     "foto": "fotos/4261519.webp"
+    },
+    {
+     "id": "4050607",
+     "nome": "Batata frita simples",
+     "preco": 2290,
+     "foto": "fotos/4050607.webp"
+    },
+    {
+     "id": "4301700",
+     "nome": "Porção de pururuca",
+     "preco": 1190,
+     "foto": "fotos/4301700.webp"
+    },
+    {
+     "id": "6597565",
+     "nome": "Polenta frita",
+     "preco": 1990
+    }
+   ]
+  },
+  {
+   "id": "cervejas",
+   "nome": "Cervejas",
+   "produtos": [
+    {
+     "id": "4255741",
+     "nome": "Heineken 600 ml",
+     "preco": 1790,
+     "foto": "fotos/4255741.webp",
+     "alcool": true
+    },
+    {
+     "id": "4255737",
+     "nome": "Budweiser 600 ml",
+     "preco": 1390,
+     "foto": "fotos/4255737.webp"
+    },
+    {
+     "id": "4050109",
+     "nome": "Brahma 600 ml",
+     "preco": 1390,
+     "foto": "fotos/4050109.webp",
+     "alcool": true
+    },
+    {
+     "id": "4050094",
+     "nome": "Amstel 600 ml",
+     "preco": 1390,
+     "foto": "fotos/4050094.webp"
+    },
+    {
+     "id": "4050148",
+     "nome": "Corona Extra long neck",
+     "preco": 1190,
+     "foto": "fotos/4050148.webp",
+     "alcool": true
+    },
+    {
+     "id": "4050188",
+     "nome": "Preparo Cozumel",
+     "preco": 890,
+     "foto": "fotos/4050188.webp"
+    },
+    {
+     "id": "4050096",
+     "nome": "Amstel lata",
+     "preco": 600,
+     "foto": "fotos/4050096.webp"
+    },
+    {
+     "id": "4050112",
+     "nome": "Brahma lata",
+     "preco": 600,
+     "foto": "fotos/4050112.webp",
+     "alcool": true
+    }
+   ]
+  },
+  {
+   "id": "bebidas-no-alcolicas",
+   "nome": "Sem álcool",
+   "produtos": [
+    {
+     "id": "5056699",
+     "nome": "Drink sem álcool de gengibre com maracujá",
+     "preco": 2690,
+     "foto": "fotos/5056699.webp"
+    },
+    {
+     "id": "5056698",
+     "nome": "Drink sem álcool de maracujá com hortelã",
+     "preco": 2690,
+     "foto": "fotos/5056698.webp"
+    },
+    {
+     "id": "5056697",
+     "nome": "Drink sem álcool de morango",
+     "preco": 2590,
+     "foto": "fotos/5056697.webp"
+    },
+    {
+     "id": "4050190",
+     "nome": "Red Bull lata 250 ml",
+     "preco": 1800,
+     "foto": "fotos/4050190.webp"
+    },
+    {
+     "id": "4325259",
+     "nome": "Suco de morango natural",
+     "preco": 1490,
+     "foto": "fotos/4325259.webp"
+    },
+    {
+     "id": "4050155",
+     "nome": "Extra Power lata 270 ml",
+     "preco": 1190,
+     "foto": "fotos/4050155.webp"
+    },
+    {
+     "id": "4050122",
+     "nome": "Coca-Cola lata 269 ml",
+     "preco": 590,
+     "foto": "fotos/4050122.webp"
+    },
+    {
+     "id": "4050126",
+     "nome": "Coca-Cola Zero lata 310 ml",
+     "preco": 590,
+     "foto": "fotos/4050126.webp"
+    },
+    {
+     "id": "4050088",
+     "nome": "Água com gás",
+     "preco": 590,
+     "foto": "fotos/4050088.webp"
+    },
+    {
+     "id": "4050092",
+     "nome": "Água sem gás",
+     "preco": 590,
+     "foto": "fotos/4050092.webp"
+    },
+    {
+     "id": "4407348",
+     "nome": "Sukita laranja lata 350 ml",
+     "preco": 590,
+     "foto": "fotos/4407348.webp"
+    }
+   ]
+  },
+  {
+   "id": "doses-garrafas",
+   "nome": "Doses e garrafas",
+   "produtos": [
+    {
+     "id": "4289164",
+     "nome": "Dose Jack Daniel's maçã verde",
+     "preco": 2990,
+     "foto": "fotos/4289164.webp"
+    },
+    {
+     "id": "4288888",
+     "nome": "Dose Buchanan's",
+     "preco": 2490,
+     "foto": "fotos/4288888.webp"
+    },
+    {
+     "id": "4255855",
+     "nome": "Baldinho Ice com 6 unidades",
+     "preco": 5990,
+     "foto": "fotos/4255855.webp"
+    },
+    {
+     "id": "4288861",
+     "nome": "Dose Ballena",
+     "preco": 2490,
+     "foto": "fotos/4288861.webp"
+    },
+    {
+     "id": "4289142",
+     "nome": "Dose Jack Daniel's",
+     "preco": 2490,
+     "foto": "fotos/4289142.webp"
+    },
+    {
+     "id": "4289200",
+     "nome": "Dose tequila",
+     "preco": 2490,
+     "foto": "fotos/4289200.webp"
+    },
+    {
+     "id": "4288927",
+     "nome": "Dose Licor 43",
+     "preco": 2490,
+     "foto": "fotos/4288927.webp"
+    },
+    {
+     "id": "4288953",
+     "nome": "Dose Old Parr",
+     "preco": 1990,
+     "foto": "fotos/4288953.webp"
+    },
+    {
+     "id": "4289129",
+     "nome": "Dose Chivas",
+     "preco": 1990,
+     "foto": "fotos/4289129.webp"
+    },
+    {
+     "id": "4289123",
+     "nome": "Dose Red Label",
+     "preco": 1490,
+     "foto": "fotos/4289123.webp"
+    },
+    {
+     "id": "4050169",
+     "nome": "Ice 51",
+     "preco": 990,
+     "foto": "fotos/4050169.webp"
+    },
+    {
+     "id": "4289068",
+     "nome": "Dose Orloff",
+     "preco": 1000,
+     "foto": "fotos/4289068.webp"
+    },
+    {
+     "id": "4050152",
+     "nome": "Dose President",
+     "preco": 490,
+     "foto": "fotos/4050152.webp"
+    },
+    {
+     "id": "4289109",
+     "nome": "Dose Paratudo",
+     "preco": 490,
+     "foto": "fotos/4289109.webp"
+    },
+    {
+     "id": "4050150",
+     "nome": "Dose 51",
+     "preco": 390,
+     "foto": "fotos/4050150.webp"
+    }
+   ]
+  },
+  {
+   "id": "combos-esquenta-bora-ali",
+   "nome": "Combos esquenta",
+   "produtos": [
+    {
+     "id": "5421441",
+     "nome": "Combo amigos: 3 copões Chanceler",
+     "preco": 4990,
+     "disponivel": false
+    },
+    {
+     "id": "4255839",
+     "nome": "Baldinho Heineken long neck com 6 unidades",
+     "preco": 6990,
+     "foto": "fotos/4255839.webp",
+     "alcool": true
+    }
+   ]
+  }
+ ]
+}
