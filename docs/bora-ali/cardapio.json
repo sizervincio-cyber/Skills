@@ -24,62 +24,78 @@
      "id": "4250096",
      "nome": "Copão Buchanan's",
      "preco": 3490,
-     "foto": "fotos/4250096.webp"
+     "foto": "fotos/4250096.webp",
+     "alcool": true
     },
     {
      "id": "4050141",
      "nome": "Copão Jack Daniel's",
      "preco": 2990,
-     "foto": "fotos/4050141.webp"
+     "foto": "fotos/4050141.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050143",
      "nome": "Copão Old Parr",
      "preco": 2990,
-     "foto": "fotos/4050143.webp"
+     "foto": "fotos/4050143.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050146",
      "nome": "Copão Tanqueray",
      "preco": 2490,
-     "foto": "fotos/4050146.webp"
+     "foto": "fotos/4050146.webp",
+     "alcool": true
     },
     {
      "id": "4250050",
      "nome": "Copão whisky Ballantine's",
      "preco": 2490,
      "foto": "fotos/4250050.webp",
-     "alcool": true
+     "alcool": true,
+     "recorte": true
     },
     {
      "id": "4050145",
      "nome": "Copão Red Label",
      "preco": 2490,
-     "foto": "fotos/4050145.webp"
+     "foto": "fotos/4050145.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4250106",
      "nome": "Copão gin",
      "preco": 1990,
-     "foto": "fotos/4250106.webp"
+     "foto": "fotos/4250106.webp",
+     "alcool": true
     },
     {
      "id": "4050133",
      "nome": "Copão Cavalo Branco",
      "preco": 1990,
-     "foto": "fotos/4050133.webp"
+     "foto": "fotos/4050133.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050139",
      "nome": "Copão Smirnoff",
      "preco": 1990,
-     "foto": "fotos/4050139.webp"
+     "foto": "fotos/4050139.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "5337944",
      "nome": "Copão Mansão Maromba",
      "preco": 1990,
-     "foto": "fotos/5337944.webp"
+     "foto": "fotos/5337944.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4288343",
@@ -107,19 +123,23 @@
         }
        ]
       }
-     ]
+     ],
+     "alcool": true
     },
     {
      "id": "4288725",
      "nome": "Copão Orloff",
      "preco": 1490,
-     "foto": "fotos/4288725.webp"
+     "foto": "fotos/4288725.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4250101",
      "nome": "Copão água tônica",
      "preco": 490,
-     "foto": "fotos/4250101.webp"
+     "foto": "fotos/4250101.webp",
+     "alcool": true
     }
    ]
   },
@@ -183,7 +203,8 @@
      "id": "4050615",
      "nome": "Porção de coxinha",
      "preco": 3990,
-     "foto": "fotos/4050615.webp"
+     "foto": "fotos/4050615.webp",
+     "recorte": true
     },
     {
      "id": "4789314",
@@ -257,33 +278,39 @@
      "nome": "Heineken 600 ml",
      "preco": 1790,
      "foto": "fotos/4255741.webp",
-     "alcool": true
+     "alcool": true,
+     "recorte": true
     },
     {
      "id": "4255737",
      "nome": "Budweiser 600 ml",
      "preco": 1390,
-     "foto": "fotos/4255737.webp"
+     "foto": "fotos/4255737.webp",
+     "alcool": true
     },
     {
      "id": "4050109",
      "nome": "Brahma 600 ml",
      "preco": 1390,
      "foto": "fotos/4050109.webp",
-     "alcool": true
+     "alcool": true,
+     "recorte": true
     },
     {
      "id": "4050094",
      "nome": "Amstel 600 ml",
      "preco": 1390,
-     "foto": "fotos/4050094.webp"
+     "foto": "fotos/4050094.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050148",
      "nome": "Corona Extra long neck",
      "preco": 1190,
      "foto": "fotos/4050148.webp",
-     "alcool": true
+     "alcool": true,
+     "recorte": true
     },
     {
      "id": "4050188",
@@ -295,14 +322,17 @@
      "id": "4050096",
      "nome": "Amstel lata",
      "preco": 600,
-     "foto": "fotos/4050096.webp"
+     "foto": "fotos/4050096.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050112",
      "nome": "Brahma lata",
      "preco": 600,
      "foto": "fotos/4050112.webp",
-     "alcool": true
+     "alcool": true,
+     "recorte": true
     }
    ]
   },
@@ -332,49 +362,57 @@
      "id": "4050190",
      "nome": "Red Bull lata 250 ml",
      "preco": 1800,
-     "foto": "fotos/4050190.webp"
+     "foto": "fotos/4050190.webp",
+     "recorte": true
     },
     {
      "id": "4325259",
      "nome": "Suco de morango natural",
      "preco": 1490,
-     "foto": "fotos/4325259.webp"
+     "foto": "fotos/4325259.webp",
+     "recorte": true
     },
     {
      "id": "4050155",
      "nome": "Extra Power lata 270 ml",
      "preco": 1190,
-     "foto": "fotos/4050155.webp"
+     "foto": "fotos/4050155.webp",
+     "recorte": true
     },
     {
      "id": "4050122",
      "nome": "Coca-Cola lata 269 ml",
      "preco": 590,
-     "foto": "fotos/4050122.webp"
+     "foto": "fotos/4050122.webp",
+     "recorte": true
     },
     {
      "id": "4050126",
      "nome": "Coca-Cola Zero lata 310 ml",
      "preco": 590,
-     "foto": "fotos/4050126.webp"
+     "foto": "fotos/4050126.webp",
+     "recorte": true
     },
     {
      "id": "4050088",
      "nome": "Água com gás",
      "preco": 590,
-     "foto": "fotos/4050088.webp"
+     "foto": "fotos/4050088.webp",
+     "recorte": true
     },
     {
      "id": "4050092",
      "nome": "Água sem gás",
      "preco": 590,
-     "foto": "fotos/4050092.webp"
+     "foto": "fotos/4050092.webp",
+     "recorte": true
     },
     {
      "id": "4407348",
      "nome": "Sukita laranja lata 350 ml",
      "preco": 590,
-     "foto": "fotos/4407348.webp"
+     "foto": "fotos/4407348.webp",
+     "recorte": true
     }
    ]
   },
@@ -386,91 +424,110 @@
      "id": "4289164",
      "nome": "Dose Jack Daniel's maçã verde",
      "preco": 2990,
-     "foto": "fotos/4289164.webp"
+     "foto": "fotos/4289164.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4288888",
      "nome": "Dose Buchanan's",
      "preco": 2490,
-     "foto": "fotos/4288888.webp"
+     "foto": "fotos/4288888.webp",
+     "alcool": true
     },
     {
      "id": "4255855",
      "nome": "Baldinho Ice com 6 unidades",
      "preco": 5990,
-     "foto": "fotos/4255855.webp"
+     "foto": "fotos/4255855.webp",
+     "alcool": true
     },
     {
      "id": "4288861",
      "nome": "Dose Ballena",
      "preco": 2490,
-     "foto": "fotos/4288861.webp"
+     "foto": "fotos/4288861.webp",
+     "alcool": true
     },
     {
      "id": "4289142",
      "nome": "Dose Jack Daniel's",
      "preco": 2490,
-     "foto": "fotos/4289142.webp"
+     "foto": "fotos/4289142.webp",
+     "alcool": true
     },
     {
      "id": "4289200",
      "nome": "Dose tequila",
      "preco": 2490,
-     "foto": "fotos/4289200.webp"
+     "foto": "fotos/4289200.webp",
+     "alcool": true
     },
     {
      "id": "4288927",
      "nome": "Dose Licor 43",
      "preco": 2490,
-     "foto": "fotos/4288927.webp"
+     "foto": "fotos/4288927.webp",
+     "alcool": true
     },
     {
      "id": "4288953",
      "nome": "Dose Old Parr",
      "preco": 1990,
-     "foto": "fotos/4288953.webp"
+     "foto": "fotos/4288953.webp",
+     "alcool": true
     },
     {
      "id": "4289129",
      "nome": "Dose Chivas",
      "preco": 1990,
-     "foto": "fotos/4289129.webp"
+     "foto": "fotos/4289129.webp",
+     "alcool": true
     },
     {
      "id": "4289123",
      "nome": "Dose Red Label",
      "preco": 1490,
-     "foto": "fotos/4289123.webp"
+     "foto": "fotos/4289123.webp",
+     "alcool": true
     },
     {
      "id": "4050169",
      "nome": "Ice 51",
      "preco": 990,
-     "foto": "fotos/4050169.webp"
+     "foto": "fotos/4050169.webp",
+     "alcool": true
     },
     {
      "id": "4289068",
      "nome": "Dose Orloff",
      "preco": 1000,
-     "foto": "fotos/4289068.webp"
+     "foto": "fotos/4289068.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050152",
      "nome": "Dose President",
      "preco": 490,
-     "foto": "fotos/4050152.webp"
+     "foto": "fotos/4050152.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4289109",
      "nome": "Dose Paratudo",
      "preco": 490,
-     "foto": "fotos/4289109.webp"
+     "foto": "fotos/4289109.webp",
+     "recorte": true,
+     "alcool": true
     },
     {
      "id": "4050150",
      "nome": "Dose 51",
      "preco": 390,
-     "foto": "fotos/4050150.webp"
+     "foto": "fotos/4050150.webp",
+     "alcool": true
     }
    ]
   },
@@ -482,14 +539,16 @@
      "id": "5421441",
      "nome": "Combo amigos: 3 copões Chanceler",
      "preco": 4990,
-     "disponivel": false
+     "disponivel": false,
+     "alcool": true
     },
     {
      "id": "4255839",
      "nome": "Baldinho Heineken long neck com 6 unidades",
      "preco": 6990,
      "foto": "fotos/4255839.webp",
-     "alcool": true
+     "alcool": true,
+     "recorte": true
     }
    ]
   }
