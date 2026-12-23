@@ -1,0 +1,35 @@
+/* Marca Bora Ali: manga, preto e o selo arredondado do olho */
+@font-face{font-family:Anton;src:url(/fontes/anton.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;src:url(/fontes/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--manga:#FDB333;--manga-esc:#F0A01C;--preto:#0A0A0A;--branco:#fff;--cinza:#5C564C;--linha:#0a0a0a24;--gelo:#F3F2EF;--ok:#14733B;--erro:#B3261E;--selo:12px;--tit:Anton,Impact,sans-serif;--txt:Archivo,system-ui,sans-serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 16px/1.45 var(--txt);color:var(--preto);-webkit-font-smoothing:antialiased}
+h1,h2,p,ul,fieldset{margin:0;padding:0;border:0}ul{list-style:none}img{display:block;max-width:100%}
+h1,h2{font:400 28px/1.1 var(--tit);text-transform:uppercase;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;touch-action:manipulation}button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--preto);outline-offset:2px}
+.cta,.sec,.txt{min-height:48px;padding:0 18px;border-radius:var(--selo);font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:10px;transition:transform .12s,background .15s,opacity .15s}
+.cta{background:var(--preto);color:var(--manga)}.sec{background:none;box-shadow:inset 0 0 0 2px var(--preto)}.txt{padding:0 10px;color:var(--erro)}button.txt{font-weight:600}
+.cta:active,.sec:active{transform:scale(.97)}[aria-busy]{opacity:.55}.sec:disabled,.cta:disabled:not([aria-busy]){opacity:.6}
+.ico{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.campo{display:block;font-weight:600;font-size:14px;margin-top:16px}.campo input{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:2px solid var(--preto);border-radius:var(--selo);background:#fff;font-size:16px}
+.campo input::placeholder,.busca input::placeholder{color:#6b6459;opacity:1}
+.erro{color:var(--erro);font-weight:600}.vazio{padding:28px 0;color:var(--cinza)}.desc{color:var(--cinza)}.mini{font-size:14px;color:var(--cinza)}
+.preco,.tot b,time,output,td{font-variant-numeric:tabular-nums}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pular{position:fixed;left:12px;top:-60px;background:var(--preto);color:#fff;padding:12px;z-index:9}.pular:focus{top:12px}
+/* folhas */
+dialog{border:0;padding:0;margin:auto auto 0;width:min(100%,560px);max-width:100%;max-height:92dvh;background:#fff;color:var(--preto);border-radius:20px 20px 0 0;overflow:hidden}
+dialog::backdrop{background:#0a0a0ab8}dialog[open]{animation:sobe .28s cubic-bezier(.2,.8,.2,1)}@keyframes sobe{from{transform:translateY(40px);opacity:0}}
+.folha{display:flex;flex-direction:column;max-height:92dvh;position:relative}.rola{overflow:auto;padding:24px 20px 20px;overscroll-behavior:contain}
+.x{position:absolute;right:12px;top:12px;width:44px;height:44px;border-radius:var(--selo);background:#fff;display:grid;place-items:center;z-index:2}.rola>h2{padding-right:52px}
+.pe{display:flex;gap:12px;padding:14px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--linha);background:#fff}.pe.col{flex-direction:column}.pe .cta{flex:1;min-height:52px}.pe.col>.cta{flex:none}
+.tot,.mini:has(span+span){display:flex;justify-content:space-between;align-items:baseline;gap:12px}.tot b{font:400 28px/1 var(--tit)}
+.opc{display:flex;align-items:center;gap:12px;min-height:50px;border-bottom:1px solid var(--linha);cursor:pointer}.opc span{flex:1}.opc input{width:22px;height:22px;accent-color:var(--preto);margin:0}
+fieldset{margin-top:20px}legend{font-weight:700;padding:0}legend small{font-weight:500;color:var(--cinza);margin-left:6px}
+.ped{padding:16px 0;border-bottom:1px solid var(--linha);position:relative}.ped header{display:flex;justify-content:space-between;align-items:center;gap:8px}.situ{font-weight:700}
+.ped li{display:flex;justify-content:space-between;gap:14px;padding:4px 0}.ped li b{font-weight:600;white-space:nowrap}.ped small{display:block;color:var(--cinza)}.ped.cancelado ul{text-decoration:line-through;opacity:.6}
+#aviso{position:fixed;inset:16px 16px auto;margin:0 auto;border:0;width:fit-content;max-width:min(92vw,420px);background:var(--preto);color:#fff;padding:14px 18px;border-radius:var(--selo);font-weight:600;box-shadow:0 0 0 2px var(--manga)}#aviso.ruim{background:var(--erro);box-shadow:0 0 0 2px #fff}
+@media(min-width:700px){dialog{margin:auto;border-radius:20px}}
+@media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
