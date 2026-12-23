@@ -1,6 +1,6 @@
 import { $, $$, esc, brl, hora, api, aviso, ocupado, ico } from './comum.js';
 const ABAS = { pedidos: 'Pedidos', comandas: 'Comandas', resultado: 'Resultado', cardapio: 'Cardápio' };
-let aba = ABAS[location.hash.slice(1)] ? location.hash.slice(1) : 'pedidos', dados, menu, res, periodo = 'hoje', som = localStorage.getItem('ba:som') !== '0', vistos, chamados = new Set(), atraso = 0, audio, det, ultimo = '';
+let aba = ABAS[location.hash.slice(1)] ? location.hash.slice(1) : 'pedidos', dados, menu, res, periodo = 'hoje', coluna = 'novo', som = localStorage.getItem('ba:som') !== '0', vistos, chamados = new Set(), atraso = 0, audio, det, ultimo = '';
 const LOGO = () => esc(menu?.logo || '/logo.svg');
 const A = async (m, u, c) => { try { return await api(m, '/api/gestao/' + u, c); } catch (e) { if (e.st === 401 && u !== 'entrar') login(); throw e; } };
 const min = t => Math.max(0, Math.floor((Date.now() + atraso - t) / 60000));
@@ -15,7 +15,7 @@ function login() {
 }
 function casca() {
   $('#app').innerHTML = `<header class="topo"><span class="marca" role="img" aria-label="Bora Ali"></span><nav>${Object.entries(ABAS).map(([k, v]) => `<button data-aba="${k}">${v}<i hidden></i></button>`).join('')}</nav>
-    <label class="chave rec"><b></b><input type="checkbox" role="switch" id="rec"><span></span></label><span class="vivo" id="vivo">Ao vivo</span><button class="icb" id="som"></button><button class="icb" id="sair" aria-label="Sair">${ico('sair')}</button></header><main id="tela"></main>`;
+    <label class="chave rec"><b></b><input type="checkbox" role="switch" id="rec" aria-label="Receber pedidos pelo celular"><span></span></label><span class="vivo" id="vivo">Ao vivo</span><button class="icb" id="som"></button><button class="icb" id="sair" aria-label="Sair">${ico('sair')}</button></header><main id="tela"></main>`;
   $$('[data-aba]').forEach(b => b.onclick = () => { aba = b.dataset.aba; history.replaceState(0, '', '#' + aba); ultimo = ''; pinta(); });
   const s = () => { $('#som').innerHTML = ico(som ? 'som' : 'mudo'); $('#som').setAttribute('aria-label', som ? 'Desligar som' : 'Ligar som'); }; s();
   $('#som').onclick = () => { som = !som; localStorage.setItem('ba:som', som ? '1' : '0'); s(); bip(); };
@@ -33,7 +33,7 @@ async function busca() {
   } catch (e) { if (e.rede && $('#vivo')) { $('#vivo').textContent = 'Sem conexão'; $('#vivo').className = 'vivo off'; } }
 }
 function pinta(auto) {
-  $('#rec').checked = dados.recebendo; $('.rec b').textContent = dados.recebendo ? 'Recebendo pedidos' : 'Pedidos pausados';
+  $('#rec').checked = dados.recebendo; $('.rec b').textContent = dados.recebendo ? 'Recebendo' : 'Pausado';
   $$('[data-aba]').forEach(b => { b.toggleAttribute('aria-current', b.dataset.aba === aba); const n = { pedidos: dados.pedidos.filter(p => p.status === 'novo').length, comandas: dados.comandas.filter(c => c.chamado).length }[b.dataset.aba] || 0, i = $('i', b); i.hidden = !n; i.textContent = n; });
   if (aba === 'pedidos') troca(telaPedidos()); else if (aba === 'comandas') troca(telaComandas()); else if (!auto) (aba === 'resultado' ? telaResultado() : telaCardapio()).catch(e => aviso(e.message, true));
 }
@@ -41,7 +41,8 @@ const troca = h => { if (h !== ultimo) { ultimo = h; $('#tela').innerHTML = h; }
 const its = p => `<ul>${p.itens.map(i => `<li><b>${i.qtd}x</b><span>${esc(i.nome)}${i.opcoes ? `<small>${esc(i.opcoes)}</small>` : ''}${i.obs ? `<em>${esc(i.obs)}</em>` : ''}</span></li>`).join('')}</ul>`;
 const PROX = { novo: ['preparo', 'Aceitar'], preparo: ['pronto', 'Marcar pronto'], pronto: ['entregue', 'Entregue'] };
 function telaPedidos() {
-  return `<div class="quadro">${[['novo', 'Novos'], ['preparo', 'Em preparo'], ['pronto', 'Prontos'], ['entregue', 'Entregues (última hora)']].map(([s, t]) => {
+  const n = s => dados.pedidos.filter(p => p.status === s).length;
+  return `<div class="filtro" role="group" aria-label="Etapa">${[['novo', 'Novos'], ['preparo', 'Preparo'], ['pronto', 'Prontos'], ['entregue', 'Entregues']].map(([k, v]) => `<button data-col="${k}" aria-pressed="${k === coluna}">${v}<i>${n(k)}</i></button>`).join('')}</div><div class="quadro" data-ver="${coluna}">${[['novo', 'Novos'], ['preparo', 'Em preparo'], ['pronto', 'Prontos'], ['entregue', 'Entregues (última hora)']].map(([s, t]) => {
     let l = dados.pedidos.filter(p => p.status === s); if (s === 'entregue') l = l.reverse();
     return `<section class="col ${s}"><h2>${t}<i>${l.length}</i></h2>${l.map(p => { const m = min(p.criado_em); return `<article class="tk${s !== 'entregue' && m >= 20 ? ' tarde' : ''}"><header><b class="n">${p.numero}</b><span>${esc(p.nome)}${p.mesa ? `<small>Mesa ${esc(p.mesa)}</small>` : ''}</span><time>${s === 'entregue' ? hora(p.entregue_em) : dur(m)}</time></header>${its(p)}
       ${PROX[s] ? `<footer><button class="txt" data-p="${p.id}" data-s="cancelado">Cancelar</button><button class="cta" data-p="${p.id}" data-s="${PROX[s][0]}">${PROX[s][1]}</button></footer>` : ''}</article>`; }).join('') || '<p class="vazio">Nada por aqui</p>'}</section>`; }).join('')}</div>`;
@@ -52,6 +53,7 @@ function telaComandas() {
     <div class="grade">${l.map(c => `<button class="cmd${c.chamado ? ' chama' : ''}" data-c="${c.id}"><span class="n">${c.numero}</span><span class="q">${esc(c.nome)}${c.mesa ? `, mesa ${esc(c.mesa)}` : ''}</span><b>${brl(c.subtotal)}</b><small>${dur(min(c.aberta_em))}</small>${c.chamado ? `<mark>${c.chamado === 'conta' ? 'Pediu a conta' : 'Chamou o garçom'}</mark>` : ''}</button>`).join('') || '<p class="vazio">Nenhuma comanda aberta. Elas aparecem aqui assim que um cliente informar o número.</p>'}</div>`;
 }
 document.addEventListener('click', e => {
+  const k = e.target.closest('[data-col]'); if (k) { coluna = k.dataset.col; pinta(true); }
   const p = e.target.closest('[data-p]'), c = e.target.closest('[data-c]');
   if (p) { if (p.dataset.s === 'cancelado' && !confirm('Cancelar este pedido? O valor sai da comanda.')) return; ocupado(p, async () => { await A('POST', 'pedido', { id: +p.dataset.p, status: p.dataset.s }); await busca(); if ($('#det').open) detalhe(det); }).catch(busca); }
   if (c) detalhe(+c.dataset.c);
@@ -71,17 +73,22 @@ function detalhe(id) {
   if (!$('#det').open) $('#det').showModal();
 }
 const barras = (l, val = x => brl(x.v)) => { const mx = Math.max(...l.map(x => x.v), 1); return l.length ? `<ul class="barras">${l.map(x => `<li><span>${esc(x.nome)}</span><b>${val(x)}</b><i style="--w:${x.v / mx * 100}%"></i></li>`).join('')}</ul>` : '<p class="vazio">Sem vendas no período.</p>'; };
+// Comandas fechadas agrupadas por dia do bar (vira às 6h)
+function historico(l) {
+  const dias = new Map(); for (const f of l) { const k = new Date(f.fechada_em - 6 * 3600e3).toLocaleDateString('pt-BR', { weekday: 'short', day: '2-digit', month: '2-digit' }); dias.has(k) ? dias.get(k).push(f) : dias.set(k, [f]); }
+  return `<section class="painel hist"><h2>Histórico de comandas</h2>${[...dias].map(([d, fs]) => `<details${dias.size === 1 ? ' open' : ''}><summary><span>${d}</span><small>${fs.length} ${fs.length === 1 ? 'comanda' : 'comandas'}</small><b>${brl(fs.reduce((s, f) => s + f.total, 0))}</b></summary><ul>${fs.map(f => `<li><b class="n">${f.numero}</b><span>${esc(f.nome)}<small>${hora(f.aberta_em)} às ${hora(f.fechada_em)}${f.pagamento ? `, ${esc(f.pagamento)}` : ''}</small></span><b>${brl(f.total)}</b></li>`).join('')}</ul></details>`).join('') || '<p class="vazio">Nenhuma comanda fechada no período.</p>'}</section>`;
+}
 async function telaResultado() {
   const r = res = await A('GET', 'resultado?periodo=' + periodo); if (aba !== 'resultado') return;
   const mx = Math.max(...r.serie.map(s => s.v), 1), pico = r.serie.reduce((a, s) => s.v > a.v ? s : a, { v: 0 });
-  troca(`<div class="cab"><h1>Resultado</h1><div class="seg" role="group" aria-label="Período">${[['hoje', 'Hoje'], ['ontem', 'Ontem'], ['7d', '7 dias'], ['30d', '30 dias']].map(([k, v]) => `<button data-per="${k}" aria-pressed="${k === periodo}">${v}</button>`).join('')}</div><button class="sec" id="csv">Baixar planilha</button></div>
+  troca(`<div class="cab"><h1>Resultado</h1><div class="seg" role="group" aria-label="Período">${[['hoje', 'Hoje'], ['ontem', 'Ontem'], ['7d', '7 dias'], ['30d', '30 dias'], ['60d', '60 dias']].map(([k, v]) => `<button data-per="${k}" aria-pressed="${k === periodo}">${v}</button>`).join('')}</div><button class="sec" id="csv">Baixar planilha</button></div>
   <div class="kpis"><div class="heroi"><span>Recebido</span><b>${brl(r.total)}</b><small>${brl(r.subtotal)} em consumo e ${brl(r.servico)} de serviço</small></div>
     <div><span>Em aberto agora</span><b>${brl(r.aberto)}</b><small>sem serviço</small></div><div><span>Ticket médio</span><b>${brl(r.ticket)}</b><small>${r.comandas} ${r.comandas === 1 ? 'comanda paga' : 'comandas pagas'}</small></div>
     <div><span>Tempo até ficar pronto</span><b>${r.preparo ? dur(Math.round(r.preparo / 60000)) : 'Sem dados'}</b><small>média do pedido</small></div><div><span>Cancelado</span><b>${brl(r.cancelados.v)}</b><small>${r.cancelados.n} ${r.cancelados.n === 1 ? 'pedido' : 'pedidos'}</small></div></div>
   <section class="painel"><h2>Recebido por ${r.serie.length === 24 ? 'hora' : 'dia'}</h2><p class="desc">${pico.v ? `Pico: ${pico.r}, ${brl(pico.v)}` : 'As vendas aparecem aqui quando a primeira comanda for fechada.'}</p>
-    <div class="graf" role="img" aria-label="Recebido por ${r.serie.length === 24 ? 'hora' : 'dia'}. ${pico.v ? `Pico ${pico.r}, ${brl(pico.v)}` : 'Sem vendas'}">${r.serie.map((s, i) => `<div tabindex="${s.v ? 0 : -1}" data-dica="${s.r}: ${brl(s.v)}"><i style="height:${s.v / mx * 100}%"></i><span>${i % Math.ceil(r.serie.length / 8) ? '' : s.r}</span></div>`).join('')}</div></section>
+    <div class="graf${r.serie.length > 31 ? ' denso' : ''}" role="img" aria-label="Recebido por ${r.serie.length === 24 ? 'hora' : 'dia'}. ${pico.v ? `Pico ${pico.r}, ${brl(pico.v)}` : 'Sem vendas'}">${r.serie.map((s, i) => `<div tabindex="${s.v ? 0 : -1}" data-dica="${s.r}: ${brl(s.v)}"><i style="height:calc((100% - 24px) * ${(s.v / mx).toFixed(4)})"></i><span>${i % Math.ceil(r.serie.length / (r.serie.length > 24 ? 6 : 8)) ? '' : s.r}</span></div>`).join('')}</div></section>
   <div class="tres"><section class="painel"><h2>Mais vendidos</h2>${barras(r.produtos, x => `${x.qtd} un., ${brl(x.v)}`)}</section><section class="painel"><h2>Por categoria</h2>${barras(r.categorias)}</section><section class="painel"><h2>Por pagamento</h2>${barras(r.pagamentos)}</section></div>
-  <p class="nota">O dia do bar vai das 6h às 6h. Valores por produto e categoria não incluem o serviço.</p>`);
+  ${historico(r.fechadas)}<p class="nota">O dia do bar vai das 6h às 6h. Valores por produto e categoria não incluem o serviço.</p>`);
   $$('[data-per]').forEach(b => b.onclick = () => { periodo = b.dataset.per; telaResultado().catch(e => aviso(e.message, true)); });
   $('#csv').onclick = () => {
     // o apóstrofo evita que um nome iniciado por = + - @ vire fórmula no Excel

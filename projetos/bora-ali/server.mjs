@@ -111,7 +111,7 @@ const gestor = req => { if (!((sessoes.get(cookie(req)) || 0) > Date.now())) fal
 const inicioDoDia = (t = Date.now()) => { const d = (FUSO - VIRADA) * HORA; return Math.floor((t + d) / DIA) * DIA - d; };
 function resultado(periodo) {
   const hoje = inicioDoDia();
-  const [de, ate] = { hoje: [hoje, hoje + DIA], ontem: [hoje - DIA, hoje], '7d': [hoje - 6 * DIA, hoje + DIA], '30d': [hoje - 29 * DIA, hoje + DIA] }[periodo] || falha(400, 'Período inválido.');
+  const [de, ate] = { hoje: [hoje, hoje + DIA], ontem: [hoje - DIA, hoje], '7d': [hoje - 6 * DIA, hoje + DIA], '30d': [hoje - 29 * DIA, hoje + DIA], '60d': [hoje - 59 * DIA, hoje + DIA] }[periodo] || falha(400, 'Período inválido.');
   // Tudo do período se baseia em comandas FECHADAS nele (dinheiro recebido).
   const F = `FROM comandas c WHERE c.status='fechada' AND c.fechada_em>=? AND c.fechada_em<?`;
   const v = um(`SELECT COUNT(*) comandas, COALESCE(SUM(total),0) total, COALESCE(SUM(subtotal),0) subtotal, COALESCE(SUM(servico),0) servico ${F} AND total>0`, de, ate);
