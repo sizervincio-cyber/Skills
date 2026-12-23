@@ -122,5 +122,5 @@ export async function api(m, url, corpo, cab = {}) {
 }
 const g = /gestao/.test(location.pathname), f = document.createElement('p');
 f.innerHTML = `Demonstração com dados fictícios. ${g ? 'PIN 1234. <a href="./" target="_blank">Abrir cardápio</a>' : '<a href="gestao.html" target="_blank">Abrir gestão</a> (PIN 1234)'} <a href="#" id="zera">Reiniciar exemplo</a>`;
-f.style.cssText = `margin:0;padding:9px 16px;background:${g ? '#fff' : '#1A1815'};color:${g ? '#0A0A0A' : '#B9B0A0'};font-size:13px;font-weight:500;text-align:center`; f.querySelectorAll('a').forEach(a => a.style.color = 'inherit'); document.body.prepend(f);
+f.style.cssText = `margin:0;padding:9px 16px;background:#fff;color:#0A0A0A;font-size:13px;font-weight:500;text-align:center`; f.querySelectorAll('a').forEach(a => a.style.color = 'inherit'); document.body.prepend(f);
 document.getElementById('zera').onclick = e => { e.preventDefault(); semear(ler().gestor); location.reload(); };
