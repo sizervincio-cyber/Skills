@@ -28,5 +28,15 @@ Publique sempre com HTTPS e em um único processo (as sessões da gestão ficam 
 - Preço e disponibilidade mudam na aba Cardápio. Novos itens, fotos e opções ficam em `dados/cardapio.json` (preços em centavos).
 - O sistema registra a forma de pagamento, mas não cobra nem emite nota fiscal.
 
+## Narguilé
+
+`dados/narguile.json` tem mixes, essências, modelos, preços e perfil de sabor. **Os valores são exemplos** e por isso o
+módulo vem desligado no sistema real: revise com o bar e mude `"ativo"` para `true`. A demonstração sempre mostra o módulo.
+
+- As regras de preço ficam em `public/narguile-regras.js`, usadas pelo servidor, pela tela e pela demonstração.
+- A sessão começa quando a gestão marca o pedido como entregue. "Trocar rosh" mantém a sessão e cobra só `reposicao`.
+- "Pedir carvão" aparece em Comandas, na gestão. O aviso de 25 minutos com a mesma brasa é só um lembrete para a equipe.
+- Essência em falta tira do ar também os mixes que a usam. Preço e disponibilidade são editados na aba Cardápio.
+
 ## Demonstração estática (GitHub Pages)
 `node demo/gerar.mjs` recria `docs/bora-ali`. Os pedidos são simulados, com 60 dias de histórico fictício, e ficam só no navegador de quem abre (PIN da gestão: 1234). Não use em QR Code de mesa: os pedidos não chegam ao bar.

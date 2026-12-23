@@ -1,6 +1,10 @@
 import { $, $$, esc, brl, hora, api, aviso, ocupado, ico } from './comum.js';
+import { comoCategorias } from './narguile-regras.js';
 const ABAS = { pedidos: 'Pedidos', comandas: 'Comandas', resultado: 'Resultado', cardapio: 'Cardápio' };
 let aba = ABAS[location.hash.slice(1)] ? location.hash.slice(1) : 'pedidos', dados, menu, res, periodo = 'hoje', coluna = 'novo', som = localStorage.getItem('ba:som') !== '0', vistos, chamados = new Set(), atraso = 0, audio, det, ultimo = '';
+const CHAMA = { conta: 'Pediu a conta', garcom: 'Chamou o garçom', gelo: 'Pediu gelo', guardanapo: 'Pediu guardanapo' };
+const chama = c => (c.chamado || '').split(',').filter(Boolean).map(k => CHAMA[k] || k).join(', ');
+const ses = () => dados.comandas.flatMap(c => c.sessoes.map(s => ({ ...s, numero: c.numero, mesa: c.mesa }))).sort((a, b) => !!b.carvao_pedido - !!a.carvao_pedido || a.carvao_em - b.carvao_em);
 const LOGO = () => esc(menu?.logo || '/logo.svg');
 const A = async (m, u, c) => { try { return await api(m, '/api/gestao/' + u, c); } catch (e) { if (e.st === 401 && u !== 'entrar') login(); throw e; } };
 const min = t => Math.max(0, Math.floor((Date.now() + atraso - t) / 60000));
@@ -25,7 +29,7 @@ function casca() {
 async function busca() {
   try {
     dados = await A('GET', 'painel'); atraso = dados.agora - Date.now();
-    const ids = new Set(dados.pedidos.filter(p => p.status === 'novo').map(p => p.id)), ch = new Set(dados.comandas.filter(c => c.chamado).map(c => c.id + c.chamado));
+    const ids = new Set(dados.pedidos.filter(p => p.status === 'novo').map(p => p.id)), ch = new Set([...dados.comandas.flatMap(c => (c.chamado || '').split(',').filter(Boolean).map(k => c.id + k)), ...ses().filter(s => s.carvao_pedido).map(s => 'carvao' + s.id)]);
     if ((vistos && [...ids].some(i => !vistos.has(i))) || [...ch].some(c => !chamados.has(c))) bip();
     vistos = ids; chamados = ch;
     $('#vivo').textContent = 'Ao vivo'; $('#vivo').className = 'vivo';
@@ -34,7 +38,7 @@ async function busca() {
 }
 function pinta(auto) {
   $('#rec').checked = dados.recebendo; $('.rec b').textContent = dados.recebendo ? 'Recebendo' : 'Pausado';
-  $$('[data-aba]').forEach(b => { b.toggleAttribute('aria-current', b.dataset.aba === aba); const n = { pedidos: dados.pedidos.filter(p => p.status === 'novo').length, comandas: dados.comandas.filter(c => c.chamado).length }[b.dataset.aba] || 0, i = $('i', b); i.hidden = !n; i.textContent = n; });
+  $$('[data-aba]').forEach(b => { b.toggleAttribute('aria-current', b.dataset.aba === aba); const n = { pedidos: dados.pedidos.filter(p => p.status === 'novo').length, comandas: dados.comandas.filter(c => c.chamado).length + ses().filter(s => s.carvao_pedido).length }[b.dataset.aba] || 0, i = $('i', b); i.hidden = !n; i.textContent = n; });
   if (aba === 'pedidos') troca(telaPedidos()); else if (aba === 'comandas') troca(telaComandas()); else if (!auto) (aba === 'resultado' ? telaResultado() : telaCardapio()).catch(e => aviso(e.message, true));
 }
 const troca = h => { if (h !== ultimo) { ultimo = h; $('#tela').innerHTML = h; } };
@@ -47,22 +51,28 @@ function telaPedidos() {
     return `<section class="col ${s}"><h2>${t}<i>${l.length}</i></h2>${l.map(p => { const m = min(p.criado_em); return `<article class="tk${s !== 'entregue' && m >= 20 ? ' tarde' : ''}"><header><b class="n">${p.numero}</b><span>${esc(p.nome)}${p.mesa ? `<small>Mesa ${esc(p.mesa)}</small>` : ''}</span><time>${s === 'entregue' ? hora(p.entregue_em) : dur(m)}</time></header>${its(p)}
       ${PROX[s] ? `<footer><button class="txt" data-p="${p.id}" data-s="cancelado">Cancelar</button><button class="cta" data-p="${p.id}" data-s="${PROX[s][0]}">${PROX[s][1]}</button></footer>` : ''}</article>`; }).join('') || '<p class="vazio">Nada por aqui</p>'}</section>`; }).join('')}</div>`;
 }
+// Narguilés na mesa: quem pediu carvão primeiro; alerta após 25 min com a mesma brasa
+function sessoes() {
+  const l = ses(); if (!l.length) return '';
+  return `<section class="nargs"><h2>Narguilés na mesa <i>${l.length}</i></h2><div>${l.map(s => { const m = min(s.carvao_em); return `<article class="${s.carvao_pedido ? 'chama' : ''}"><b class="n">${s.numero}</b><span><strong>${esc(s.nome)}</strong><small>${s.mesa ? `Mesa ${esc(s.mesa)}, ` : ''}${dur(min(s.inicio))} de sessão</small><small class="${!s.carvao_pedido && m >= 25 ? 'erro' : ''}">${s.carvao_pedido ? `<b>Carvão pedido há ${dur(min(s.carvao_pedido))}</b>` : `Carvão há ${dur(m)}`}</small></span><footer><button class="txt" data-ng="${s.id}" data-ac="encerrar">Encerrar</button><button class="cta" data-ng="${s.id}" data-ac="carvao">Carvão trocado</button></footer></article>`; }).join('')}</div></section>`;
+}
 function telaComandas() {
   const l = [...dados.comandas].sort((a, b) => !!b.chamado - !!a.chamado || a.numero - b.numero);
-  return `<div class="cab"><h1>${l.length} ${l.length === 1 ? 'comanda aberta' : 'comandas abertas'}</h1><p>${brl(l.reduce((s, c) => s + c.subtotal, 0))} em consumo</p></div>
-    <div class="grade">${l.map(c => `<button class="cmd${c.chamado ? ' chama' : ''}" data-c="${c.id}"><span class="n">${c.numero}</span><span class="q">${esc(c.nome)}${c.mesa ? `, mesa ${esc(c.mesa)}` : ''}</span><b>${brl(c.subtotal)}</b><small>${dur(min(c.aberta_em))}</small>${c.chamado ? `<mark>${c.chamado === 'conta' ? 'Pediu a conta' : 'Chamou o garçom'}</mark>` : ''}</button>`).join('') || '<p class="vazio">Nenhuma comanda aberta. Elas aparecem aqui assim que um cliente informar o número.</p>'}</div>`;
+  return `<div class="cab"><h1>${l.length} ${l.length === 1 ? 'comanda aberta' : 'comandas abertas'}</h1><p>${brl(l.reduce((s, c) => s + c.subtotal, 0))} em consumo</p></div>${sessoes()}
+    <div class="grade">${l.map(c => `<button class="cmd${c.chamado ? ' chama' : ''}" data-c="${c.id}"><span class="n">${c.numero}</span><span class="q">${esc(c.nome)}${c.mesa ? `, mesa ${esc(c.mesa)}` : ''}</span><b>${brl(c.subtotal)}</b><small>${dur(min(c.aberta_em))}</small>${c.chamado ? `<mark>${chama(c)}</mark>` : ''}</button>`).join('') || '<p class="vazio">Nenhuma comanda aberta. Elas aparecem aqui assim que um cliente informar o número.</p>'}</div>`;
 }
 document.addEventListener('click', e => {
   const k = e.target.closest('[data-col]'); if (k) { coluna = k.dataset.col; pinta(true); }
   const p = e.target.closest('[data-p]'), c = e.target.closest('[data-c]');
   if (p) { if (p.dataset.s === 'cancelado' && !confirm('Cancelar este pedido? O valor sai da comanda.')) return; ocupado(p, async () => { await A('POST', 'pedido', { id: +p.dataset.p, status: p.dataset.s }); await busca(); if ($('#det').open) detalhe(det); }).catch(busca); }
+  const g = e.target.closest('[data-ng]'); if (g && (g.dataset.ac !== 'encerrar' || confirm('Encerrar esta sessão de narguilé?'))) ocupado(g, async () => { await A('POST', 'narguile', { id: +g.dataset.ng, acao: g.dataset.ac }); await busca(); }).catch(busca);
   if (c) detalhe(+c.dataset.c);
 });
 function detalhe(id) {
   det = id; const c = dados.comandas.find(c => c.id === id); if (!c) return $('#det').close();
   const pend = c.pedidos.filter(p => ['novo', 'preparo', 'pronto'].includes(p.status)).length;
   $('#det').innerHTML = `<form class="folha"><button type="button" class="x" data-fechar aria-label="Fechar">${ico('x')}</button><div class="rola"><h2>Comanda ${c.numero}</h2><p class="desc">${esc(c.nome)}${c.mesa ? `, mesa ${esc(c.mesa)}` : ''}. Aberta às ${hora(c.aberta_em)}. Código ${c.codigo}.</p>
-    ${c.chamado ? `<button type="button" class="sec" id="ok">${c.chamado === 'conta' ? 'Pediu a conta' : 'Chamou o garçom'}: marcar como atendido</button>` : ''}
+    ${c.chamado ? `<button type="button" class="sec" id="ok">${chama(c)}: marcar como atendido</button>` : ''}
     ${c.pedidos.map(p => `<article class="ped ${p.status}"><header><span class="situ">${{ novo: 'Novo', preparo: 'Em preparo', pronto: 'Pronto', entregue: 'Entregue', cancelado: 'Cancelado' }[p.status]} às ${hora(p.criado_em)}</span>${p.status !== 'cancelado' ? `<button type="button" class="txt" data-p="${p.id}" data-s="cancelado">Cancelar</button>` : ''}</header><ul>${p.itens.map(i => `<li><span>${i.qtd}x ${esc(i.nome)}${i.opcoes ? `<small>${esc(i.opcoes)}</small>` : ''}</span><b>${brl(i.unitario * i.qtd)}</b></li>`).join('')}</ul></article>`).join('') || '<p class="vazio">Sem pedidos.</p>'}
     ${c.subtotal ? `<fieldset class="pag"><legend>Forma de pagamento</legend>${['Pix', 'Crédito', 'Débito', 'Dinheiro'].map(x => `<label><input type="radio" name="pg" value="${x}" required><span>${x}</span></label>`).join('')}</fieldset><label class="opc"><input type="checkbox" name="sv" checked><span>Incluir serviço de ${menu.taxa}%</span><b>${brl(Math.round(c.subtotal * menu.taxa / 100))}</b></label>` : ''}</div>
     <div class="pe col">${pend ? `<p class="erro">${pend} ${pend === 1 ? 'pedido ainda não foi entregue' : 'pedidos ainda não foram entregues'}.</p>` : ''}<p class="tot"><span>Total</span><b id="tt"></b></p><button class="cta">${c.subtotal ? 'Receber e fechar comanda' : 'Encerrar comanda vazia'}</button></div></form>`;
@@ -99,7 +109,7 @@ async function telaResultado() {
 }
 async function telaCardapio() {
   menu = await api('GET', '/api/cardapio'); if (aba !== 'cardapio') return;
-  troca(`<div class="cab"><h1>Cardápio</h1><p>Mudanças valem na hora para os clientes.</p></div>${menu.categorias.map(c => `<section class="painel"><h2>${esc(c.nome)}</h2><ul class="prods">${c.produtos.map(p => `<li><span>${esc(p.nome)}</span><label class="rs">R$ <input data-preco="${esc(p.id)}" inputmode="decimal" value="${(p.preco / 100).toFixed(2).replace('.', ',')}" aria-label="Preço de ${esc(p.nome)}"></label><label class="chave"><input type="checkbox" role="switch" data-disp="${esc(p.id)}" ${p.disponivel ? 'checked' : ''} aria-label="${esc(p.nome)} disponível"><span></span></label></li>`).join('')}</ul></section>`).join('')}`);
+  troca(`<div class="cab"><h1>Cardápio</h1><p>Mudanças valem na hora para os clientes.</p></div>${[...menu.categorias, ...(menu.narguile ? comoCategorias(menu.narguile) : [])].map(c => `<section class="painel"><h2>${esc(c.nome)}</h2><ul class="prods">${c.produtos.map(p => `<li><span>${esc(p.nome)}</span><label class="rs">R$ <input data-preco="${esc(p.id)}" inputmode="decimal" value="${(p.preco / 100).toFixed(2).replace('.', ',')}" aria-label="Preço de ${esc(p.nome)}"></label><label class="chave"><input type="checkbox" role="switch" data-disp="${esc(p.id)}" ${p.disponivel ? 'checked' : ''} aria-label="${esc(p.nome)} disponível"><span></span></label></li>`).join('')}</ul></section>`).join('')}`);
   $('#tela').onchange = async e => {
     const i = e.target, pr = i.dataset.preco, di = i.dataset.disp; if (!pr && !di) return;
     try {

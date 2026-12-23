@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { fileURLToPath } from 'node:url';
-Object.assign(process.env, { PORT: '0', BANCO: ':memory:', GESTAO_PIN: '4321', CARDAPIO: fileURLToPath(new URL('cardapio-teste.json', import.meta.url)) });
+Object.assign(process.env, { PORT: '0', BANCO: ':memory:', GESTAO_PIN: '4321', NARGUILE: fileURLToPath(new URL('narguile-teste.json', import.meta.url)), CARDAPIO: fileURLToPath(new URL('cardapio-teste.json', import.meta.url)) });
 const { servidor } = await import('../server.mjs');
 if (!servidor.listening) await new Promise(r => servidor.once('listening', r));
 const U = `http://localhost:${servidor.address().port}`; let ck = '';
@@ -42,4 +42,30 @@ test('do pedido ao resultado', async () => {
   await api('POST', '/api/gestao/produto', { id: 'x', disponivel: false });
   const b = await api('POST', '/api/entrar', { numero: 7, nome: 'Bia' }); assert.equal(b.st, 200);
   assert.equal((await api('POST', '/api/pedidos', { chave: 'k4', itens: [{ id: 'x', qtd: 1 }] }, b.token)).st, 409);
+});
+
+test('narguilé: preço, sessão, carvão e troca de rosh', async () => {
+  const { token: t } = await api('POST', '/api/entrar', { numero: 20, nome: 'Rui' });
+  const base = { fumo: 'n-fumo-tab', base: 'n-base-gelo', modelo: 'n-mod-trad', controle: 'n-ctl-alum', piteiras: 2 };
+  const pede = (chave, narguile, qtd = 1) => api('POST', '/api/pedidos', { chave, itens: [{ id: 'narguile', qtd, narguile }] }, t);
+  const entrega = async id => { for (const status of ['pronto', 'entregue']) assert.equal((await api('POST', '/api/gestao/pedido', { id, status })).st, 200); };
+  const ver = () => api('GET', '/api/comanda', null, t);
+  assert.equal((await pede('n0', { ...base, sabores: [] })).st, 409);
+  assert.equal((await pede('n0', { ...base, sabores: [['n-uva', 9]] })).st, 409);
+  assert.equal((await pede('n0', { ...base, sabores: [['n-uva', 1], ['n-uva', 1]] })).st, 409);
+  const p = await pede('n1', { ...base, sabores: [['n-uva', 1], ['n-menta', 1]] }); assert.equal(p.st, 200);
+  let v = await ver(); assert.equal(v.subtotal, 5990 + 600); assert.match(v.pedidos[0].itens[0].opcoes, /Uva 50%, Menta 50%/); assert.equal(v.sessoes.length, 0);
+  await entrega(p.id); v = await ver(); assert.equal(v.sessoes.length, 1); const id = v.sessoes[0].id;
+  // carvão: pede, a gestão troca
+  await api('POST', '/api/carvao', { id }, t); assert.ok((await ver()).sessoes[0].carvao_pedido);
+  await api('POST', '/api/gestao/narguile', { id, acao: 'carvao' }); assert.equal((await ver()).sessoes[0].carvao_pedido, null);
+  // troca de rosh custa menos e mantém a sessão; sessão de outra comanda é recusada
+  assert.equal((await pede('n2', { ...base, mix: 'n-mix-geleira', piteiras: 0, sessao: 999 })).st, 409);
+  const r = await pede('n3', { ...base, mix: 'n-mix-geleira', piteiras: 0, sessao: id }); await entrega(r.id);
+  v = await ver(); assert.equal(v.subtotal, 6590 + 3490); assert.equal(v.sessoes.length, 1); assert.equal(v.sessoes[0].nome, 'Rosh Geleira');
+  // essência em falta derruba o mix
+  await api('POST', '/api/gestao/produto', { id: 'n-menta', disponivel: false }); assert.match((await pede('n4', { ...base, mix: 'n-mix-geleira' })).erro, /esgotar/);
+  // chamados acumulam
+  await api('POST', '/api/chamar', { tipo: 'gelo' }, t); await api('POST', '/api/chamar', { tipo: 'conta' }, t); assert.equal((await ver()).chamado, 'gelo,conta');
+  await api('POST', '/api/gestao/narguile', { id, acao: 'encerrar' }); assert.equal((await ver()).sessoes.length, 0);
 });

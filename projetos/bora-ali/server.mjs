@@ -5,6 +5,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { fileURLToPath } from 'node:url';
+import * as narg from './public/narguile-regras.js';
 
 const RAIZ = path.dirname(fileURLToPath(import.meta.url));
 const PUBLICO = path.join(RAIZ, 'public');
@@ -32,7 +33,11 @@ CREATE TABLE IF NOT EXISTS pedidos(
   status TEXT NOT NULL DEFAULT 'novo', criado_em INTEGER NOT NULL, pronto_em INTEGER, entregue_em INTEGER);
 CREATE TABLE IF NOT EXISTS itens(
   id INTEGER PRIMARY KEY, pedido_id INTEGER NOT NULL REFERENCES pedidos(id), produto TEXT, nome TEXT, categoria TEXT,
-  unitario INTEGER, qtd INTEGER, opcoes TEXT, obs TEXT);
+  unitario INTEGER, qtd INTEGER, opcoes TEXT, obs TEXT, narguile TEXT);
+CREATE TABLE IF NOT EXISTS sessoes(
+  id INTEGER PRIMARY KEY, comanda_id INTEGER NOT NULL REFERENCES comandas(id), pedido_id INTEGER NOT NULL, nome TEXT, montagem TEXT,
+  inicio INTEGER NOT NULL, carvao_em INTEGER NOT NULL, carvao_pedido INTEGER, fim INTEGER);
+CREATE INDEX IF NOT EXISTS i_ses ON sessoes(comanda_id);
 CREATE INDEX IF NOT EXISTS i_ped ON pedidos(comanda_id); CREATE INDEX IF NOT EXISTS i_it ON itens(pedido_id);
 CREATE INDEX IF NOT EXISTS i_fech ON comandas(fechada_em);
 CREATE TABLE IF NOT EXISTS ajustes(produto TEXT PRIMARY KEY, preco INTEGER, disponivel INTEGER NOT NULL DEFAULT 1);
@@ -51,22 +56,32 @@ const texto = (v, max) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, m
 
 /* ---------- cardápio ---------- */
 const base = JSON.parse(fs.readFileSync(CARDAPIO, 'utf8'));
+if (!todos('PRAGMA table_info(itens)').some(c => c.name === 'narguile')) db.exec('ALTER TABLE itens ADD COLUMN narguile TEXT');   // bancos criados antes do narguilé
+const baseNarg = JSON.parse(fs.readFileSync(process.env.NARGUILE || path.join(RAIZ, 'dados', 'narguile.json'), 'utf8'));
 const recebendo = () => um(`SELECT valor FROM config WHERE chave='recebendo'`)?.valor !== '0';
 function cardapio() {
   const aj = new Map(todos('SELECT * FROM ajustes').map(a => [a.produto, a]));
-  return { ...base, recebendo: recebendo(), taxa: TAXA, maxComanda: MAX_COMANDA, categorias: base.categorias.map(c => ({ ...c, produtos: c.produtos.map(p => {
+  const narguile = baseNarg.ativo ? narg.aplicar(baseNarg, id => aj.get(id)) : null;
+  return { ...base, narguile, recebendo: recebendo(), taxa: TAXA, maxComanda: MAX_COMANDA, categorias: base.categorias.map(c => ({ ...c, produtos: c.produtos.map(p => {
     const a = aj.get(p.id);
     return { ...p, preco: a?.preco ?? p.preco, disponivel: a ? !!a.disponivel : p.disponivel !== false };
   }) })) };
 }
-const achar = (menu, id) => { for (const c of menu.categorias) for (const p of c.produtos) if (p.id === id) return { p, c }; };
+const achar = (menu, id) => { for (const c of [...menu.categorias, ...(menu.narguile ? narg.comoCategorias(menu.narguile) : [])]) for (const p of c.produtos) if (p.id === id) return { p, c }; };
 
 // O preço sempre é calculado aqui; o que vier do celular é ignorado.
-function montarItens(lista) {
+function montarItens(lista, comanda) {
   if (!Array.isArray(lista) || !lista.length || lista.length > 40) falha(400, 'Escolha ao menos um item.');
   const menu = cardapio();
   return lista.map(i => {
-    const a = achar(menu, i?.id);
+    if (i?.id === 'narguile' && menu.narguile) {
+      if (i.qtd !== 1) falha(400, 'Adicione um narguilé por vez.');
+      const s = i.narguile; let r; try { r = narg.montar(menu.narguile, s); } catch (e) { falha(409, e.message); }
+      if (s.sessao && !um('SELECT 1 FROM sessoes WHERE id=? AND comanda_id=? AND fim IS NULL', Number(s.sessao), comanda)) falha(409, 'Este narguilé já foi encerrado. Peça um novo.');
+      const { mix, sabores, modelo, fumo, base, controle, piteiras, sessao } = s;
+      return { ...r, produto: 'narguile', categoria: 'Narguilé', qtd: 1, obs: texto(i.obs, 140), narguile: JSON.stringify({ mix, sabores, modelo, fumo, base, controle, piteiras, sessao }) };
+    }
+    const a = achar({ categorias: menu.categorias }, i?.id);
     if (!a) falha(409, 'Um item saiu do cardápio. Atualize a página.');
     if (!a.p.disponivel) falha(409, `${a.p.nome} acabou de esgotar. Remova o item para continuar.`);
     const qtd = Number(i.qtd);
@@ -92,7 +107,8 @@ const subtotal = id => um(`SELECT COALESCE(SUM(i.unitario*i.qtd),0) s FROM itens
 const novoAcesso = id => { const t = crypto.randomBytes(24).toString('base64url'); roda('INSERT INTO acessos VALUES(?,?)', t, id); return t; };
 const comandaDoToken = req => um('SELECT c.* FROM acessos a JOIN comandas c ON c.id=a.comanda_id WHERE a.token=?', String(req.headers['x-comanda'] || '')) || falha(401, 'Informe sua comanda para continuar.');
 const aberta = c => c.status === 'aberta' ? c : falha(410, 'Esta comanda já foi fechada.');
-const visao = c => ({ numero: c.numero, mesa: c.mesa, nome: c.nome, codigo: c.codigo, status: c.status, chamado: c.chamado, aberta_em: c.aberta_em, total: c.total, subtotal: c.subtotal ?? subtotal(c.id), pedidos: pedidosDe(c.id) });
+const visao = c => ({ numero: c.numero, mesa: c.mesa, nome: c.nome, codigo: c.codigo, status: c.status, chamado: c.chamado, aberta_em: c.aberta_em, total: c.total, subtotal: c.subtotal ?? subtotal(c.id), pedidos: pedidosDe(c.id), sessoes: todos('SELECT id,nome,montagem,inicio,carvao_em,carvao_pedido FROM sessoes WHERE comanda_id=? AND fim IS NULL', c.id).map(s => ({ ...s, montagem: JSON.parse(s.montagem) })) });
+const CHAMADOS = ['garcom', 'gelo', 'guardanapo', 'conta'];
 
 /* ---------- proteção ---------- */
 const tentativas = new Map();
@@ -163,17 +179,28 @@ const rotas = {
     const ja = um('SELECT id FROM pedidos WHERE chave=? AND comanda_id=?', chave, c.id);
     if (ja) return { id: ja.id };                           // toque duplo ou reenvio: não duplica
     if (!recebendo()) falha(423, 'O bar não está recebendo pedidos pelo celular agora. Chame o garçom.');
-    const its = montarItens(corpo.itens);
+    const its = montarItens(corpo.itens, c.id);
     return transacao(() => {
       const id = roda('INSERT INTO pedidos(comanda_id,chave,criado_em) VALUES(?,?,?)', c.id, chave, Date.now()).lastInsertRowid;
-      for (const i of its) roda('INSERT INTO itens(pedido_id,produto,nome,categoria,unitario,qtd,opcoes,obs) VALUES(?,?,?,?,?,?,?,?)', id, i.produto, i.nome, i.categoria, i.unit, i.qtd, i.opcoes, i.obs);
+      for (const i of its) roda('INSERT INTO itens(pedido_id,produto,nome,categoria,unitario,qtd,opcoes,obs,narguile) VALUES(?,?,?,?,?,?,?,?,?)', id, i.produto, i.nome, i.categoria, i.unit, i.qtd, i.opcoes, i.obs, i.narguile ?? null);
       return { id: Number(id) };
     });
   },
   'POST /api/chamar': ({ req, corpo }) => {
     const c = aberta(comandaDoToken(req));
-    if (!['garcom', 'conta'].includes(corpo.tipo)) falha(400, 'Chamado inválido.');
-    roda('UPDATE comandas SET chamado=? WHERE id=?', corpo.tipo, c.id);
+    if (!CHAMADOS.includes(corpo.tipo)) falha(400, 'Chamado inválido.');
+    roda('UPDATE comandas SET chamado=? WHERE id=?', [...new Set([...(c.chamado || '').split(',').filter(Boolean), corpo.tipo])].join(','), c.id);
+    return { ok: true };
+  },
+
+  'POST /api/carvao': ({ req, corpo }) => {
+    const c = aberta(comandaDoToken(req));
+    if (!roda('UPDATE sessoes SET carvao_pedido=COALESCE(carvao_pedido,?) WHERE id=? AND comanda_id=? AND fim IS NULL', Date.now(), Number(corpo.id), c.id).changes) falha(409, 'Este narguilé já foi encerrado.');
+    return { ok: true };
+  },
+  'POST /api/gestao/narguile': ({ corpo }) => {
+    const s = corpo.acao === 'carvao' ? 'carvao_em=?, carvao_pedido=NULL' : corpo.acao === 'encerrar' ? 'fim=?' : falha(400, 'Ação inválida.');
+    if (!roda(`UPDATE sessoes SET ${s} WHERE id=? AND fim IS NULL`, Date.now(), Number(corpo.id)).changes) falha(409, 'Este narguilé já foi encerrado.');
     return { ok: true };
   },
 
@@ -194,14 +221,20 @@ const rotas = {
       .map(p => ({ ...p, itens: todos('SELECT nome,qtd,opcoes,obs,unitario FROM itens WHERE pedido_id=?', p.id) })),
     comandas: todos(`SELECT * FROM comandas WHERE status='aberta' ORDER BY numero`).map(c => ({ id: c.id, ...visao(c) })),
   }),
-  'POST /api/gestao/pedido': ({ corpo }) => {
+  'POST /api/gestao/pedido': ({ corpo }) => transacao(() => {
     const p = um('SELECT p.*,c.status cs FROM pedidos p JOIN comandas c ON c.id=p.comanda_id WHERE p.id=?', Number(corpo.id)) || falha(404, 'Pedido não encontrado.');
     if (!FLUXO[p.status].includes(corpo.status)) falha(409, 'O pedido já mudou de etapa.');
     if (corpo.status === 'cancelado' && p.cs === 'fechada') falha(409, 'A comanda já foi paga. O pedido não pode ser cancelado.');
     const t = Date.now();
     roda('UPDATE pedidos SET status=?, pronto_em=CASE WHEN ?=\'pronto\' THEN ? ELSE pronto_em END, entregue_em=CASE WHEN ?=\'entregue\' THEN ? ELSE entregue_em END WHERE id=?', corpo.status, corpo.status, t, corpo.status, t, p.id);
+    if (corpo.status === 'cancelado') roda('UPDATE sessoes SET fim=? WHERE pedido_id=? AND fim IS NULL', t, p.id);
+    if (corpo.status === 'entregue' && p.cs === 'aberta') for (const i of todos('SELECT nome,narguile FROM itens WHERE pedido_id=? AND narguile IS NOT NULL', p.id)) {
+      const s = JSON.parse(i.narguile).sessao;                // troca de rosh continua a mesma sessão
+      if (!s || !roda('UPDATE sessoes SET nome=?,montagem=?,carvao_em=?,carvao_pedido=NULL WHERE id=? AND fim IS NULL', i.nome, i.narguile, t, s).changes)
+        roda('INSERT INTO sessoes(comanda_id,pedido_id,nome,montagem,inicio,carvao_em) VALUES(?,?,?,?,?,?)', p.comanda_id, p.id, i.nome, i.narguile, t, t);
+    }
     return { ok: true };
-  },
+  }),
   'POST /api/gestao/atendido': ({ corpo }) => { roda('UPDATE comandas SET chamado=NULL WHERE id=?', achaComanda(corpo.id).id); return { ok: true }; },
   'POST /api/gestao/fechar': ({ corpo }) => transacao(() => {
     const c = achaComanda(corpo.id), sub = subtotal(c.id);
@@ -210,6 +243,7 @@ const rotas = {
     if (corpo.subtotal !== sub) falha(409, 'O valor da comanda mudou. Confira antes de fechar.');
     const serv = corpo.servico ? Math.round(sub * TAXA / 100) : 0;
     roda(`UPDATE comandas SET status='fechada',chamado=NULL,fechada_em=?,pagamento=?,subtotal=?,servico=?,total=? WHERE id=?`, Date.now(), sub ? corpo.pagamento : null, sub, serv, sub + serv, c.id);
+    roda('UPDATE sessoes SET fim=? WHERE comanda_id=? AND fim IS NULL', Date.now(), c.id);
     return { total: sub + serv };
   }),
   'POST /api/gestao/produto': ({ corpo }) => {
